@@ -1,0 +1,27 @@
+# Unity
+*/[Ll]ibrary/
+*/[Tt]emp/
+*/[Oo]bj/
+*/[Bb]uild/
+*/[Bb]uilds/
+*/[Ll]ogs/
+*/[Uu]ser[Ss]ettings/
+*/.vs/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.booproj
+*.pdb
+*.mdb
+*.apk
+*.unitypackage
+
+# 윈도우 기본 글꼴(맑은 고딕)은 재배포 금지라 올리지 않는다
+*/Assets/Fonts/malgun.ttf
+*/Assets/Fonts/malgun.ttf.meta
+
+Thumbs.db
+desktop.ini
+.DS_Store
