@@ -1,0 +1,127 @@
+=====================================================
+  추가4 — 진짜 폐병원처럼 보이게
+  (다른 파일은 그대로. 폐병원 3층·2층·1층 그림은 이 파일 걸로 다시 만든다.)
+=====================================================
+
+
+[ 지금 왜 폐병원 같지 않나 ]
+- 바닥·벽이 깨끗하고 똑같은 무늬만 반복된다 → 버려진 지 오래된 흔적이 없다.
+- 방마다 가구가 몇 개뿐이고 바닥이 비어 있다 → 쓰레기·서류·유리 조각·물웅덩이가 없다.
+- 병원만의 물건(커튼 칸막이, 링거대, 들것, 의료 카트, 약장, 수술등)이 적다.
+- 빛이 그냥 어둡기만 하다 → 깨진 창으로 들어오는 달빛, 비상구 초록 불, 꺼질 듯한 형광등 같은 "빛 웅덩이"가 없다.
+
+[ 이 파일로 만드는 것 ]
+1. 층마다 다른 폐병원 타일 (바닥 8종 + 벽 8종 + 문·창문)
+2. 바닥에 깔 부서진 흔적 조각 (안 막히는 장식) — 클로드가 바닥에 마구 흩뿌린다
+3. 방 종류별 폐병원 가구
+4. 벽에 붙이는 얼룩·포스터·표지판
+5. 빛 웅덩이 (창문 달빛, 비상구 불)
+
+
+[ 모든 프롬프트 공통 — 앞에 붙이기 ]
+
+ABANDONED HOSPITAL STYLE:
+Top-down 3/4 view pixel art for a 2D horror-mystery game set inside a dream of an abandoned Korean hospital, closed for twenty years. Everything is old, dusty and decaying: cracked and lifted floor tiles, peeling paint in long curls, brown water stains spreading down walls, black mold in corners, rust on all metal, torn plastic, broken glass, scattered papers and medical charts, overturned furniture, thin dust over everything. Quiet and sad rather than gory — no gore, no body parts, no graffiti text, no readable letters. Cold palette: slate blue, gray-green, sickly pale green fluorescent light, rust brown, with deep navy shadows. One small warm accent only on important objects.
+
+뒤에 붙이기 (추가3의 HANDMADE RULES 그대로):
+HANDMADE RULES:
+Strict hand-pixeled art, as if a human pixel artist placed every pixel in Aseprite. Exact square pixel grid, no sub-pixels, no blur, no soft gradients, no glow, no noise, no random speckles, no texture overlays. Max 24 colors per tile sheet or prop sheet. Flat color clusters with 2-3 shade steps. Selective outline one shade darker than the fill. Slightly chunky, imperfect shapes like a small indie RPG from 2016-2020.
+
+타일 시트에는 이것도:
+"Tileset sheet on an exact 32x32 pixel grid, 4 columns x 4 rows, every tile seamless when repeated, no characters."
+
+
+-----------------------------------------------------
+1. 층마다 다른 타일 — 각 128x128 시트 2장 (바닥 시트 + 벽 시트)
+-----------------------------------------------------
+줄 순서를 꼭 지키기 (게임이 이 순서로 읽는다):
+  바닥 시트: 1줄 = 깨끗한 편 바닥 4종, 2줄 = 금 간 바닥 4종, 3줄 = 타일 들뜸·물웅덩이 4종, 4줄 = 무너진 가장자리·잔해 4종
+  벽 시트:   1줄 = 벽 앞면 4종, 2줄 = 깨진 창문 벽 2종 + 문 2종, 3줄 = 벽 윗면(천장 쪽에서 본 두께) 4종, 4줄 = 벽 모서리 4종
+
+TILE2_3층_병동_바닥.png
+Abandoned ward floor: pale green-gray vinyl tiles with a faded checker pattern, black scuff marks, long cracks, some tiles missing showing gray concrete underneath, a dried brown puddle, dust drifted into corners, a few rubble chunks on the edge tiles.
+
+TILE2_3층_병동_벽.png
+Abandoned ward walls: cream paint peeling off in curls over pale green lower paneling with a rusted metal handrail, long brown water streaks from the ceiling, black mold in the corners. Row 2: a window with broken glass and moonlight, a window with boarded planks, a ward door with a small cracked window and blank number plate, a double swing door with torn rubber seals.
+
+TILE2_2층_검사층_바닥.png
+Abandoned examination floor: dull gray terrazzo with blue-gray speckles, stained with rust rings from removed equipment, yellow faded floor guide lines half erased, cracks, a dark water puddle reflecting light, broken ceiling tile pieces on the floor.
+
+TILE2_2층_검사층_벽.png
+Abandoned examination walls: white glossy tiles with many tiles fallen off showing gray grout and concrete, rust streaks, a crooked empty notice board, exposed pipes and hanging wires along the top. Row 2: a window with a torn blind, a window with cracked frosted glass, a heavy lead-lined X-ray room door, an operating room double door with round windows.
+
+TILE2_1층_로비_바닥.png
+Abandoned lobby floor: large cream marble-look tiles with dark grime between them, long cracks, leaves and dirt blown in from outside, a dried muddy footprint trail, a big water puddle, scattered broken glass near the entrance.
+
+TILE2_1층_로비_벽.png
+Abandoned lobby walls: two-tone wall (pale beige above, dark teal wood paneling below) with peeling wallpaper, water damage, an empty clock mount, faded rectangle where a sign used to hang. Row 2: tall lobby windows with broken glass and vines creeping in, a window covered with yellowed newspaper, glass entrance doors chained shut, an elevator door frame.
+
+TILE2_계단_바닥.png  (비상계단·지하 공용)
+Emergency stairwell floor: bare concrete with exposed rebar in a broken corner, stair steps going down (3 tiles), a rusty railing, a fallen fluorescent tube shattered on the floor.
+
+
+-----------------------------------------------------
+2. 바닥 흔적 조각 (안 막힘) — DECAL_바닥.png, 한 칸 32x32, 4x4 시트
+-----------------------------------------------------
+Floor decal sheet, each decal in its own 32x32 cell, transparent background, flat on the floor, readable from top-down:
+scattered medical papers, a torn patient chart, broken glass shards, a shattered IV bottle, a fallen fluorescent tube, rubble and plaster chunks, a dried dark stain, a small water puddle with reflection, a trail of muddy footprints, a dropped rubber glove, spilled pill capsules, a torn curtain piece on the floor, dead leaves, a broken clipboard, an empty wheel lying alone, a crushed paper cup.
+
+(클로드가 이 조각들을 바닥 빈칸마다 마구 흩뿌려서 방을 어지럽게 만든다. 길은 막지 않는다.)
+
+
+-----------------------------------------------------
+3. 방 종류별 폐병원 가구 — 각 시트 4x4, 칸 32x32 (큰 것은 크기 적음)
+-----------------------------------------------------
+PROP_병실.png  (3층 병실 301·302·307 앞)
+hospital bed with a stained torn mattress and bent rails (32x64), overturned hospital bed (64x32), torn privacy curtain on a ceiling track (32x48), rusted bedside cabinet with an open drawer, IV pole with an empty bag, toppled IV pole, wheelchair missing a wheel, old CRT patient monitor dark, metal chair rusted, plastic flower vase with dead stems, a small TV on a wall arm, a urine bag stand, a pile of folded yellowed sheets, a broken window blind on the floor, a call button cord hanging, a dusty stuffed animal left on a bed
+
+PROP_간호사실.png  (3층 간호사실)
+L-shaped nurse station counter with papers (64x32), rolling office chair tipped over, wall shelves with chart binders (32x48), medicine cart with open drawers, old desktop computer with a cracked monitor, phone with the cord pulled out, wall clock stopped, coffee mug with dried coffee, sticky-note covered corkboard (no readable text), stack of patient files, small refrigerator labeled with a red cross symbol, a dead potted plant
+
+PROP_처치실.png  (3층 처치실)
+stainless steel treatment table (64x32), glass medicine cabinet with cracked doors (32x48), stretcher with a stained sheet (64x32), dressing cart with gauze and bottles, sharps box, yellow medical waste bin, sink with a rusted faucet, oxygen tank on a stand, empty glass bottles, scattered gauze rolls, rubber tubing coil, overturned stool
+
+PROP_수술실.png  (2층 수술실)
+operating table with a torn pad (64x32), big round surgical light hanging crooked (64x64, seen from above), anesthesia machine with dangling tubes (32x48), instrument tray on a stand, scrub sink trough (64x32), tiled floor drain, green surgical drape on the floor, metal kick bucket, instrument cabinet with glass doors, rusted surgical lamp stand, broken monitor on a cart, dropped surgical mask
+
+PROP_검사실.png  (2층 X-ray·검사실·기록실)
+X-ray machine arm (32x64), lead apron hanging on a rack, X-ray film viewer light box on the wall (blank film), tall metal shelving full of file boxes (32x48), toppled shelf with boxes spilled (64x32), filing cabinet with half-open drawers, rolling ladder, microscope on a lab bench (64x32), blood sample rack (empty tubes), centrifuge, specimen fridge with the door open
+
+PROP_소아병동.png  (2층 소아병동)
+small child bed with a faded animal-print blanket (32x48), crib with peeling paint, toy box with toys spilling, rocking horse with chipped paint, teddy bear sitting alone, child-height sink, crayon drawings pinned to a board (no text), small table with tiny chairs, mobile toy hanging from the ceiling (seen from above), deflated balloon, toy blocks scattered, a small red rain boot
+
+PROP_원장실.png  (2층 원장실)
+heavy wooden desk with papers (64x32), leather chair with torn seat, glass-door bookcase (32x48), framed certificates on the wall (no text), coat stand with an old white coat, potted dead ficus, globe, safe-like metal cabinet, desk lamp knocked over, stack of old newspapers, wall portrait frame (a family photo, faces too small to see)
+
+PROP_로비.png  (1층 로비·접수·대기실)
+long row of connected waiting chairs (64x32, some seats broken), reception counter with a cracked glass window (64x32), number ticket machine, wall TV, information stand, rusted vending machine with broken glass (32x48), old pay phone, large potted plant dead and dry (32x48), magazine rack spilled, wet floor sign fallen over, wheelchair rack, revolving entrance door frame (64x48)
+
+PROP_응급실.png  (1층 응급실)
+emergency bed with a torn curtain around it (32x48), ceiling curtain track with ripped green curtains (64x32), crash cart with drawers hanging out, defibrillator on a cart, oxygen cylinders on a rack, overturned stretcher (64x32), wall suction unit, scattered bandage packages, IV pole, triage desk, blood pressure monitor on a stand, a fallen chart rack
+
+
+-----------------------------------------------------
+4. 벽에 붙이는 것 — DECAL_벽.png, 4x4 시트, 칸 32x32
+-----------------------------------------------------
+Wall decal sheet, each in its own 32x32 cell, transparent background, meant to be placed on wall faces:
+faded health poster (no readable text, just shapes), torn room number plate, green emergency exit sign shape (running man pictogram, no text), red fire alarm bell, fire extinguisher in a wall box, crooked wall clock, long water stain, black mold patch, peeling paint curl, crack running down, handprint smear (faint, not bloody), hanging loose wires, ventilation grate, crooked framed picture of a tree, broken mirror, hand sanitizer dispenser
+
+
+-----------------------------------------------------
+5. 빛 웅덩이 — LIGHT_빛.png, 각 64x64, 투명
+-----------------------------------------------------
+Light pool sheet, each 64x64, transparent background, flat on the floor, hand-pixeled with hard dithered steps (no smooth gradient):
+cold blue moonlight square from a window (with window frame shadow lines), pale green light pool under a flickering fluorescent tube, small green glow under an emergency exit sign, warm yellow light leaking from under a door (thin strip), a red blinking light glow (small)
+
+
+[ 우선순위 ]
+1. 3층 바닥·벽 시트, DECAL_바닥, PROP_병실, PROP_간호사실, PROP_처치실  ← 시작층이라 제일 먼저
+2. 2층 바닥·벽, PROP_수술실, PROP_검사실, PROP_소아병동, PROP_원장실
+3. 1층 바닥·벽, PROP_로비, PROP_응급실, DECAL_벽, LIGHT_빛
+
+[ 만든 뒤 ]
+그대로 보내 주면 클로드가:
+- 칸을 자르고 배경을 지우고 색을 정리한다
+- 바닥 무늬 16종을 섞어 깔고, 부서진 흔적 조각을 바닥에 흩뿌린다
+- 방 종류에 맞춰 가구를 채운다 (병실에는 침대·커튼, 수술실에는 수술대·수술등…)
+- 창문 아래엔 달빛, 비상구 아래엔 초록 불을 깐다

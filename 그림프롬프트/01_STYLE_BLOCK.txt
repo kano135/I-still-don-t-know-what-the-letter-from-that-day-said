@@ -1,0 +1,29 @@
+=====================================================
+  STYLE BLOCK — 모든 프롬프트 맨 앞에 그대로 붙이기
+  (밝은 장면이면 BASE + BRIGHT, 어두운 장면이면 BASE + DARK)
+  인물·물건이면 끝에 SPRITE RULES 도 붙이기
+=====================================================
+
+
+[BASE]  — 항상 붙임
+Top-down 3/4 view pixel art for a 2D narrative game, hand-placed pixels, crisp hard edges, no anti-aliasing, no blur, no gradients except dithered ones, limited palette, clean readable silhouettes, soft cast shadows drawn as flat darker shapes, consistent light source from the upper left. Cozy, quiet, melancholic storybook mood. Small chibi human characters about 2.5 to 3 heads tall with simple dot eyes and tiny mouths. 32x32 pixel tile grid. Original design — do not imitate any existing game, artist, or character.
+
+
+[BRIGHT]  — 밝은 기억 장면 (그날 · 회상 · 엔딩 · 나무 언덕)
+Palette: warm sunlit yellows, cream stone, soft pink blossoms, fresh light greens, terracotta orange roofs, shadows tinted lavender and violet. Late spring afternoon light, gentle and nostalgic, a few floating petals.
+
+
+[DARK]  — 머릿속 어두운 장면 (어두운 방 · 폐병원 · 학교 · 별관 · 옛집 밤 · 큰길 · 상가)
+Palette: deep navy, slate blue-gray, desaturated teal, sickly pale green fluorescent light, shadows almost black-navy. Abandoned, dusty, silent atmosphere with small pools of light. Keep exactly one small warm accent color (amber or butter yellow) for the important clue object in the scene.
+
+
+[SPRITE RULES]  — 인물 · 물건 그림에 붙임
+Single subject only, centered, full body visible, transparent background, no ground, no scenery, no text, no watermark, no border. Pixel-perfect outline in a dark color one shade darker than the fill (not pure black).
+
+
+[SHEET RULES]  — 걷기 시트에 붙임
+Sprite sheet laid out on an exact grid: 4 rows (facing down, up, left, right) x 4 columns (frame 1 = standing still, frames 2-4 = walk cycle). Every cell the same size, character the same height and position in every cell, feet on the same baseline, evenly spaced, transparent background, no labels.
+
+
+[NEGATIVE]  — 엉뚱하게 나오면 끝에 붙임
+Avoid: 3D render, smooth painting, realistic proportions, anime large eyes, photo, blur, glow bloom, text, logos, signature, watermark, extra characters, cropped feet, inconsistent pixel size.

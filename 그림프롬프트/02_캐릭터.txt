@@ -1,0 +1,85 @@
+=====================================================
+  캐릭터 프롬프트
+  각 인물: ① 설정 시트(먼저!) → ② 걷기 시트 → ③ 대화 얼굴
+  쓰는 법: [BASE] + [BRIGHT 또는 DARK] + 아래 프롬프트 + [SPRITE RULES] (시트는 + [SHEET RULES])
+  ②③을 만들 때는 ①에서 고른 그림을 꼭 같이 올리고
+  "Use the attached reference sheet. Keep the exact same face, hair, outfit and colors." 를 앞에 붙인다.
+=====================================================
+
+
+-----------------------------------------------------
+1. 주인공  (코드 이름: 주인공)
+-----------------------------------------------------
+① 설정 시트 — CHAR_주인공_ref.png  [DARK]
+Character reference sheet of the protagonist: an androgynous young adult in their late twenties, short slightly messy dark brown hair falling over the forehead, tired gentle eyes, loose charcoal gray hoodie, dark indigo jeans, worn white sneakers. A thin bandage wrapped around the left forearm with a small red stain. On the right wrist, a bead bracelet: alternating small blue and yellow beads with one white star-shaped bead in the middle. Show front view, back view, left side view, and a close-up of the bracelet, all in the same pixel art style, standing neutral pose, evenly spaced on a plain transparent background.
+
+② 걷기 시트 — CHAR_주인공_walk.png  [DARK]
+Walking sprite sheet of the protagonist from the reference: gray hoodie, jeans, bandaged left forearm, bead bracelet on the right wrist. Slightly hunched, careful walk, as if hurt and cautious. Each cell 32x48 pixels.
+
+②-2 다친 걷기 — CHAR_주인공_walk_hurt.png  [DARK]  (2장 지혈 전, 피 흘리며 느리게)
+Same walking sprite sheet but the protagonist holds the bleeding left arm against the body, limping slowly, small red drops near the hand. Each cell 32x48 pixels.
+
+②-3 손전등 걷기 — CHAR_주인공_walk_light.png  [DARK]  (상가)
+Same walking sprite sheet but holding a small flashlight forward in the right hand, beam not drawn (light is added by the game). Each cell 32x48 pixels.
+
+②-4 그날 걷기 — CHAR_주인공_walk_day.png  [BRIGHT]  (5장 그날, 상처 없음)
+Same character on an ordinary happy Saturday: no bandage, clean light gray hoodie, relaxed upright walk, bracelet on the wrist. Each cell 32x48 pixels.
+
+②-5 동작 — CHAR_주인공_actions.png  [DARK]
+Single row of 6 poses of the protagonist, each 32x48: crouching to inspect the floor, reaching up to a shelf, hiding crouched (half visible), falling down, sitting on the floor holding head (headache), running fast.
+
+③ 대화 얼굴 — FACE_주인공_[감정].png  64x64 each  [DARK]
+Pixel art portrait bust of the protagonist from the reference, head and shoulders, facing three-quarters, simple dark navy background square. Make 6 separate portraits with the same framing:
+  normal (quiet, tired), pain (wincing, sweat drop), shock (wide eyes), sad (eyes lowered, about to cry), crying (tears), soft smile.
+
+
+-----------------------------------------------------
+2. 동생  (코드 이름: 동생)
+-----------------------------------------------------
+① 설정 시트 — CHAR_동생_ref.png  [BRIGHT]
+Character reference sheet of the younger sibling: an androgynous young adult in their mid twenties, a little shorter than the protagonist, soft round face, fluffy short light brown hair, very thick round glasses that make the eyes look small, cheerful expression. Wearing a fluffy sky-blue knit sweater, beige cotton pants, white canvas shoes. On the left wrist the same bead bracelet (alternating blue and yellow beads) but with one empty gap where the white star bead should be. Front, back, left side views, plus a close-up of the glasses and of the bracelet gap. Plain transparent background.
+
+② 걷기 시트 — CHAR_동생_walk.png  [BRIGHT]
+Walking sprite sheet of the sibling from the reference: sky-blue knit, thick round glasses, bracelet with a missing bead. Bouncy, lively walk. Each cell 32x48 pixels.
+
+②-2 동작 — CHAR_동생_actions.png  [BRIGHT]
+Single row of 6 poses, each 32x48: waving hello, holding two coffee cups, pushing glasses up, pulling someone's hand, tying a shoelace, looking back over the shoulder.
+
+②-3 집 옷 — CHAR_동생_walk_home.png  [BRIGHT]  (5장 아침)
+Same sibling in home clothes: oversized pale yellow t-shirt, gray sweatpants, slippers, apron, glasses. Each cell 32x48 pixels.
+
+③ 대화 얼굴 — FACE_동생_[감정].png  64x64 each  [BRIGHT]
+Pixel art portrait bust of the sibling from the reference, glasses visible, warm cream background square. 7 portraits, same framing:
+  normal, big grin, pouting, worried, teary smile, crying, calm and sad (final scene, glasses cracked).
+
+
+-----------------------------------------------------
+3. 어린 주인공 / 어린 동생  (회상 장면용)
+-----------------------------------------------------
+① 설정 시트 — CHAR_어린주인공_ref.png  [BRIGHT]
+Child version of the protagonist at about 10 years old: same dark brown messy hair and gentle eyes, oversized faded t-shirt, shorts, band-aid on the knee, serious older-sibling expression. Front, back, side views.
+
+① 설정 시트 — CHAR_어린동생_ref.png  [BRIGHT]
+Child version of the sibling at about 6 years old: same fluffy light brown hair, very thick round glasses too big for the face, small backpack, sky-blue t-shirt. Front, back, side views.
+
+② 걷기 시트 — CHAR_어린주인공_walk.png / CHAR_어린동생_walk.png  [BRIGHT]
+Walking sprite sheets of each child from their reference, each cell 32x40 pixels (shorter than adults).
+
+②-2 함께 — CHAR_어린남매_handhold.png  [BRIGHT]
+The two children walking side by side holding hands, older one slightly ahead, 4 frames walking down, one row, each cell 64x40.
+
+
+-----------------------------------------------------
+4. 엑스트라 (작은 시트만)
+-----------------------------------------------------
+CHAR_의사_간호사.png  [BRIGHT, hospital daylight]
+Two characters side by side, each 32x48, front and side views: a middle-aged doctor in a white coat with a clipboard, a young nurse in pale blue scrubs. Faces simple and kind.
+
+CHAR_문방구할머니.png  [BRIGHT]
+An elderly shopkeeper grandmother, gray permed hair, cardigan, sitting on a small stool behind a counter. 32x48, front view plus 2-frame idle (nodding).
+
+CHAR_부모님_사진용.png  [BRIGHT]
+A young married couple standing together smiling, holding a baby wrapped in a blanket, faces simple. Drawn as a small 48x48 pixel image meant to sit inside a photo frame.
+
+CHAR_상가손님.png  [BRIGHT]  (5장 밝은 상가 배경 사람들)
+Six different ordinary shoppers, each 32x48, front view only: office worker, high school student, mother with stroller, elderly man, couple holding hands, delivery worker. Simple faces.

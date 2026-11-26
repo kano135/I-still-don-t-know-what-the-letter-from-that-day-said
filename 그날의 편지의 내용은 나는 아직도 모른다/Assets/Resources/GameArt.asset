@@ -1,0 +1,2388 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 485f650393c8d144f8d5cf0c1b539bb0, type: 3}
+  m_Name: GameArt
+  m_EditorClassIdentifier: Assembly-CSharp::GameArt
+  font: {fileID: 11400000, guid: 988d9a8c6875e974cb954f78695fe2a4, type: 2}
+  floor: {fileID: 0}
+  wall: {fileID: 0}
+  characters:
+  - name: "\uC8FC\uC778\uACF5"
+    down:
+    - {fileID: 21300000, guid: 5a20187eb45b6f4449edfa6004672f76, type: 3}
+    - {fileID: 21300000, guid: fd51544f8926b80428c2ade2d06d29f8, type: 3}
+    - {fileID: 21300000, guid: b8c63f733af4d65408ce89594d406aca, type: 3}
+    - {fileID: 21300000, guid: 218000fb14bcef14aab432c93c204917, type: 3}
+    up:
+    - {fileID: 21300000, guid: 10a254dc851dc1347b6439ace53c5f24, type: 3}
+    - {fileID: 21300000, guid: 693a156c13a7a8440909d2c7c506e7b1, type: 3}
+    - {fileID: 21300000, guid: 4c30f7f911669504aaceea29131d1924, type: 3}
+    - {fileID: 21300000, guid: 74d095cdddf2bae46a81eade30d972c5, type: 3}
+    left:
+    - {fileID: 21300000, guid: b5691288796781a408ebfd734d4690c8, type: 3}
+    - {fileID: 21300000, guid: bf3b4b994fc368041b5ebf9698cb7d72, type: 3}
+    - {fileID: 21300000, guid: c301ccb99da5c904586e15945cbde176, type: 3}
+    - {fileID: 21300000, guid: 43a0409a45819d94b93c996eb639fbc8, type: 3}
+    right:
+    - {fileID: 21300000, guid: 7912153e8aab653428c9684bc220f3ea, type: 3}
+    - {fileID: 21300000, guid: e20802350b81a754e96c22289f555ed8, type: 3}
+    - {fileID: 21300000, guid: 18cf488fe1a35264ca2a02c2aa9f7378, type: 3}
+    - {fileID: 21300000, guid: 671cdf471f078694586b5479c17b8913, type: 3}
+    runDown:
+    - {fileID: 21300000, guid: b981a8ed179b4f044bfa71a44d357b95, type: 3}
+    - {fileID: 21300000, guid: 5df72c02b4f991346be2e54cf9d73424, type: 3}
+    - {fileID: 21300000, guid: 10fb0cc619bc2eb4d8421897b31fc034, type: 3}
+    - {fileID: 21300000, guid: 74fccd4aa533d4f4f9339c367d4f35e4, type: 3}
+    runUp:
+    - {fileID: 21300000, guid: 4c00b3f160283004a94dc595e1aed594, type: 3}
+    - {fileID: 21300000, guid: 67d39040fb6852148a9a18345a757e84, type: 3}
+    - {fileID: 21300000, guid: eaa851aa2b873e549af53520336f4f8a, type: 3}
+    - {fileID: 21300000, guid: 193f420cacd1c4c40b20e1be1bc48825, type: 3}
+    runLeft:
+    - {fileID: 21300000, guid: a67dfa006f739f94eb32045b0dc21e1c, type: 3}
+    - {fileID: 21300000, guid: 4db737bdbe9f2b44a874ad3df896d27f, type: 3}
+    - {fileID: 21300000, guid: 22f3eb5535f47a047bcdda2ca7d2eb30, type: 3}
+    - {fileID: 21300000, guid: 8134167cf024c384687011f02b140a05, type: 3}
+    runRight:
+    - {fileID: 21300000, guid: 4761087c18d4f0a439df95a91768bd48, type: 3}
+    - {fileID: 21300000, guid: 1a67ace9870212d468eebc402e5cb733, type: 3}
+    - {fileID: 21300000, guid: 524afcd28316d1743902b19acc25d087, type: 3}
+    - {fileID: 21300000, guid: 98f214030c2f98349931ca12ed9d8dc9, type: 3}
+  - name: "\uACBD\uBE44\uC6D0"
+    down:
+    - {fileID: 21300000, guid: 3911cd4a515db1f40b3888573a8663df, type: 3}
+    - {fileID: 21300000, guid: 778c1d3355864c9469759ebc099b5091, type: 3}
+    - {fileID: 21300000, guid: 974d2fbaff83e8a4288890c5fe59486c, type: 3}
+    - {fileID: 21300000, guid: fcd9bcedb0a494d468d952a4dc473019, type: 3}
+    up:
+    - {fileID: 21300000, guid: e662cfc3dc9746346ad32175640bd385, type: 3}
+    - {fileID: 21300000, guid: fa181809d18a8ac45858bf2171b0a016, type: 3}
+    - {fileID: 21300000, guid: 7ce8b1f6c7de08c4aaacb931d0ec6a34, type: 3}
+    - {fileID: 21300000, guid: 081c162b2c1200a449d5c39f15e0e330, type: 3}
+    left:
+    - {fileID: 21300000, guid: 9c3575811b9701041b4721897397906f, type: 3}
+    - {fileID: 21300000, guid: 0df3949ed0f615a44b7f7ba0e8f86cef, type: 3}
+    - {fileID: 21300000, guid: b57bfbb678ba9bd49a0b3aebd9788095, type: 3}
+    - {fileID: 21300000, guid: 92f9c821abe807a4db84886574d7620d, type: 3}
+    right:
+    - {fileID: 21300000, guid: 4f64ec6a24653d24a8e3bea2acc3e57d, type: 3}
+    - {fileID: 21300000, guid: 4b8000c2d38e6c346b2a604af3d9864a, type: 3}
+    - {fileID: 21300000, guid: f2860fb315a10964793198acf1fd5ae9, type: 3}
+    - {fileID: 21300000, guid: 958ef14fad5b4624688e3a583947bed8, type: 3}
+    runDown: []
+    runUp: []
+    runLeft: []
+    runRight: []
+  - name: "\uAD34\uBB3C"
+    down:
+    - {fileID: 21300000, guid: 687a09edac5a508449a58c562be3bc4f, type: 3}
+    - {fileID: 21300000, guid: 2d6705d8b620ead40bb4b44700d4626d, type: 3}
+    - {fileID: 21300000, guid: 358c44a937bd544489f5427d23db83a0, type: 3}
+    - {fileID: 21300000, guid: 5354393bb7d885542b149972b2c2e912, type: 3}
+    up:
+    - {fileID: 21300000, guid: 8a4e648350fec0749b52344fe85a23c8, type: 3}
+    - {fileID: 21300000, guid: a05938b451f1c5748bdfa27be9f3cd4e, type: 3}
+    - {fileID: 21300000, guid: 8dc4a732171f59f44941181cd86ea53b, type: 3}
+    - {fileID: 21300000, guid: 06de39e0f3207cb4cbd6f20a52bb7940, type: 3}
+    left:
+    - {fileID: 21300000, guid: 960bfccae66794a4da41a68704f2322f, type: 3}
+    - {fileID: 21300000, guid: c877ae43df837cb4c9145b5b8266940b, type: 3}
+    - {fileID: 21300000, guid: ed991fd2c52bdb942be95b05792ec3ff, type: 3}
+    - {fileID: 21300000, guid: 7c31d8e5ba133d548a011b26e2fa789d, type: 3}
+    right:
+    - {fileID: 21300000, guid: f10154476cb8d194eb8050a3c1896d61, type: 3}
+    - {fileID: 21300000, guid: 056466b92d1e9c0499645d6a29c8d26b, type: 3}
+    - {fileID: 21300000, guid: 2340b535f0428ac449e3c1bf7bcf5a29, type: 3}
+    - {fileID: 21300000, guid: 35ce58f947d9ca0428ae15b20dd6242b, type: 3}
+    runDown: []
+    runUp: []
+    runLeft: []
+    runRight: []
+  - name: "\uB3D9\uC0DD"
+    down:
+    - {fileID: 21300000, guid: 12610c923fbfe374b9a003ded684b166, type: 3}
+    - {fileID: 21300000, guid: 8b1f1829d7583a24e86952daabc43380, type: 3}
+    - {fileID: 21300000, guid: 0dba914b34874564cbdf12d9482347a7, type: 3}
+    - {fileID: 21300000, guid: 215e9d09dd5caeb45bc52bb3ab9fd226, type: 3}
+    up:
+    - {fileID: 21300000, guid: 6004d70aa2c6c984b8e72982b2ad27fb, type: 3}
+    - {fileID: 21300000, guid: abc1232389693134aa65e23d2875e98d, type: 3}
+    - {fileID: 21300000, guid: 0a0c5716e1b93474abeb77d5323d8806, type: 3}
+    - {fileID: 21300000, guid: ab0e7b933e85b644b8e301c4eb866492, type: 3}
+    left:
+    - {fileID: 21300000, guid: 5feb8daf0c783c04cb2c0b69e0157405, type: 3}
+    - {fileID: 21300000, guid: 61f24e099fd735947bfd605ca716f696, type: 3}
+    - {fileID: 21300000, guid: c7d364080c014fb49839f82ef83a7c89, type: 3}
+    - {fileID: 21300000, guid: e2dd76759c06f7d4a9aea5ad431eb515, type: 3}
+    right:
+    - {fileID: 21300000, guid: ddd6ed728da000a4e996c375553ee04d, type: 3}
+    - {fileID: 21300000, guid: 8d445f00a92fcde4cac6699779033fd1, type: 3}
+    - {fileID: 21300000, guid: 53777e9af18343347a9b1219a79116e2, type: 3}
+    - {fileID: 21300000, guid: 0265c2cc6ae87c0459d191c7237c63ba, type: 3}
+    runDown: []
+    runUp: []
+    runLeft: []
+    runRight: []
+  - name: "\uAE38 \uC548\uB0B4\uD558\uB294 \uB0A8\uC790"
+    down:
+    - {fileID: 21300000, guid: 38999eea109e86c48954f068bdc151fd, type: 3}
+    - {fileID: 21300000, guid: a96f2de596a67d345b9f1e771761ef30, type: 3}
+    - {fileID: 21300000, guid: 4f0beace15e4e3244af3c44478b419b8, type: 3}
+    - {fileID: 21300000, guid: 91c067657aaef764a8abc24e44a2000d, type: 3}
+    up:
+    - {fileID: 21300000, guid: e49142f61f239424faea49155443b475, type: 3}
+    - {fileID: 21300000, guid: 59042a5252800f340a56ede05dc87a1d, type: 3}
+    - {fileID: 21300000, guid: e465f566a3af1ef409ffd8def102742a, type: 3}
+    - {fileID: 21300000, guid: 5b3c15da936c2d34bbc191c50fff8dc3, type: 3}
+    left:
+    - {fileID: 21300000, guid: 96c4c1a8287d1634d8bb2ae12b8fb353, type: 3}
+    - {fileID: 21300000, guid: 3d6d850a59f0b6944a96d4166b8421e3, type: 3}
+    - {fileID: 21300000, guid: 784d9bda978078a4f9419fd773a728a6, type: 3}
+    - {fileID: 21300000, guid: 9d2f254067e56bd4f8bfa40495aa89fc, type: 3}
+    right:
+    - {fileID: 21300000, guid: 71f757f0c7d5fa54a93a55d5df4a73f1, type: 3}
+    - {fileID: 21300000, guid: bfe07d4de8bf2df4889cb0e6125c663f, type: 3}
+    - {fileID: 21300000, guid: aa4688254433bcc4cae12df5dfc71444, type: 3}
+    - {fileID: 21300000, guid: 1d37aeab27ef698429439e87488414cf, type: 3}
+    runDown: []
+    runUp: []
+    runLeft: []
+    runRight: []
+  items:
+  - name: "\uBB38"
+    sprite: {fileID: 21300000, guid: 0ec5b3198aa62c642b9b05a58c086d36, type: 3}
+  - name: "\uC5F4\uC1E0"
+    sprite: {fileID: 21300000, guid: 0d6995f6b7f26d8498176e03a7496916, type: 3}
+  - name: "\uD3B8\uC9C0"
+    sprite: {fileID: 21300000, guid: 4b5687394c66aa64f8ea223b074bf4f8, type: 3}
+  - name: "\uCABD\uC9C0"
+    sprite: {fileID: 21300000, guid: 7df22e9e5447d7b45865427bea8e4373, type: 3}
+  - name: "\uBD95\uB300"
+    sprite: {fileID: 21300000, guid: 8bdb9db61921003458eec6288c2cdc7d, type: 3}
+  - name: "\uC0AC\uBB3C\uD568"
+    sprite: {fileID: 21300000, guid: dde41a04903f4134d91dcc6dff4ce666, type: 3}
+  - name: "\uC804\uB4F1 \uC2A4\uC704\uCE58"
+    sprite: {fileID: 21300000, guid: a69ceef7f3f28e64cb61c5cac709cbe8, type: 3}
+  - name: "\uB290\uB08C\uD45C"
+    sprite: {fileID: 21300000, guid: acb1271f34cc4d14d980ad23a29a9f98, type: 3}
+  - name: "\uD54F\uC790\uAD6D"
+    sprite: {fileID: 21300000, guid: d96c13a42bb5a8143bddd5ab7b3e9b31, type: 3}
+  - name: "\uADF8\uB9BC"
+    sprite: {fileID: 21300000, guid: ffa7f3177f06d014592dc1ea766fcab3, type: 3}
+  - name: "\uC18C\uD30C"
+    sprite: {fileID: 21300000, guid: 8fd90b50fe9bdd146be670a59d2fa170, type: 3}
+  - name: "\uCC45\uC0C1"
+    sprite: {fileID: 21300000, guid: 16eae2e58937d804b97213a1184d4aa6, type: 3}
+  - name: "\uC548\uACBD"
+    sprite: {fileID: 21300000, guid: 655e159448799094bbc1b046b72d7b73, type: 3}
+  - name: "\uC2DC\uCCB4"
+    sprite: {fileID: 21300000, guid: 1def5b24a11a57c428fa4ad5b6bbfc6b, type: 3}
+  - name: "\uB5A8\uC5B4\uC9C4 \uCC45"
+    sprite: {fileID: 21300000, guid: 6ef8fdfd95160884ea9af893be8a52ff, type: 3}
+  - name: "\uB9AC\uD37C"
+    sprite: {fileID: 0}
+  - name: "\uB098\uBB34"
+    sprite: {fileID: 21300000, guid: 390e437bc42f10f40b98af062018ed64, type: 3}
+  - name: "\uC190\uC804\uB4F1"
+    sprite: {fileID: 21300000, guid: a0c718360c8a24b4ba3faa78742dc67a, type: 3}
+  - name: "\uCE68\uB300"
+    sprite: {fileID: 21300000, guid: 76a20a378ab10ae4fa2b60edfc425f3c, type: 3}
+  - name: "\uC2DD\uD0C1"
+    sprite: {fileID: 21300000, guid: 98fb6003b8c06814aa7a50cd9330b20b, type: 3}
+  - name: "\uC9C4\uC5F4\uB300"
+    sprite: {fileID: 21300000, guid: cf9fa375255fa314bb1fa6cdf8134fa7, type: 3}
+  - name: "\uAC15\uC544\uC9C0 \uC778\uD615"
+    sprite: {fileID: 21300000, guid: 946ab20e69ca9604d856712d9f8fef83, type: 3}
+  - name: "\uC5EC\uC790\uC544\uC774 \uC637"
+    sprite: {fileID: 21300000, guid: 9f04d2fbd481ab34dac154c26ec5fcd6, type: 3}
+  - name: "\uD558\uD2B8"
+    sprite: {fileID: 21300000, guid: 15a9141588b85d94383ce867d779b896, type: 3}
+  - name: "\uBE48 \uD558\uD2B8"
+    sprite: {fileID: 21300000, guid: d7e4091464d195d4b966c4bc1409fd30, type: 3}
+  - name: "\uB300\uD654\uCC3D"
+    sprite: {fileID: 21300000, guid: ea1fdd84027c61b4e9648e564d337ce3, type: 3}
+  - name: "\uD3B8\uC9C0\uC9C0"
+    sprite: {fileID: 21300000, guid: abc61bc7a5be56f47af311e7f3ceb549, type: 3}
+  - name: "\uBC30\uD130\uB9AC"
+    sprite: {fileID: 21300000, guid: f3f6ea9a18b077d46bdfc11c5843efeb, type: 3}
+  - name: "\uC81C\uBAA9 \uBC30\uACBD"
+    sprite: {fileID: 21300000, guid: c72c302fe99c3da4c8a0d31f44241fec, type: 3}
+  - name: "\uD68C\uC0C11"
+    sprite: {fileID: 21300000, guid: 9fa2ee2095fe68f43bb0f7afc15b855a, type: 3}
+  - name: "\uD68C\uC0C12"
+    sprite: {fileID: 21300000, guid: efac1f728e396bf48bdf6213c545d0e8, type: 3}
+  - name: "\uD68C\uC0C13"
+    sprite: {fileID: 21300000, guid: 86db9f90fe14fc146a8cc9e2c668b31b, type: 3}
+  - name: "\uD68C\uC0C14"
+    sprite: {fileID: 21300000, guid: 10c3f27d24239cd4cbbc8dc5f77725f6, type: 3}
+  - name: "\uD68C\uC0C15"
+    sprite: {fileID: 0}
+  - name: "\uD68C\uC0C16"
+    sprite: {fileID: 0}
+  - name: "\uD68C\uC0C17"
+    sprite: {fileID: 21300000, guid: bf77b4a361d1e284b8d307f069fe2932, type: 3}
+  - name: "\uD68C\uC0C18"
+    sprite: {fileID: 21300000, guid: fb257fcba477c5f42a1351b1a081306a, type: 3}
+  - name: "FX_\uD5E4\uB4DC\uB77C\uC774\uD2B8"
+    sprite: {fileID: 21300000, guid: 8c1c773a033d08545b4eb1772744a059, type: 3}
+  - name: "UI_E\uD0A4"
+    sprite: {fileID: 21300000, guid: f36f9cf7b2d271c44a497fdb39c65ab8, type: 3}
+  - name: "UI_\uB290\uB08C\uD45C_0"
+    sprite: {fileID: 21300000, guid: acb1271f34cc4d14d980ad23a29a9f98, type: 3}
+  - name: "UI_\uB290\uB08C\uD45C_1"
+    sprite: {fileID: 21300000, guid: a0ec20a48e854a54ab23eed90fd8cf42, type: 3}
+  - name: "UI_\uB300\uD654\uCC3D"
+    sprite: {fileID: 21300000, guid: ea1fdd84027c61b4e9648e564d337ce3, type: 3}
+  - name: "UI_\uB450\uD1B5\uD6A8\uACFC"
+    sprite: {fileID: 21300000, guid: 2945f896e94a77c44a9f6786fa723ae6, type: 3}
+  - name: "UI_\uBC30\uD130\uB9AC_0"
+    sprite: {fileID: 21300000, guid: f3f6ea9a18b077d46bdfc11c5843efeb, type: 3}
+  - name: "UI_\uBC30\uD130\uB9AC_1"
+    sprite: {fileID: 21300000, guid: f1f134e02c4c8fc47be332e8110e302b, type: 3}
+  - name: "UI_\uBC30\uD130\uB9AC_2"
+    sprite: {fileID: 21300000, guid: 04dc35d1a1476724280e512959637894, type: 3}
+  - name: "UI_\uBC30\uD130\uB9AC_3"
+    sprite: {fileID: 21300000, guid: 44ae9339869b54243af9b58070907329, type: 3}
+  - name: "UI_\uBC30\uD130\uB9AC_4"
+    sprite: {fileID: 21300000, guid: ae0aeb35016d2604fb41eb37af1bcf17, type: 3}
+  - name: "UI_\uBE44\uBC00\uBC88\uD638\uCC3D"
+    sprite: {fileID: 21300000, guid: bda7695f691d56941aa6aed8dc169c5c, type: 3}
+  - name: "UI_\uBE44\uD6A8\uACFC_0"
+    sprite: {fileID: 21300000, guid: d7558dafa0197ed439d922b03ace0f88, type: 3}
+  - name: "UI_\uBE44\uD6A8\uACFC_1"
+    sprite: {fileID: 21300000, guid: d88f98872c0395c4a8dbf62075b38bc9, type: 3}
+  - name: "UI_\uBE44\uD6A8\uACFC_2"
+    sprite: {fileID: 21300000, guid: 4e5e923d44209fa4abe5e1958148ec83, type: 3}
+  - name: "UI_\uBE44\uD6A8\uACFC_3"
+    sprite: {fileID: 21300000, guid: bcbd8a114d317e549aa6e85bb1b8c917, type: 3}
+  - name: "UI_\uC120\uD0DD\uC9C0_0"
+    sprite: {fileID: 21300000, guid: 33366603094121541a7bc7f85bdaacb7, type: 3}
+  - name: "UI_\uC120\uD0DD\uC9C0_1"
+    sprite: {fileID: 21300000, guid: 97e98902c6dbafa47b292636ae4b2fb8, type: 3}
+  - name: "UI_\uC190\uC804\uB4F1\uBE5B"
+    sprite: {fileID: 21300000, guid: 9bfa46d8b8afd6a45b370342b718a314, type: 3}
+  - name: "UI_\uC774\uB984\uD45C"
+    sprite: {fileID: 21300000, guid: abe7d13dc7dc0cb458221643c39ad94f, type: 3}
+  - name: "UI_\uC778\uBCA4\uD1A0\uB9AC\uC544\uC774\uCF58_0"
+    sprite: {fileID: 21300000, guid: e3fb58e8c780bd549a3c21edd629081c, type: 3}
+  - name: "UI_\uC778\uBCA4\uD1A0\uB9AC\uC544\uC774\uCF58_1"
+    sprite: {fileID: 21300000, guid: d39e4ea16fa6de5408bbdaec1988fbc4, type: 3}
+  - name: "UI_\uC778\uBCA4\uD1A0\uB9AC\uC544\uC774\uCF58_2"
+    sprite: {fileID: 21300000, guid: d92d7fcbd74395f4b95c791fabf010b0, type: 3}
+  - name: "UI_\uC778\uBCA4\uD1A0\uB9AC\uC544\uC774\uCF58_3"
+    sprite: {fileID: 21300000, guid: 6402885191201d74aa39fc82283dd27f, type: 3}
+  - name: "UI_\uC778\uBCA4\uD1A0\uB9AC\uC544\uC774\uCF58_4"
+    sprite: {fileID: 21300000, guid: 5ae9bbbcfb35efc4c8fb463e1303aa65, type: 3}
+  - name: "UI_\uC778\uBCA4\uD1A0\uB9AC\uC544\uC774\uCF58_5"
+    sprite: {fileID: 21300000, guid: cdc9c10dffcb4574282b902fcc820ebd, type: 3}
+  - name: "UI_\uC778\uBCA4\uD1A0\uB9AC\uC544\uC774\uCF58_6"
+    sprite: {fileID: 21300000, guid: 0d6995f6b7f26d8498176e03a7496916, type: 3}
+  - name: "UI_\uC778\uBCA4\uD1A0\uB9AC\uC544\uC774\uCF58_7"
+    sprite: {fileID: 21300000, guid: 7a7b18092bec8ea4a90847b3c4577a07, type: 3}
+  - name: "UI_\uC778\uBCA4\uD1A0\uB9AC\uC544\uC774\uCF58_8"
+    sprite: {fileID: 21300000, guid: a9f3b41d2f3e7cc409658863504324fb, type: 3}
+  - name: "UI_\uC778\uBCA4\uD1A0\uB9AC\uC544\uC774\uCF58_9"
+    sprite: {fileID: 21300000, guid: 5902571e07c00824f979eb82ddfc2874, type: 3}
+  - name: "UI_\uC778\uBCA4\uD1A0\uB9AC\uCE78_0"
+    sprite: {fileID: 21300000, guid: 550c3ef68423ae64caab032faa3acb20, type: 3}
+  - name: "UI_\uC778\uBCA4\uD1A0\uB9AC\uCE78_1"
+    sprite: {fileID: 21300000, guid: 0ec979cc3cb10614e980dbc5bbd589da, type: 3}
+  - name: "UI_\uC7A5\uCE74\uB4DC\uD2C0"
+    sprite: {fileID: 21300000, guid: ccad59f09177ed54d9b7de511e3d3664, type: 3}
+  - name: "UI_\uC81C\uBAA9\uB85C\uACE0"
+    sprite: {fileID: 21300000, guid: d4bcf59e7b5ef0e439dd006cc799bc19, type: 3}
+  - name: "UI_\uC81C\uBAA9\uBC30\uACBD"
+    sprite: {fileID: 21300000, guid: c72c302fe99c3da4c8a0d31f44241fec, type: 3}
+  - name: "UI_\uCABD\uC9C0\uC9C0"
+    sprite: {fileID: 21300000, guid: 7c5515fe5fe77db49bdcf0f5d759d8d4, type: 3}
+  - name: "UI_\uCD9C\uD608\uD6A8\uACFC"
+    sprite: {fileID: 21300000, guid: ac208da3aac72db4cbf0a6b3c4469e02, type: 3}
+  - name: "UI_\uD3B8\uC9C0\uC9C0"
+    sprite: {fileID: 21300000, guid: abc61bc7a5be56f47af311e7f3ceb549, type: 3}
+  - name: "UI_\uD558\uD2B8_0"
+    sprite: {fileID: 21300000, guid: 15a9141588b85d94383ce867d779b896, type: 3}
+  - name: "UI_\uD558\uD2B8_1"
+    sprite: {fileID: 21300000, guid: 4ce69549b1087074dbe52799295d771d, type: 3}
+  - name: "UI_\uD558\uD2B8_2"
+    sprite: {fileID: 21300000, guid: d7e4091464d195d4b966c4bc1409fd30, type: 3}
+  - name: "UI_\uD68C\uC0C1\uC804\uD658"
+    sprite: {fileID: 21300000, guid: 03c30b14804994a4ab37467476a0ff3f, type: 3}
+  - name: "OBJ_307\uD638\uBB38"
+    sprite: {fileID: 21300000, guid: 5d51b481284519049bfb1f9426e6c5cf, type: 3}
+  - name: OBJ_TV
+    sprite: {fileID: 21300000, guid: 51a754a16d630e0498528df93aad9148, type: 3}
+  - name: "OBJ_\uAC15\uC544\uC9C0\uC778\uD615"
+    sprite: {fileID: 21300000, guid: 946ab20e69ca9604d856712d9f8fef83, type: 3}
+  - name: "OBJ_\uAC70\uC2E4\uC2DC\uACC4"
+    sprite: {fileID: 21300000, guid: 3409952604accab48a9058969269292a, type: 3}
+  - name: "OBJ_\uAC70\uC6B8"
+    sprite: {fileID: 21300000, guid: 01afaf16dbce7ec4bbe5d6a7a4219d2a, type: 3}
+  - name: "OBJ_\uAC80\uC740\uBC30\uB0AD"
+    sprite: {fileID: 21300000, guid: dcdce1427a299d14393f2bef504045d9, type: 3}
+  - name: "OBJ_\uACC4\uB780\uB9D0\uC774_\uBBF8\uC5ED\uAD6D"
+    sprite: {fileID: 21300000, guid: 98fb6003b8c06814aa7a50cd9330b20b, type: 3}
+  - name: "OBJ_\uACC4\uB7C9\uCEF5"
+    sprite: {fileID: 21300000, guid: 0af8fae90a228734eb9d7afd0d43d49d, type: 3}
+  - name: "OBJ_\uAD50\uC2E4\uC2DC\uACC4"
+    sprite: {fileID: 21300000, guid: 64abf81bab38e764b90c9cacedb65ea8, type: 3}
+  - name: "OBJ_\uAD50\uC2E4\uCC45\uC0C1"
+    sprite: {fileID: 21300000, guid: d21aaf74ec577854db9efa1d184a374c, type: 3}
+  - name: "OBJ_\uAD6C\uC2AC\uD1B5"
+    sprite: {fileID: 21300000, guid: 9f485131695612d46a2800d9e3b40240, type: 3}
+  - name: "OBJ_\uADF8\uB124"
+    sprite: {fileID: 21300000, guid: 5b7bb5d794de1f64e91e31f8e124685e, type: 3}
+  - name: "OBJ_\uADF8\uB9BC"
+    sprite: {fileID: 21300000, guid: ffa7f3177f06d014592dc1ea766fcab3, type: 3}
+  - name: "OBJ_\uAE68\uC9C4\uC548\uACBD"
+    sprite: {fileID: 21300000, guid: 2b33c7b0c0f16e14e8e3dc66e76d9a6e, type: 3}
+  - name: "OBJ_\uAF43\uBCD1\uCE74\uB4DC"
+    sprite: {fileID: 21300000, guid: c1114c32c607a5c458ca2161e5bb5649, type: 3}
+  - name: "OBJ_\uB04A\uC5B4\uC9C4\uD314\uCC0C"
+    sprite: {fileID: 21300000, guid: 5d28ab89e9fc62848a0dfece24a85770, type: 3}
+  - name: "OBJ_\uB0C9\uC7A5\uACE0"
+    sprite: {fileID: 21300000, guid: 18fadedcf6def1647a81176d448a59e8, type: 3}
+  - name: "OBJ_\uB178\uB780\uC6D0\uD53C\uC2A4"
+    sprite: {fileID: 21300000, guid: 9f04d2fbd481ab34dac154c26ec5fcd6, type: 3}
+  - name: "OBJ_\uB180\uC774\uBC29\uADF8\uB9BC"
+    sprite: {fileID: 21300000, guid: b6aba10e0fb43cc45bc24094d4e08399, type: 3}
+  - name: "OBJ_\uB208\uAE08\uC790"
+    sprite: {fileID: 21300000, guid: 96dc8766f59f8204cbde3004bf166c4d, type: 3}
+  - name: "OBJ_\uB2EC\uB825"
+    sprite: {fileID: 21300000, guid: c4da71584fd247c4492bc13e88370ace, type: 3}
+  - name: "OBJ_\uB450\uD1B5\uC57D"
+    sprite: {fileID: 21300000, guid: aa6898fc08dbec24d92a01279440445d, type: 3}
+  - name: "OBJ_\uB5A0\uC788\uB294\uBB3C\uAC74"
+    sprite: {fileID: 21300000, guid: 04a56239bb9e1ab4eaf3608dfdbcb174, type: 3}
+  - name: "OBJ_\uB5A1\uBCF6\uC774"
+    sprite: {fileID: 21300000, guid: d2c60f5ed77686340a4835dd69734495, type: 3}
+  - name: "OBJ_\uB5A8\uC5B4\uC9C4\uCC45"
+    sprite: {fileID: 21300000, guid: 6ef8fdfd95160884ea9af893be8a52ff, type: 3}
+  - name: "OBJ_\uB9C8\uC9C0\uB9C9\uD3B8\uC9C0"
+    sprite: {fileID: 21300000, guid: 325aa3b27e3a4554da62d1d47b23e1e5, type: 3}
+  - name: "OBJ_\uBA48\uCD98\uC2DC\uACC4"
+    sprite: {fileID: 21300000, guid: e365f40d021f5f64c8a2f7c7370ff1fe, type: 3}
+  - name: "OBJ_\uBB38"
+    sprite: {fileID: 21300000, guid: 0ec5b3198aa62c642b9b05a58c086d36, type: 3}
+  - name: "OBJ_\uBB38\uBC29\uAD6C\uC9C4\uC5F4\uB300"
+    sprite: {fileID: 21300000, guid: cf9fa375255fa314bb1fa6cdf8134fa7, type: 3}
+  - name: "OBJ_\uBC29\uBB38\uAC1D\uBA85\uBD80"
+    sprite: {fileID: 21300000, guid: 8ef25ed75e493df48ba6b346acd8145b, type: 3}
+  - name: "OBJ_\uBC29\uC1A1\uC2A4\uD53C\uCEE4"
+    sprite: {fileID: 21300000, guid: 460ec09f95e226146bb6cd3946a95a2e, type: 3}
+  - name: "OBJ_\uBC84\uC2A4\uC815\uB958\uC7A5"
+    sprite: {fileID: 21300000, guid: dd4ebc9ba18b61f45a4b81cc7d0403cf, type: 3}
+  - name: "OBJ_\uBC88\uD638\uC790\uBB3C\uC1E0"
+    sprite: {fileID: 21300000, guid: 7bf91e81542f8a747a3b248a9b005a97, type: 3}
+  - name: "OBJ_\uBCA4\uCE58"
+    sprite: {fileID: 21300000, guid: c0fd6add0c319ae48aea0c491787b6d6, type: 3}
+  - name: "OBJ_\uBCBD\uC2DC\uACC4_\uC6C0\uC9C1\uC784_0"
+    sprite: {fileID: 21300000, guid: 26479ac3c185be440bdc1b2d9630ce3e, type: 3}
+  - name: "OBJ_\uBCBD\uC2DC\uACC4_\uC6C0\uC9C1\uC784_1"
+    sprite: {fileID: 21300000, guid: 5648e3149c9dc904b820f280a9d7de53, type: 3}
+  - name: "OBJ_\uBCBD\uC2DC\uACC4_\uC6C0\uC9C1\uC784_2"
+    sprite: {fileID: 21300000, guid: 5b4a9f6f85bac3f48a46a735cdbbba85, type: 3}
+  - name: "OBJ_\uBCBD\uC2DC\uACC4_\uC6C0\uC9C1\uC784_3"
+    sprite: {fileID: 21300000, guid: 06f69cfbc3961574aa4885131e313fbb, type: 3}
+  - name: "OBJ_\uBCBD\uC2DC\uACC4_\uC6C0\uC9C1\uC784_4"
+    sprite: {fileID: 21300000, guid: 7775682e833c8ae48a5ffa13d5a66bb5, type: 3}
+  - name: "OBJ_\uBCBD\uC2DC\uACC4_\uC6C0\uC9C1\uC784_5"
+    sprite: {fileID: 21300000, guid: d0916dee8205e514ba96f7e21a2aab3c, type: 3}
+  - name: "OBJ_\uBCBD\uC2DC\uACC4_\uC6C0\uC9C1\uC784_6"
+    sprite: {fileID: 21300000, guid: 7887e78bc5d733b46916cdb648886c6d, type: 3}
+  - name: "OBJ_\uBCBD\uC2DC\uACC4_\uC6C0\uC9C1\uC784_7"
+    sprite: {fileID: 21300000, guid: 4101bd1be7c68bf4c8b327cd2923b7f1, type: 3}
+  - name: "OBJ_\uBCBD\uC2DC\uACC4_\uC6C0\uC9C1\uC784_8"
+    sprite: {fileID: 21300000, guid: e046100afe2485a4bbe5f5fba198c629, type: 3}
+  - name: "OBJ_\uBCBD\uC2DC\uACC4_\uC6C0\uC9C1\uC784_9"
+    sprite: {fileID: 21300000, guid: 035f5a6d5999cfd4594d3624a13788f0, type: 3}
+  - name: "OBJ_\uBCBD\uC2DC\uACC4_\uC6C0\uC9C1\uC784_10"
+    sprite: {fileID: 21300000, guid: 2ddc1a36ad541ff499389492c7719bbf, type: 3}
+  - name: "OBJ_\uBCBD\uC2DC\uACC4_\uC6C0\uC9C1\uC784_11"
+    sprite: {fileID: 21300000, guid: 3bf08114f3051aa4fbf0fc2e094b5992, type: 3}
+  - name: "OBJ_\uBCC4\uAD6C\uC2AC"
+    sprite: {fileID: 21300000, guid: f07ad8852675e6241ad28d190eddd0fa, type: 3}
+  - name: "OBJ_\uBCD1\uC6D0\uCE68\uB300"
+    sprite: {fileID: 21300000, guid: 76a20a378ab10ae4fa2b60edfc425f3c, type: 3}
+  - name: "OBJ_\uBD84\uD544\uD654\uC0B4\uD45C"
+    sprite: {fileID: 21300000, guid: 0da5b4747a3cd3d47a1193e53fb2a2fd, type: 3}
+  - name: "OBJ_\uBD95\uB300"
+    sprite: {fileID: 21300000, guid: 8bdb9db61921003458eec6288c2cdc7d, type: 3}
+  - name: "OBJ_\uBE44\uC0C1\uBB38"
+    sprite: {fileID: 21300000, guid: 7f11f28c58a8eb144ad2d4f0d12a1fe0, type: 3}
+  - name: "OBJ_\uBE48\uBCD1"
+    sprite: {fileID: 21300000, guid: 27ff02b774c9477499a4a916ace3aca4, type: 3}
+  - name: "OBJ_\uBE48\uBD09\uD22C"
+    sprite: {fileID: 21300000, guid: 3f6da37837c921e46a61bec75a510c7a, type: 3}
+  - name: "OBJ_\uC0AC\uBB3C\uD568"
+    sprite: {fileID: 21300000, guid: dde41a04903f4134d91dcc6dff4ce666, type: 3}
+  - name: "OBJ_\uC0AC\uC9C4\uAD00\uC561\uC790"
+    sprite: {fileID: 21300000, guid: 4fd7ed9d2f9161d47bfa2fe674c604bb, type: 3}
+  - name: "OBJ_\uC0AC\uC9C4\uC561\uC790"
+    sprite: {fileID: 21300000, guid: 4199ff6b1d4613d43aeaffe7d9f22a06, type: 3}
+  - name: "OBJ_\uC0BD"
+    sprite: {fileID: 21300000, guid: c4ebd2f87674a3e49b8f478c9b0964a3, type: 3}
+  - name: "OBJ_\uC0C1\uC790_\uB3D9\uC0DD\uBB3C\uAC74"
+    sprite: {fileID: 21300000, guid: 3fa78f59b5d0a734292a44fc053043ef, type: 3}
+  - name: "OBJ_\uC11C\uB958\uC120\uBC18"
+    sprite: {fileID: 21300000, guid: 3aaa671a49906d6418280f17cc29eecc, type: 3}
+  - name: "OBJ_\uC131\uC801\uD45C"
+    sprite: {fileID: 21300000, guid: 1058a6b8ed5627746813bb08e06d6fc4, type: 3}
+  - name: "OBJ_\uC154\uD130_0"
+    sprite: {fileID: 21300000, guid: 34c6e11aac46b0f4b8fb27b9ff7fc827, type: 3}
+  - name: "OBJ_\uC154\uD130_1"
+    sprite: {fileID: 21300000, guid: 8d4b257fb67eece4fb3b460e941d31db, type: 3}
+  - name: "OBJ_\uC154\uD130_2"
+    sprite: {fileID: 21300000, guid: 498f946882bc3f6419d4cbbff534c106, type: 3}
+  - name: "OBJ_\uC18C\uD30C"
+    sprite: {fileID: 21300000, guid: 8fd90b50fe9bdd146be670a59d2fa170, type: 3}
+  - name: "OBJ_\uC190\uC804\uB4F1"
+    sprite: {fileID: 21300000, guid: a0c718360c8a24b4ba3faa78742dc67a, type: 3}
+  - name: "OBJ_\uC2A4\uC704\uCE58"
+    sprite: {fileID: 21300000, guid: a69ceef7f3f28e64cb61c5cac709cbe8, type: 3}
+  - name: "OBJ_\uC2A4\uC704\uCE58\uD310"
+    sprite: {fileID: 21300000, guid: 3f37cef52572d7149913c6b82c90c27c, type: 3}
+  - name: "OBJ_\uC2DC\uCCB4"
+    sprite: {fileID: 21300000, guid: 1def5b24a11a57c428fa4ad5b6bbfc6b, type: 3}
+  - name: "OBJ_\uC2E0\uBC1C"
+    sprite: {fileID: 21300000, guid: bbc6194cbf5581942b39574e1ab746ca, type: 3}
+  - name: "OBJ_\uC2E0\uD638\uB4F1_0"
+    sprite: {fileID: 21300000, guid: 7854b5391faabfe4ba5f3bb3c7b78e62, type: 3}
+  - name: "OBJ_\uC2E0\uD638\uB4F1_1"
+    sprite: {fileID: 21300000, guid: c922f0f6a5527dd43b2923c8765be7f4, type: 3}
+  - name: "OBJ_\uC2E0\uD638\uB4F1_2"
+    sprite: {fileID: 21300000, guid: 7034b0c9618313d469f1e8de0d786e95, type: 3}
+  - name: "OBJ_\uC3DF\uC544\uC9C4\uCEE4\uD53C"
+    sprite: {fileID: 21300000, guid: 82d1b8632544eed4fa9eb75574794409, type: 3}
+  - name: "OBJ_\uC4F0\uB2E4\uB9CC\uD3B8\uC9C0"
+    sprite: {fileID: 21300000, guid: c9400fcdcc3a7e843b8e911aab09866d, type: 3}
+  - name: "OBJ_\uC548\uACBD"
+    sprite: {fileID: 21300000, guid: 655e159448799094bbc1b046b72d7b73, type: 3}
+  - name: "OBJ_\uC548\uB0B4\uB3C4"
+    sprite: {fileID: 21300000, guid: d90ebf56814e13c4c80f6d48442d3b60, type: 3}
+  - name: "OBJ_\uC57C\uAD11\uBCC4"
+    sprite: {fileID: 21300000, guid: 824687e3d138b8346925969fc3bc9021, type: 3}
+  - name: "OBJ_\uC591\uC740\uB0C4\uBE44"
+    sprite: {fileID: 21300000, guid: 634e86e4f0269da4bb2f87e671b4e54c, type: 3}
+  - name: "OBJ_\uC601\uC218\uC99D"
+    sprite: {fileID: 21300000, guid: 26f05e6203f659441be432381bae22af, type: 3}
+  - name: "OBJ_\uC601\uC815\uC0AC\uC9C4"
+    sprite: {fileID: 21300000, guid: 3e334e8a3d4114a43befbb2683713412, type: 3}
+  - name: "OBJ_\uC601\uD654\uD45C"
+    sprite: {fileID: 21300000, guid: 97fb2ca46587f7c429bf8c27e963746f, type: 3}
+  - name: "OBJ_\uC758\uC790"
+    sprite: {fileID: 21300000, guid: 8fd0f147344e5c140ae25b640aebf11a, type: 3}
+  - name: "OBJ_\uC774\uCE35\uCE68\uB300"
+    sprite: {fileID: 21300000, guid: a1e5b0684bc92dc45ac511f1181cd070, type: 3}
+  - name: "OBJ_\uC790\uD310\uAE30"
+    sprite: {fileID: 21300000, guid: 0cb013b2f8678344bad4c76cff792778, type: 3}
+  - name: "OBJ_\uC7A5\uB09C\uAC10\uB85C\uBD07"
+    sprite: {fileID: 21300000, guid: ad189729e441482469c2dbc9fc7acb74, type: 3}
+  - name: "OBJ_\uC804\uBD07\uB300"
+    sprite: {fileID: 21300000, guid: 3919d3233755ee84d9ec698866dc25a2, type: 3}
+  - name: "OBJ_\uC878\uC5C5\uC0AC\uC9C4"
+    sprite: {fileID: 21300000, guid: 21b8f1b971503ce429e934d80af7c544, type: 3}
+  - name: "OBJ_\uC9C4\uB8CC\uAE30\uB85D"
+    sprite: {fileID: 21300000, guid: 1d41a0b0b6dd77c49b9d27cececcdaac, type: 3}
+  - name: "OBJ_\uCABD\uC9C0"
+    sprite: {fileID: 21300000, guid: 7df22e9e5447d7b45865427bea8e4373, type: 3}
+  - name: "OBJ_\uCC45\uC0C1"
+    sprite: {fileID: 21300000, guid: 16eae2e58937d804b97213a1184d4aa6, type: 3}
+  - name: "OBJ_\uCC45\uC7A5"
+    sprite: {fileID: 21300000, guid: eb969811dc0c94240bbb1a78647e651d, type: 3}
+  - name: "OBJ_\uCCB4\uC721\uBCF5"
+    sprite: {fileID: 21300000, guid: e1719b2f3511fa04f9fe2d7f2c8b8b31, type: 3}
+  - name: "OBJ_\uCD1B\uBD88_0"
+    sprite: {fileID: 21300000, guid: a8e4001e29d474343a51893fa5b9a851, type: 3}
+  - name: "OBJ_\uCD1B\uBD88_1"
+    sprite: {fileID: 21300000, guid: 55e220f01dcc14746a5cf4f539d00dcb, type: 3}
+  - name: "OBJ_\uCD1B\uBD88_2"
+    sprite: {fileID: 21300000, guid: bcb15b30ab86bed46b5b24355424fcb0, type: 3}
+  - name: "OBJ_\uCD9C\uC11D\uBD80"
+    sprite: {fileID: 21300000, guid: e3a83c6d562755d47a275abf99db0e3f, type: 3}
+  - name: "OBJ_\uCE60\uD310\uC2DC\uAC04\uD45C"
+    sprite: {fileID: 21300000, guid: 8f09fc191a2eb57419c21d7dfdbf85b0, type: 3}
+  - name: "OBJ_\uCEE4\uD53C\uAC04\uD310"
+    sprite: {fileID: 21300000, guid: 872d1ba7671a0f041abf82713be8fdc0, type: 3}
+  - name: "OBJ_\uCEE4\uD53C\uB450\uC794"
+    sprite: {fileID: 21300000, guid: 70b4e5965ce6f534e9288989cef1adba, type: 3}
+  - name: "OBJ_\uD070\uB098\uBB34"
+    sprite: {fileID: 21300000, guid: 390e437bc42f10f40b98af062018ed64, type: 3}
+  - name: "OBJ_\uD0C0\uC784\uCEA1\uC290"
+    sprite: {fileID: 21300000, guid: 3243ff7d4f2a0a944a38305946ad97fc, type: 3}
+  - name: "OBJ_\uD0C8\uC758\uC2E4"
+    sprite: {fileID: 21300000, guid: a3b774b5781378843847d2f3748f45c4, type: 3}
+  - name: "OBJ_\uD2B8\uB7ED"
+    sprite: {fileID: 21300000, guid: cd83f87ac81e9b5448a032024f07e52d, type: 3}
+  - name: "OBJ_\uD314\uCC0C"
+    sprite: {fileID: 21300000, guid: 0da7dc633b6bf6c48957e6050e4f77e8, type: 3}
+  - name: "OBJ_\uD3B8\uC9C0\uBD09\uD22C"
+    sprite: {fileID: 21300000, guid: 4b5687394c66aa64f8ea223b074bf4f8, type: 3}
+  - name: "OBJ_\uD3B8\uC9C0\uC0C1\uC790"
+    sprite: {fileID: 21300000, guid: 4417ece6c8c75e041881e8fa473803d7, type: 3}
+  - name: "OBJ_\uD54F\uBC29\uC6B8_0"
+    sprite: {fileID: 21300000, guid: 53bc75f7b0b03784fb7832a7b9ce1077, type: 3}
+  - name: "OBJ_\uD54F\uBC29\uC6B8_1"
+    sprite: {fileID: 21300000, guid: d96c13a42bb5a8143bddd5ab7b3e9b31, type: 3}
+  - name: "OBJ_\uD54F\uBC29\uC6B8_2"
+    sprite: {fileID: 21300000, guid: 92d57f5a7029ab3418dc4e7ce2fc358b, type: 3}
+  - name: "OBJ_\uD558\uB298\uC0C9\uB2C8\uD2B8"
+    sprite: {fileID: 21300000, guid: aaa501974cc0b3b4ba98f3c0b344ac86, type: 3}
+  - name: "OBJ_\uD658\uAE30\uAD6C"
+    sprite: {fileID: 21300000, guid: b7d667744663fdd4d87514a59945d92c, type: 3}
+  - name: "OBJ_\uD720\uCCB4\uC5B4"
+    sprite: {fileID: 21300000, guid: 0ded3ee87e270254da4085131a0526a3, type: 3}
+  - name: "FACE_\uB0A8\uC790"
+    sprite: {fileID: 21300000, guid: 58965bb61a7309c4ba2209152b6dfc9d, type: 3}
+  - name: "FACE_\uB3D9\uC0DD_calm_sad"
+    sprite: {fileID: 21300000, guid: 85ed06ff3f436a74ea12f1f0dd586bb6, type: 3}
+  - name: "FACE_\uB3D9\uC0DD_crying"
+    sprite: {fileID: 21300000, guid: 6a178e1bcaaa2264dab82504872ec5b1, type: 3}
+  - name: "FACE_\uB3D9\uC0DD_grin"
+    sprite: {fileID: 21300000, guid: c32496cb6eb75e048b22281c131c87db, type: 3}
+  - name: "FACE_\uB3D9\uC0DD_normal"
+    sprite: {fileID: 21300000, guid: b89c133f40448ac4eb38d0d8f2ff5cc6, type: 3}
+  - name: "FACE_\uB3D9\uC0DD_pout"
+    sprite: {fileID: 21300000, guid: ed75e87fe16a2274bbe7ef6ec943a74b, type: 3}
+  - name: "FACE_\uB3D9\uC0DD_teary_smile"
+    sprite: {fileID: 21300000, guid: a41909728767b4d478893f45cdd95b28, type: 3}
+  - name: "FACE_\uB3D9\uC0DD_worried"
+    sprite: {fileID: 21300000, guid: 77f0891de3e153b41b28243a368683fe, type: 3}
+  - name: "FACE_\uC8FC\uC778\uACF5_crying"
+    sprite: {fileID: 21300000, guid: 895b6560b10eb224893aa04b7215cc7a, type: 3}
+  - name: "FACE_\uC8FC\uC778\uACF5_normal"
+    sprite: {fileID: 21300000, guid: bff6527c1ebf03048ac110d5ac712cf4, type: 3}
+  - name: "FACE_\uC8FC\uC778\uACF5_pain"
+    sprite: {fileID: 21300000, guid: cc2acfadbb707e54ca08ec8aed49572b, type: 3}
+  - name: "FACE_\uC8FC\uC778\uACF5_sad"
+    sprite: {fileID: 21300000, guid: 5e0b790ca5069e54f97bb166c6506bb2, type: 3}
+  - name: "FACE_\uC8FC\uC778\uACF5_shock"
+    sprite: {fileID: 21300000, guid: aa7c12da7a8be4942af6dc0dec15e8e5, type: 3}
+  - name: "FACE_\uC8FC\uC778\uACF5_smile"
+    sprite: {fileID: 21300000, guid: def9d09336d82f2448d76e2a8d622025, type: 3}
+  - name: "END_A1_\uAE68\uC5B4\uB09C\uCABD"
+    sprite: {fileID: 21300000, guid: bf77b4a361d1e284b8d307f069fe2932, type: 3}
+  - name: "END_A2_\uD63C\uC790"
+    sprite: {fileID: 21300000, guid: 0e0af227acf73574db70c587f8eed8d3, type: 3}
+  - name: "END_B1_\uB0A8\uACA8\uC9C4\uCABD"
+    sprite: {fileID: 21300000, guid: fb257fcba477c5f42a1351b1a081306a, type: 3}
+  - name: "END_B2_\uD750\uB9BF\uD568"
+    sprite: {fileID: 21300000, guid: 52580fb5c28b2484082db4e707b9a5c7, type: 3}
+  - name: "END_C_\uB2A6\uC740\uCABD"
+    sprite: {fileID: 21300000, guid: a2f6b76a629234b4b8a462b4d95c20f0, type: 3}
+  - name: "END_D_\uC606\uC9D1\uB450\uCC44"
+    sprite: {fileID: 21300000, guid: 2b839995799979749884d27a4155caad, type: 3}
+  - name: "END_\uD0C0\uC774\uD2C0_\uD314\uCC0C\uB450\uAC1C"
+    sprite: {fileID: 21300000, guid: 9f911feee1e4fa74ba4e0f61843af16f, type: 3}
+  - name: CH_01
+    sprite: {fileID: 21300000, guid: 4e5e0a6244aaff448803ed5282802679, type: 3}
+  - name: CH_02
+    sprite: {fileID: 21300000, guid: 5cb6b882a7c6593488c9a97c71f45aa6, type: 3}
+  - name: CH_03
+    sprite: {fileID: 21300000, guid: 55fcfabe9b704774392243778034c0ab, type: 3}
+  - name: CH_04
+    sprite: {fileID: 21300000, guid: 1450962145311f740951b3094cef90ee, type: 3}
+  - name: CH_05
+    sprite: {fileID: 21300000, guid: d01df75cd897ed445b1a57124c5f199f, type: 3}
+  - name: CH_06
+    sprite: {fileID: 21300000, guid: 345ab061086ddff4c863eeebe19da392, type: 3}
+  - name: CH_07
+    sprite: {fileID: 21300000, guid: d43ec01857705714f836626a53f55a45, type: 3}
+  - name: CH_08
+    sprite: {fileID: 21300000, guid: 9ebff21072364ff41b49de91fc5ce411, type: 3}
+  - name: CH_09
+    sprite: {fileID: 21300000, guid: 811d76dd68aa3d644bc41cc748a451de, type: 3}
+  - name: "INT_\uB9C9\uAC04"
+    sprite: {fileID: 21300000, guid: 3c65928e4c6e7c547a15bb7be547b5e4, type: 3}
+  - name: "CHAR_\uAC80\uC740\uC637\uC5B4\uB978_idle_0"
+    sprite: {fileID: 21300000, guid: a4994cfd6d8619046b52767877fdac46, type: 3}
+  - name: "CHAR_\uAC80\uC740\uC637\uC5B4\uB978_idle_1"
+    sprite: {fileID: 21300000, guid: a3bb549aff38ebd47b26541c1f7b2e14, type: 3}
+  - name: "CHAR_\uAC80\uC740\uC637\uC5B4\uB978_idle_2"
+    sprite: {fileID: 21300000, guid: 00f0a69616014324bb7ae612fae51ca1, type: 3}
+  - name: "CHAR_\uAC80\uC740\uC637\uC5B4\uB978_idle_3"
+    sprite: {fileID: 21300000, guid: 302c036ca6fde3a48b07397d4a50e676, type: 3}
+  - name: "CHAR_\uAC80\uC740\uC637\uC5B4\uB978_idle_4"
+    sprite: {fileID: 21300000, guid: 33f96da72d037a442930815f0d9db256, type: 3}
+  - name: "CHAR_\uAC80\uC740\uC637\uC5B4\uB978_idle_5"
+    sprite: {fileID: 21300000, guid: 689a98d383b614c40a6eb52601a0f7aa, type: 3}
+  - name: "CHAR_\uAC80\uC740\uC637\uC5B4\uB978_idle_6"
+    sprite: {fileID: 21300000, guid: 8db62e73e434ca542b9f1fd2c7853f21, type: 3}
+  - name: "CHAR_\uAC80\uC740\uC637\uC5B4\uB978_idle_7"
+    sprite: {fileID: 21300000, guid: b6c9fbf2157a2414a95c1ad8e4f03965, type: 3}
+  - name: "CHAR_\uAC80\uC740\uC637\uC5B4\uB978_idle_8"
+    sprite: {fileID: 21300000, guid: 5de31f63678acdd4d94a54cac4fcdc43, type: 3}
+  - name: "CHAR_\uAC80\uC740\uC637\uC5B4\uB978_idle_9"
+    sprite: {fileID: 21300000, guid: a7ea0621a66843344a6ef20aa4ac907a, type: 3}
+  - name: "CHAR_\uAC80\uC740\uC637\uC5B4\uB978_idle_10"
+    sprite: {fileID: 21300000, guid: 09093ed7d620bcd4bbb17dde120eba88, type: 3}
+  - name: "CHAR_\uAC80\uC740\uC637\uC5B4\uB978_idle_11"
+    sprite: {fileID: 21300000, guid: dccc9b08ecbf65a4fbee6e224b2bfd95, type: 3}
+  - name: "CHAR_\uAC80\uC740\uC637\uC5B4\uB978_reach_0"
+    sprite: {fileID: 21300000, guid: df0b079b624b69845b68e9adf86aac11, type: 3}
+  - name: "CHAR_\uAC80\uC740\uC637\uC5B4\uB978_reach_1"
+    sprite: {fileID: 21300000, guid: 623924eb342200f43bc6a3866a67d3e2, type: 3}
+  - name: "CHAR_\uAC80\uC740\uC637\uC5B4\uB978_reach_2"
+    sprite: {fileID: 21300000, guid: a4e0a6eb3f8d57542bcb6cd5cd26e6b3, type: 3}
+  - name: "CHAR_\uAC80\uC740\uC637\uC5B4\uB978_reach_3"
+    sprite: {fileID: 21300000, guid: 7d953e122498ceb4481c4a6a307ff20f, type: 3}
+  - name: "CHAR_\uAC80\uC740\uC637\uC5B4\uB978_ref"
+    sprite: {fileID: 21300000, guid: 3ec712c8735a1054fabd901f379abf1d, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_actions_0"
+    sprite: {fileID: 21300000, guid: 815bea8088d7c12458f9ec6998c256b0, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_actions_1"
+    sprite: {fileID: 21300000, guid: c6391186dbd15ee40b96e84339129426, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_actions_2"
+    sprite: {fileID: 21300000, guid: f7db86c5d0a5b4c4fb55f2bbdae7ff3a, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_actions_3"
+    sprite: {fileID: 21300000, guid: 2e3cf397ba26b1549a88a8f1dc1daa31, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_actions_4"
+    sprite: {fileID: 21300000, guid: 445f5e960ce39cd439327fcad134147e, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_actions_5"
+    sprite: {fileID: 21300000, guid: afab3418f606b3c42ae68d3abd34e00b, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_ref"
+    sprite: {fileID: 21300000, guid: 45e2edabbf6525f47a137d0ad2076168, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_walk_down_0"
+    sprite: {fileID: 21300000, guid: 3911cd4a515db1f40b3888573a8663df, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_walk_down_1"
+    sprite: {fileID: 21300000, guid: 778c1d3355864c9469759ebc099b5091, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_walk_down_2"
+    sprite: {fileID: 21300000, guid: 974d2fbaff83e8a4288890c5fe59486c, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_walk_down_3"
+    sprite: {fileID: 21300000, guid: fcd9bcedb0a494d468d952a4dc473019, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_walk_left_0"
+    sprite: {fileID: 21300000, guid: 9c3575811b9701041b4721897397906f, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_walk_left_1"
+    sprite: {fileID: 21300000, guid: 0df3949ed0f615a44b7f7ba0e8f86cef, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_walk_left_2"
+    sprite: {fileID: 21300000, guid: b57bfbb678ba9bd49a0b3aebd9788095, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_walk_left_3"
+    sprite: {fileID: 21300000, guid: 92f9c821abe807a4db84886574d7620d, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_walk_right_0"
+    sprite: {fileID: 21300000, guid: 4f64ec6a24653d24a8e3bea2acc3e57d, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_walk_right_1"
+    sprite: {fileID: 21300000, guid: 4b8000c2d38e6c346b2a604af3d9864a, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_walk_right_2"
+    sprite: {fileID: 21300000, guid: f2860fb315a10964793198acf1fd5ae9, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_walk_right_3"
+    sprite: {fileID: 21300000, guid: 958ef14fad5b4624688e3a583947bed8, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_walk_up_0"
+    sprite: {fileID: 21300000, guid: e662cfc3dc9746346ad32175640bd385, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_walk_up_1"
+    sprite: {fileID: 21300000, guid: fa181809d18a8ac45858bf2171b0a016, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_walk_up_2"
+    sprite: {fileID: 21300000, guid: 7ce8b1f6c7de08c4aaacb931d0ec6a34, type: 3}
+  - name: "CHAR_\uACBD\uBE44\uC6D0_walk_up_3"
+    sprite: {fileID: 21300000, guid: 081c162b2c1200a449d5c39f15e0e330, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_chase_down_0"
+    sprite: {fileID: 21300000, guid: b662542bd187a8b489907f79db672720, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_chase_down_1"
+    sprite: {fileID: 21300000, guid: bf985f66654f6f54ab0be67debdba892, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_chase_down_2"
+    sprite: {fileID: 21300000, guid: ea292ee7e8e616f47a6cab25fd3df7fa, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_chase_down_3"
+    sprite: {fileID: 21300000, guid: 924fc06124a64d545ba3fd03c980d6b0, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_chase_left_0"
+    sprite: {fileID: 21300000, guid: dd25df1de14999a4cb1bb285ff60f04f, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_chase_left_1"
+    sprite: {fileID: 21300000, guid: 1a04aefbedd153d49b26859375dd3dac, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_chase_left_2"
+    sprite: {fileID: 21300000, guid: 06a671b5cebb63c4ab4162fd113ca74c, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_chase_left_3"
+    sprite: {fileID: 21300000, guid: 0566ab6c143ae5b49a214f5001e1f428, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_chase_right_0"
+    sprite: {fileID: 21300000, guid: 7ab831631e24ee24a9b0f222e993bbae, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_chase_right_1"
+    sprite: {fileID: 21300000, guid: d2e3620f453135e40841487a99f31da0, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_chase_right_2"
+    sprite: {fileID: 21300000, guid: 00faa7b618eb9c14ebc8c8506d84b3bf, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_chase_right_3"
+    sprite: {fileID: 21300000, guid: 0397e104920f1c44db0be35d70f7f040, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_chase_up_0"
+    sprite: {fileID: 21300000, guid: d5e6f91360d6cf74f85bbc66042c22b4, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_chase_up_1"
+    sprite: {fileID: 21300000, guid: 9cd40296bbeb825458facc3ea43a9f37, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_chase_up_2"
+    sprite: {fileID: 21300000, guid: 8689bb6771ac80c44b6d18e6b11396fc, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_chase_up_3"
+    sprite: {fileID: 21300000, guid: a4ac0a559aa0d5a4c9ad9cd2cf5693c6, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_flinch_0"
+    sprite: {fileID: 21300000, guid: 595fd0e3663f53443a892ad26c34e2aa, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_flinch_1"
+    sprite: {fileID: 21300000, guid: b0c7268f582ba9a4f95cc557b99b1a4d, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_flinch_2"
+    sprite: {fileID: 21300000, guid: 56e8dbbee7a5d23438a2650f412590d6, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_flinch_3"
+    sprite: {fileID: 21300000, guid: 9708346647d89a84a92ddf8700d54131, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_flinch_4"
+    sprite: {fileID: 21300000, guid: afa18690743c8e344b2fb3d73b735713, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_flinch_5"
+    sprite: {fileID: 21300000, guid: f52c9967b2b2f7a47928029497028d59, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_ref"
+    sprite: {fileID: 21300000, guid: 0c1625c8db15b674ab84f774403fb5a3, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_search_0"
+    sprite: {fileID: 21300000, guid: ffa488e8cc3ae3d47bf3539a17793333, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_search_1"
+    sprite: {fileID: 21300000, guid: 81e4844c2effc0a4588bdc8c17844237, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_search_2"
+    sprite: {fileID: 21300000, guid: 16ebb049c1398f84b92f8cb2ba706265, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_search_3"
+    sprite: {fileID: 21300000, guid: 255cc26d932bfd24693aadf563215346, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_walk_down_0"
+    sprite: {fileID: 21300000, guid: 687a09edac5a508449a58c562be3bc4f, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_walk_down_1"
+    sprite: {fileID: 21300000, guid: 2d6705d8b620ead40bb4b44700d4626d, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_walk_down_2"
+    sprite: {fileID: 21300000, guid: 358c44a937bd544489f5427d23db83a0, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_walk_down_3"
+    sprite: {fileID: 21300000, guid: 5354393bb7d885542b149972b2c2e912, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_walk_left_0"
+    sprite: {fileID: 21300000, guid: 960bfccae66794a4da41a68704f2322f, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_walk_left_1"
+    sprite: {fileID: 21300000, guid: c877ae43df837cb4c9145b5b8266940b, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_walk_left_2"
+    sprite: {fileID: 21300000, guid: ed991fd2c52bdb942be95b05792ec3ff, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_walk_left_3"
+    sprite: {fileID: 21300000, guid: 7c31d8e5ba133d548a011b26e2fa789d, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_walk_right_0"
+    sprite: {fileID: 21300000, guid: f10154476cb8d194eb8050a3c1896d61, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_walk_right_1"
+    sprite: {fileID: 21300000, guid: 056466b92d1e9c0499645d6a29c8d26b, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_walk_right_2"
+    sprite: {fileID: 21300000, guid: 2340b535f0428ac449e3c1bf7bcf5a29, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_walk_right_3"
+    sprite: {fileID: 21300000, guid: 35ce58f947d9ca0428ae15b20dd6242b, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_walk_up_0"
+    sprite: {fileID: 21300000, guid: 8a4e648350fec0749b52344fe85a23c8, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_walk_up_1"
+    sprite: {fileID: 21300000, guid: a05938b451f1c5748bdfa27be9f3cd4e, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_walk_up_2"
+    sprite: {fileID: 21300000, guid: 8dc4a732171f59f44941181cd86ea53b, type: 3}
+  - name: "CHAR_\uAD34\uBB3C_walk_up_3"
+    sprite: {fileID: 21300000, guid: 06de39e0f3207cb4cbd6f20a52bb7940, type: 3}
+  - name: "CHAR_\uB0A8\uC790_appear_0"
+    sprite: {fileID: 21300000, guid: f7d087ddb5af4e5429bba2a33c496f73, type: 3}
+  - name: "CHAR_\uB0A8\uC790_appear_1"
+    sprite: {fileID: 21300000, guid: f12c8c0f36463a248bd8fd163ccb06c2, type: 3}
+  - name: "CHAR_\uB0A8\uC790_appear_2"
+    sprite: {fileID: 21300000, guid: d19da146205039e41972d417b52bcecc, type: 3}
+  - name: "CHAR_\uB0A8\uC790_appear_3"
+    sprite: {fileID: 21300000, guid: ae5fd3c6ed04d0b408036c91b203b242, type: 3}
+  - name: "CHAR_\uB0A8\uC790_appear_4"
+    sprite: {fileID: 21300000, guid: 33e793cc8ac0b114ea3fb52078b4fda4, type: 3}
+  - name: "CHAR_\uB0A8\uC790_appear_5"
+    sprite: {fileID: 21300000, guid: e19e74c1f5b57b944928861e1802cae4, type: 3}
+  - name: "CHAR_\uB0A8\uC790_guide_0"
+    sprite: {fileID: 21300000, guid: b1043dc9254f57548bd58814f7c16ac4, type: 3}
+  - name: "CHAR_\uB0A8\uC790_guide_1"
+    sprite: {fileID: 21300000, guid: e7f9f750560f03a46b4423aafaefa5b3, type: 3}
+  - name: "CHAR_\uB0A8\uC790_guide_2"
+    sprite: {fileID: 21300000, guid: 42b7756839288e14fb6b5e7671b6292d, type: 3}
+  - name: "CHAR_\uB0A8\uC790_guide_3"
+    sprite: {fileID: 21300000, guid: 564d40977eef30a45ad1687fb8d42dbc, type: 3}
+  - name: "CHAR_\uB0A8\uC790_guide_4"
+    sprite: {fileID: 21300000, guid: 60c6e84e494c5f44eb456c60a5db3b02, type: 3}
+  - name: "CHAR_\uB0A8\uC790_guide_5"
+    sprite: {fileID: 21300000, guid: da1ce46a01875074c98fef904c309ee1, type: 3}
+  - name: "CHAR_\uB0A8\uC790_guide_6"
+    sprite: {fileID: 21300000, guid: ee1d8f2e71b96ab45962e7c2c1d5c0d3, type: 3}
+  - name: "CHAR_\uB0A8\uC790_guide_7"
+    sprite: {fileID: 21300000, guid: b42609fdd68352645bb499432ae20d08, type: 3}
+  - name: "CHAR_\uB0A8\uC790_note_0"
+    sprite: {fileID: 21300000, guid: 4b1d2b21ae31fb345bf359d0b8a37d3f, type: 3}
+  - name: "CHAR_\uB0A8\uC790_note_1"
+    sprite: {fileID: 21300000, guid: 16157a86dac98004d8b842e940ed19af, type: 3}
+  - name: "CHAR_\uB0A8\uC790_note_2"
+    sprite: {fileID: 21300000, guid: bec1452144af155409001ba91876e48a, type: 3}
+  - name: "CHAR_\uB0A8\uC790_ref"
+    sprite: {fileID: 21300000, guid: 45867eb2a3c45764684b68b67d1ea14b, type: 3}
+  - name: "CHAR_\uB0A8\uC790_reveal_0"
+    sprite: {fileID: 21300000, guid: 2999a8f8d3f80384285f4240c0e8d15b, type: 3}
+  - name: "CHAR_\uB0A8\uC790_reveal_1"
+    sprite: {fileID: 21300000, guid: da64326de7706c642b1c593d8f9ec5e9, type: 3}
+  - name: "CHAR_\uB0A8\uC790_reveal_2"
+    sprite: {fileID: 21300000, guid: 8572360309db1eb4faca343d211cce1a, type: 3}
+  - name: "CHAR_\uB0A8\uC790_reveal_3"
+    sprite: {fileID: 21300000, guid: 9e78c6f3e8cb5e04c8272a58dc20f2e5, type: 3}
+  - name: "CHAR_\uB0A8\uC790_reveal_4"
+    sprite: {fileID: 21300000, guid: c30956991a9e9a2488dd2fcafab77f57, type: 3}
+  - name: "CHAR_\uB0A8\uC790_reveal_5"
+    sprite: {fileID: 21300000, guid: a4ea1e256c512e249b09a73324f13c95, type: 3}
+  - name: "CHAR_\uB0A8\uC790_umbrella_0"
+    sprite: {fileID: 21300000, guid: f4d7a990c71c03e47b316253a560e9de, type: 3}
+  - name: "CHAR_\uB0A8\uC790_umbrella_1"
+    sprite: {fileID: 21300000, guid: 0b3333bcf2e2d23498a89dda486a402c, type: 3}
+  - name: "CHAR_\uB0A8\uC790_walk_down_0"
+    sprite: {fileID: 21300000, guid: 38999eea109e86c48954f068bdc151fd, type: 3}
+  - name: "CHAR_\uB0A8\uC790_walk_down_1"
+    sprite: {fileID: 21300000, guid: a96f2de596a67d345b9f1e771761ef30, type: 3}
+  - name: "CHAR_\uB0A8\uC790_walk_down_2"
+    sprite: {fileID: 21300000, guid: 4f0beace15e4e3244af3c44478b419b8, type: 3}
+  - name: "CHAR_\uB0A8\uC790_walk_down_3"
+    sprite: {fileID: 21300000, guid: 91c067657aaef764a8abc24e44a2000d, type: 3}
+  - name: "CHAR_\uB0A8\uC790_walk_left_0"
+    sprite: {fileID: 21300000, guid: 96c4c1a8287d1634d8bb2ae12b8fb353, type: 3}
+  - name: "CHAR_\uB0A8\uC790_walk_left_1"
+    sprite: {fileID: 21300000, guid: 3d6d850a59f0b6944a96d4166b8421e3, type: 3}
+  - name: "CHAR_\uB0A8\uC790_walk_left_2"
+    sprite: {fileID: 21300000, guid: 784d9bda978078a4f9419fd773a728a6, type: 3}
+  - name: "CHAR_\uB0A8\uC790_walk_left_3"
+    sprite: {fileID: 21300000, guid: 9d2f254067e56bd4f8bfa40495aa89fc, type: 3}
+  - name: "CHAR_\uB0A8\uC790_walk_right_0"
+    sprite: {fileID: 21300000, guid: 71f757f0c7d5fa54a93a55d5df4a73f1, type: 3}
+  - name: "CHAR_\uB0A8\uC790_walk_right_1"
+    sprite: {fileID: 21300000, guid: bfe07d4de8bf2df4889cb0e6125c663f, type: 3}
+  - name: "CHAR_\uB0A8\uC790_walk_right_2"
+    sprite: {fileID: 21300000, guid: aa4688254433bcc4cae12df5dfc71444, type: 3}
+  - name: "CHAR_\uB0A8\uC790_walk_right_3"
+    sprite: {fileID: 21300000, guid: 1d37aeab27ef698429439e87488414cf, type: 3}
+  - name: "CHAR_\uB0A8\uC790_walk_up_0"
+    sprite: {fileID: 21300000, guid: e49142f61f239424faea49155443b475, type: 3}
+  - name: "CHAR_\uB0A8\uC790_walk_up_1"
+    sprite: {fileID: 21300000, guid: 59042a5252800f340a56ede05dc87a1d, type: 3}
+  - name: "CHAR_\uB0A8\uC790_walk_up_2"
+    sprite: {fileID: 21300000, guid: e465f566a3af1ef409ffd8def102742a, type: 3}
+  - name: "CHAR_\uB0A8\uC790_walk_up_3"
+    sprite: {fileID: 21300000, guid: 5b3c15da936c2d34bbc191c50fff8dc3, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_actions_0"
+    sprite: {fileID: 21300000, guid: 4a63a31dff0e7d143ae84d6a799012aa, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_actions_1"
+    sprite: {fileID: 21300000, guid: c537563cd99b8514592a9ae99957b0ce, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_actions_2"
+    sprite: {fileID: 21300000, guid: b60b7a6ec74c0bd49964466a928ac147, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_actions_3"
+    sprite: {fileID: 21300000, guid: 921d26d3aa2f32746aff370b26592c52, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_ref"
+    sprite: {fileID: 21300000, guid: f8be67b8012dbc64690d50192ca8b236, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_walk_down_0"
+    sprite: {fileID: 21300000, guid: e4416d761fc932945818384aad77f442, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_walk_down_1"
+    sprite: {fileID: 21300000, guid: e83cd59c696ac8544a918db617ab87a5, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_walk_down_2"
+    sprite: {fileID: 21300000, guid: 0517a18df29e16d43a9ee6cb466b63c7, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_walk_down_3"
+    sprite: {fileID: 21300000, guid: 3b32e701a0ab21a47978e1b685d219f0, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_walk_left_0"
+    sprite: {fileID: 21300000, guid: 7eaded25a4ea9ef488856acdd986408e, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_walk_left_1"
+    sprite: {fileID: 21300000, guid: cd09085abdc54f0439c1712d466c15b5, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_walk_left_2"
+    sprite: {fileID: 21300000, guid: 87e86f43399dc894bba7aa0453b39dd8, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_walk_left_3"
+    sprite: {fileID: 21300000, guid: a3d261ea5ba70104d94bf7c8b71902e1, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_walk_right_0"
+    sprite: {fileID: 21300000, guid: 5e8b1c5ec9c98324088dfde34e5cedff, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_walk_right_1"
+    sprite: {fileID: 21300000, guid: 148512c3cc339ed4e963823d5c8f51ef, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_walk_right_2"
+    sprite: {fileID: 21300000, guid: d534c24d4b365b04baa166fffadd0ac1, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_walk_right_3"
+    sprite: {fileID: 21300000, guid: eaa1042527a93964d9a1ac413f5c5328, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_walk_up_0"
+    sprite: {fileID: 21300000, guid: 1769142932297e2498526a95b98f4b4b, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_walk_up_1"
+    sprite: {fileID: 21300000, guid: 4472916ca4c2d6e459c57e69938ccf4e, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_walk_up_2"
+    sprite: {fileID: 21300000, guid: 57a417b8937ffc5488e6e9b96f76eef0, type: 3}
+  - name: "CHAR_\uB2F9\uC9C1\uC120\uC0DD\uB2D8_walk_up_3"
+    sprite: {fileID: 21300000, guid: ef1b86ae55caf6b44b325669c7a13bce, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_actions_0"
+    sprite: {fileID: 21300000, guid: a358cb13b40088a4bb2b387995c33d51, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_actions_1"
+    sprite: {fileID: 21300000, guid: 623b5831e279d1f4281d50dc2ff95078, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_actions_2"
+    sprite: {fileID: 21300000, guid: 3632f884bc5b7684dacd4ea2768bdb3e, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_actions_3"
+    sprite: {fileID: 21300000, guid: f7f14efed48210a4bbec7c8c48cb7e92, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_actions_4"
+    sprite: {fileID: 21300000, guid: f9d1e12c5684d6745b8fe773e6e34479, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_actions_5"
+    sprite: {fileID: 21300000, guid: 41cb6395f5ad5d54c8c0e030acdeb795, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_ref"
+    sprite: {fileID: 21300000, guid: 888fbe5c8e129884ca8b7c11b069e6f3, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_down_0"
+    sprite: {fileID: 21300000, guid: 12610c923fbfe374b9a003ded684b166, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_down_1"
+    sprite: {fileID: 21300000, guid: 8b1f1829d7583a24e86952daabc43380, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_down_2"
+    sprite: {fileID: 21300000, guid: 0dba914b34874564cbdf12d9482347a7, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_down_3"
+    sprite: {fileID: 21300000, guid: 215e9d09dd5caeb45bc52bb3ab9fd226, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_home_down_0"
+    sprite: {fileID: 21300000, guid: 0c911e7a9f6858b49845bd7d7bd5cc45, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_home_down_1"
+    sprite: {fileID: 21300000, guid: 9c6772b40f332c24e9eccdc7bf0a114c, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_home_down_2"
+    sprite: {fileID: 21300000, guid: f692772f0de75ea45af142e7cc7c6d2a, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_home_down_3"
+    sprite: {fileID: 21300000, guid: fdc810cb0e3d9a74087b9b638e7b71f6, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_home_left_0"
+    sprite: {fileID: 21300000, guid: 70a1536ee49fdaa43b75344159d6b96c, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_home_left_1"
+    sprite: {fileID: 21300000, guid: d7e967e1fc00fac488f3569c6e7733c1, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_home_left_2"
+    sprite: {fileID: 21300000, guid: 7679802a3f9036842b0f7e6edbe400a4, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_home_left_3"
+    sprite: {fileID: 21300000, guid: 9a0197dc1bc906040a086b1e8bdd5114, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_home_right_0"
+    sprite: {fileID: 21300000, guid: 9fc577ff25400fd4baf8baf0f6a930fd, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_home_right_1"
+    sprite: {fileID: 21300000, guid: 52b97bb58b853914cb13702c8ece87db, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_home_right_2"
+    sprite: {fileID: 21300000, guid: 6eaccd82f3112e545ab1087b99ad5063, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_home_right_3"
+    sprite: {fileID: 21300000, guid: 10378f956604fbb40b642b3fda2d1897, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_home_up_0"
+    sprite: {fileID: 21300000, guid: d0b93d3d626926748bf2f21aa1ebb915, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_home_up_1"
+    sprite: {fileID: 21300000, guid: 69480ad87d26b264780af69f2031ec9d, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_home_up_2"
+    sprite: {fileID: 21300000, guid: 70278a51bb31a354ab400503e0d15336, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_home_up_3"
+    sprite: {fileID: 21300000, guid: ae5f2cc134883bf498a99344d4e8ad8b, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_left_0"
+    sprite: {fileID: 21300000, guid: 5feb8daf0c783c04cb2c0b69e0157405, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_left_1"
+    sprite: {fileID: 21300000, guid: 61f24e099fd735947bfd605ca716f696, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_left_2"
+    sprite: {fileID: 21300000, guid: c7d364080c014fb49839f82ef83a7c89, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_left_3"
+    sprite: {fileID: 21300000, guid: e2dd76759c06f7d4a9aea5ad431eb515, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_right_0"
+    sprite: {fileID: 21300000, guid: ddd6ed728da000a4e996c375553ee04d, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_right_1"
+    sprite: {fileID: 21300000, guid: 8d445f00a92fcde4cac6699779033fd1, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_right_2"
+    sprite: {fileID: 21300000, guid: 53777e9af18343347a9b1219a79116e2, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_right_3"
+    sprite: {fileID: 21300000, guid: 0265c2cc6ae87c0459d191c7237c63ba, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_up_0"
+    sprite: {fileID: 21300000, guid: 6004d70aa2c6c984b8e72982b2ad27fb, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_up_1"
+    sprite: {fileID: 21300000, guid: abc1232389693134aa65e23d2875e98d, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_up_2"
+    sprite: {fileID: 21300000, guid: 0a0c5716e1b93474abeb77d5323d8806, type: 3}
+  - name: "CHAR_\uB3D9\uC0DD_walk_up_3"
+    sprite: {fileID: 21300000, guid: ab0e7b933e85b644b8e301c4eb866492, type: 3}
+  - name: "CHAR_\uBB38\uBC29\uAD6C\uD560\uBA38\uB2C8_0"
+    sprite: {fileID: 21300000, guid: b5ee9e13e367538459d4f4fced7f0810, type: 3}
+  - name: "CHAR_\uBB38\uBC29\uAD6C\uD560\uBA38\uB2C8_1"
+    sprite: {fileID: 21300000, guid: 7d72d44ef76ca71458391b6faaa40f16, type: 3}
+  - name: "CHAR_\uBB38\uBC29\uAD6C\uD560\uBA38\uB2C8_2"
+    sprite: {fileID: 21300000, guid: 4aaa76f75867c4b44a8a3d14ed79b09f, type: 3}
+  - name: "CHAR_\uBD80\uBAA8\uB2D8_\uC0AC\uC9C4\uC6A9_0"
+    sprite: {fileID: 21300000, guid: 5dc75f7c78d456147ac76106ea53c901, type: 3}
+  - name: "CHAR_\uC0C1\uAC00\uC190\uB2D8_0"
+    sprite: {fileID: 21300000, guid: ac4d6b83c9dd9de40b84ed52379fd774, type: 3}
+  - name: "CHAR_\uC0C1\uAC00\uC190\uB2D8_1"
+    sprite: {fileID: 21300000, guid: 9fbc7136a5336cf408e38bbd1a1cb011, type: 3}
+  - name: "CHAR_\uC0C1\uAC00\uC190\uB2D8_2"
+    sprite: {fileID: 21300000, guid: c4e26668612aba249af751d6816e16ca, type: 3}
+  - name: "CHAR_\uC0C1\uAC00\uC190\uB2D8_3"
+    sprite: {fileID: 21300000, guid: 2587598f1e036444eb695413cb752883, type: 3}
+  - name: "CHAR_\uC0C1\uAC00\uC190\uB2D8_4"
+    sprite: {fileID: 21300000, guid: e28dd77210a0e0b44848b7e4daf48891, type: 3}
+  - name: "CHAR_\uC0C1\uAC00\uC190\uB2D8_5"
+    sprite: {fileID: 21300000, guid: f5a64071e1f94e54281a8cfdf3a5c61b, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB0A8\uB9E4_handhold_0"
+    sprite: {fileID: 21300000, guid: 6d3ca564bbd80b54e9ea33fec9fe61d6, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB0A8\uB9E4_handhold_1"
+    sprite: {fileID: 21300000, guid: a00a2998a0b7ce74b9348dd8f6d36628, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB0A8\uB9E4_handhold_2"
+    sprite: {fileID: 21300000, guid: a70f0aefad150514f832d2b17141e5d7, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB0A8\uB9E4_handhold_3"
+    sprite: {fileID: 21300000, guid: aa5679349cde1c444a18158bd58ad39a, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB3D9\uC0DD_ref"
+    sprite: {fileID: 21300000, guid: ad27c38e05a66554f970dc1f34d2d757, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB3D9\uC0DD_walk_down_0"
+    sprite: {fileID: 21300000, guid: e8f77c6cfef4fb3458ea59f434e9feb0, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB3D9\uC0DD_walk_down_1"
+    sprite: {fileID: 21300000, guid: 5d51bf250d68d0a44808194136153675, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB3D9\uC0DD_walk_down_2"
+    sprite: {fileID: 21300000, guid: 9b893f82af65cf64fa17148d257e913e, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB3D9\uC0DD_walk_down_3"
+    sprite: {fileID: 21300000, guid: 76511fd8d76274e449bea7d2abb28ae7, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB3D9\uC0DD_walk_left_0"
+    sprite: {fileID: 21300000, guid: d00b420b31b13ef4cb80d691f8787d11, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB3D9\uC0DD_walk_left_1"
+    sprite: {fileID: 21300000, guid: caf232af6c2eac14f85e7b235eb3cfd3, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB3D9\uC0DD_walk_left_2"
+    sprite: {fileID: 21300000, guid: 656cd80ea2e33924287adb9f141a0642, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB3D9\uC0DD_walk_left_3"
+    sprite: {fileID: 21300000, guid: eb75421ebe6738e4b85db44bcc1c233b, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB3D9\uC0DD_walk_right_0"
+    sprite: {fileID: 21300000, guid: 0a48bb9c5f1151a40acdc26197579cab, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB3D9\uC0DD_walk_right_1"
+    sprite: {fileID: 21300000, guid: 390f9d106a56a1049a90401a743beba3, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB3D9\uC0DD_walk_right_2"
+    sprite: {fileID: 21300000, guid: f28156c463ab05b48b1a4c115af6c4c4, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB3D9\uC0DD_walk_right_3"
+    sprite: {fileID: 21300000, guid: 4ce23efbfac6ecb438b3cfde948f2f07, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB3D9\uC0DD_walk_up_0"
+    sprite: {fileID: 21300000, guid: 189a8a57102d9fe47afa40999e95a384, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB3D9\uC0DD_walk_up_1"
+    sprite: {fileID: 21300000, guid: ab3a3ccd2d61a5849926a490c247980d, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB3D9\uC0DD_walk_up_2"
+    sprite: {fileID: 21300000, guid: 2ac1e04403da811408f8ef37bc372668, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uB3D9\uC0DD_walk_up_3"
+    sprite: {fileID: 21300000, guid: 34e8ef014dbdd9b439e9e5e95c099d39, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uC8FC\uC778\uACF5_ref"
+    sprite: {fileID: 21300000, guid: 523e1002f9b59e54baa53545ba45af13, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uC8FC\uC778\uACF5_walk_down_0"
+    sprite: {fileID: 21300000, guid: 906ee834bf8ffd241a983c8558ef5ef2, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uC8FC\uC778\uACF5_walk_down_1"
+    sprite: {fileID: 21300000, guid: ef14459d26c2bd74c894e993fcac07db, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uC8FC\uC778\uACF5_walk_down_2"
+    sprite: {fileID: 21300000, guid: aac5e4db6a45968499d35454b0a88494, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uC8FC\uC778\uACF5_walk_down_3"
+    sprite: {fileID: 21300000, guid: cda206b0f185f55488bdcb353f4da13c, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uC8FC\uC778\uACF5_walk_left_0"
+    sprite: {fileID: 21300000, guid: 6d8fa62fe42980f44916556163dd2456, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uC8FC\uC778\uACF5_walk_left_1"
+    sprite: {fileID: 21300000, guid: 1e6a709c67af0e743a242bab87313548, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uC8FC\uC778\uACF5_walk_left_2"
+    sprite: {fileID: 21300000, guid: 8fee4d9921302034cb12300521b4c522, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uC8FC\uC778\uACF5_walk_left_3"
+    sprite: {fileID: 21300000, guid: aad85a2e132468f459218d55acf96f71, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uC8FC\uC778\uACF5_walk_right_0"
+    sprite: {fileID: 21300000, guid: d86a6bc0e2bef694dbf696a092b2ef8e, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uC8FC\uC778\uACF5_walk_right_1"
+    sprite: {fileID: 21300000, guid: 54297c048d5418748acc695c5171c5b6, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uC8FC\uC778\uACF5_walk_right_2"
+    sprite: {fileID: 21300000, guid: 2665b48933c0b61478b7ae8f5cf227a2, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uC8FC\uC778\uACF5_walk_right_3"
+    sprite: {fileID: 21300000, guid: b4de4713b7e9134469c6c77c72e8d371, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uC8FC\uC778\uACF5_walk_up_0"
+    sprite: {fileID: 21300000, guid: 20b742169169ccb47b6c3727943fbc25, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uC8FC\uC778\uACF5_walk_up_1"
+    sprite: {fileID: 21300000, guid: 8ee81d276735384438238e4421f76f5f, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uC8FC\uC778\uACF5_walk_up_2"
+    sprite: {fileID: 21300000, guid: 2e77c4936d7b2b640adbe9f5401f4c5b, type: 3}
+  - name: "CHAR_\uC5B4\uB9B0\uC8FC\uC778\uACF5_walk_up_3"
+    sprite: {fileID: 21300000, guid: 1008f0098252bea4d88309a24504d87d, type: 3}
+  - name: "CHAR_\uC758\uC0AC_\uAC04\uD638\uC0AC_0"
+    sprite: {fileID: 21300000, guid: c3caa3e5662e2704e89f6ead26c7efed, type: 3}
+  - name: "CHAR_\uC758\uC0AC_\uAC04\uD638\uC0AC_1"
+    sprite: {fileID: 21300000, guid: c0ca5d1900b1a7a4c958be119129d92a, type: 3}
+  - name: "CHAR_\uC758\uC0AC_\uAC04\uD638\uC0AC_2"
+    sprite: {fileID: 21300000, guid: 6db47ee079ff2184fb61b9a820384377, type: 3}
+  - name: "CHAR_\uC758\uC0AC_\uAC04\uD638\uC0AC_3"
+    sprite: {fileID: 21300000, guid: 0bfb67bd61d3bf744ba7a23d8ea47102, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_actions_0"
+    sprite: {fileID: 21300000, guid: 041185ce731c75340bce2884c09403fc, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_actions_1"
+    sprite: {fileID: 21300000, guid: 0f0f4788c4a33a347af794ed9ea7b732, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_actions_2"
+    sprite: {fileID: 21300000, guid: 73687b54ac8b36044af1125a4ea9c43c, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_actions_3"
+    sprite: {fileID: 21300000, guid: d8224786b642f7140af12c5337a561c1, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_actions_4"
+    sprite: {fileID: 21300000, guid: db3b72da81742dc4cbce8524ab1cefaf, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_actions_5"
+    sprite: {fileID: 21300000, guid: 87a47f2902e5b0b4da8daab5d40f7da9, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_ref"
+    sprite: {fileID: 21300000, guid: 0802a05dae2bc4e469e1550a2cb42276, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_day_down_0"
+    sprite: {fileID: 21300000, guid: 675f92b179d09f94fa9ed3118790e17a, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_day_down_1"
+    sprite: {fileID: 21300000, guid: 5c42f4e8e6e06214d8ef36838be27752, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_day_down_2"
+    sprite: {fileID: 21300000, guid: d820875602102974c99e3ffc97745580, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_day_down_3"
+    sprite: {fileID: 21300000, guid: 982f30d455ea85d4b8751f2f6d4370a0, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_day_left_0"
+    sprite: {fileID: 21300000, guid: c775868ac56c6a94392f0a721b3f9191, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_day_left_1"
+    sprite: {fileID: 21300000, guid: cd757db6c6d938145a77a76ed5a04b7f, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_day_left_2"
+    sprite: {fileID: 21300000, guid: 7c1c6d1f6d6fd204baab5dbec724033c, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_day_left_3"
+    sprite: {fileID: 21300000, guid: e9379dc7d858d194aa47987503250a9c, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_day_right_0"
+    sprite: {fileID: 21300000, guid: e25cae209695ab74aa3ec5bf6907e469, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_day_right_1"
+    sprite: {fileID: 21300000, guid: 8be4618fbea1dca4b87205359ab8b36d, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_day_right_2"
+    sprite: {fileID: 21300000, guid: b51c6a8f0128b274b8ab2319313bc096, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_day_right_3"
+    sprite: {fileID: 21300000, guid: 333f95d978fa3f74c88912fe30703567, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_day_up_0"
+    sprite: {fileID: 21300000, guid: 01f8f6e7730fd9046afcb0ef09ed378a, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_day_up_1"
+    sprite: {fileID: 21300000, guid: 22b8cd9852e47374281960d4434a7b64, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_day_up_2"
+    sprite: {fileID: 21300000, guid: ecebed1738f537b4694a35b21f5df05f, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_day_up_3"
+    sprite: {fileID: 21300000, guid: 8329a73fd376b044dafca6f0062c76db, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_down_0"
+    sprite: {fileID: 21300000, guid: 5a20187eb45b6f4449edfa6004672f76, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_down_1"
+    sprite: {fileID: 21300000, guid: fd51544f8926b80428c2ade2d06d29f8, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_down_2"
+    sprite: {fileID: 21300000, guid: b8c63f733af4d65408ce89594d406aca, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_down_3"
+    sprite: {fileID: 21300000, guid: 218000fb14bcef14aab432c93c204917, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_hurt_down_0"
+    sprite: {fileID: 21300000, guid: a3dbf6bddae5ddd44a6f2d02cdc97192, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_hurt_down_1"
+    sprite: {fileID: 21300000, guid: cb7c99d4627a7664b9189286fd9b4f70, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_hurt_down_2"
+    sprite: {fileID: 21300000, guid: 5d6fd725d1e77e346aadfbaa1ee15b21, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_hurt_down_3"
+    sprite: {fileID: 21300000, guid: 0cd5f1242c98881419e2dcb7e8dba76c, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_hurt_left_0"
+    sprite: {fileID: 21300000, guid: 810c4326cd881ec49861a0b93a995a06, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_hurt_left_1"
+    sprite: {fileID: 21300000, guid: 95cf63d86c86aec4e82f400664fa3020, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_hurt_left_2"
+    sprite: {fileID: 21300000, guid: 071ab67cf50f15b4ebc6ec8f214e7f28, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_hurt_left_3"
+    sprite: {fileID: 21300000, guid: 6906bcfa1afed134580351ed8795854b, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_hurt_right_0"
+    sprite: {fileID: 21300000, guid: 367cbcfda17743c4fb3b6953f37d4869, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_hurt_right_1"
+    sprite: {fileID: 21300000, guid: def7ea0a5884a9f419f9fccfeb5c8226, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_hurt_right_2"
+    sprite: {fileID: 21300000, guid: 04a43ba3368e533498d8aa270c20e424, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_hurt_right_3"
+    sprite: {fileID: 21300000, guid: 898d15eacd403954492634e98ace9e19, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_hurt_up_0"
+    sprite: {fileID: 21300000, guid: d8a603e11e5b7e543bd0b64b6918128c, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_hurt_up_1"
+    sprite: {fileID: 21300000, guid: ef6ff23c30aa0664580231c754d6b827, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_hurt_up_2"
+    sprite: {fileID: 21300000, guid: 12ba9b6222db16746a2028bd32e6f859, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_hurt_up_3"
+    sprite: {fileID: 21300000, guid: 7beb244154979b440b070a45c927a115, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_left_0"
+    sprite: {fileID: 21300000, guid: b5691288796781a408ebfd734d4690c8, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_left_1"
+    sprite: {fileID: 21300000, guid: bf3b4b994fc368041b5ebf9698cb7d72, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_left_2"
+    sprite: {fileID: 21300000, guid: c301ccb99da5c904586e15945cbde176, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_left_3"
+    sprite: {fileID: 21300000, guid: 43a0409a45819d94b93c996eb639fbc8, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_light_down_0"
+    sprite: {fileID: 21300000, guid: 40324fc087b39674882522fc7b2973f8, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_light_down_1"
+    sprite: {fileID: 21300000, guid: 7369bbe02b713cf47b0747b92524a54e, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_light_down_2"
+    sprite: {fileID: 21300000, guid: 0678420c1a3cb1f499e1a8592ff509de, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_light_down_3"
+    sprite: {fileID: 21300000, guid: f2c8f78028993714da80065a41b36260, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_light_left_0"
+    sprite: {fileID: 21300000, guid: 452b82e419fa9ff4f835dd9e7ecf8665, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_light_left_1"
+    sprite: {fileID: 21300000, guid: a55e947b85917804fbedb57a700bae67, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_light_left_2"
+    sprite: {fileID: 21300000, guid: 00560f364431275408a7ba6fd5b32ac4, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_light_left_3"
+    sprite: {fileID: 21300000, guid: f377c1795617d04499cf7606092cba88, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_light_right_0"
+    sprite: {fileID: 21300000, guid: ba130349bd750504489eeccdba309b33, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_light_right_1"
+    sprite: {fileID: 21300000, guid: d878c5b532277e440a6c98e7da7c020c, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_light_right_2"
+    sprite: {fileID: 21300000, guid: deaadac58bc53b54090a2b9e69ee55e0, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_light_right_3"
+    sprite: {fileID: 21300000, guid: ffa9ebf670a5fb740b10e7eb400e84c4, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_light_up_0"
+    sprite: {fileID: 21300000, guid: fed704ade8561bf48b40d1f261772160, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_light_up_1"
+    sprite: {fileID: 21300000, guid: 4cdc657b02b364a4fbf02bf88de22d51, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_light_up_2"
+    sprite: {fileID: 21300000, guid: fd9e402f73ce9c642a1498f332aa5680, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_light_up_3"
+    sprite: {fileID: 21300000, guid: ca0210dfcf30b144b9033c5a7a2da701, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_right_0"
+    sprite: {fileID: 21300000, guid: 7912153e8aab653428c9684bc220f3ea, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_right_1"
+    sprite: {fileID: 21300000, guid: e20802350b81a754e96c22289f555ed8, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_right_2"
+    sprite: {fileID: 21300000, guid: 18cf488fe1a35264ca2a02c2aa9f7378, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_right_3"
+    sprite: {fileID: 21300000, guid: 671cdf471f078694586b5479c17b8913, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_up_0"
+    sprite: {fileID: 21300000, guid: 10a254dc851dc1347b6439ace53c5f24, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_up_1"
+    sprite: {fileID: 21300000, guid: 693a156c13a7a8440909d2c7c506e7b1, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_up_2"
+    sprite: {fileID: 21300000, guid: 4c30f7f911669504aaceea29131d1924, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_walk_up_3"
+    sprite: {fileID: 21300000, guid: 74d095cdddf2bae46a81eade30d972c5, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_r0c0"
+    sprite: {fileID: 21300000, guid: c23def72b592aa34281f1a76792e71b1, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_r0c1"
+    sprite: {fileID: 21300000, guid: 5a30977fec75c144ea62f339fd1f167c, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_r0c2"
+    sprite: {fileID: 21300000, guid: 5b799df621a34274cbb7b77675f500a7, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_r0c3"
+    sprite: {fileID: 21300000, guid: fedb3d002224e1047ae486fa8f76e065, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_r1c0"
+    sprite: {fileID: 21300000, guid: 442d01fce97868d469be69543de72851, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_r1c1"
+    sprite: {fileID: 21300000, guid: 5659dfed079695645908cb574365bd91, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_r1c2"
+    sprite: {fileID: 21300000, guid: 90f491c2d2bc1f449b53d8e6a1515c5e, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_r1c3"
+    sprite: {fileID: 21300000, guid: d9af2fe283c207e49a1bb0f71af6efae, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_r2c0"
+    sprite: {fileID: 21300000, guid: 2c7b8807b4e4168459d660c0640fbb74, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_r2c1"
+    sprite: {fileID: 21300000, guid: e5f9820ef244db448947d8381da02480, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_r2c2"
+    sprite: {fileID: 21300000, guid: b0900d2da5f384440bc413adfc8a9832, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_r2c3"
+    sprite: {fileID: 21300000, guid: 4464a5de293faee40b4306973e8bca15, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_r3c0"
+    sprite: {fileID: 21300000, guid: e4f2e25909332d149bda55a5fefe39bb, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_r3c1"
+    sprite: {fileID: 21300000, guid: a96bfa084f6dedc43964c0d0ba867cc1, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_r3c2"
+    sprite: {fileID: 21300000, guid: 50c0fd55241991241abf9ea9f4aa2c51, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_r3c3"
+    sprite: {fileID: 21300000, guid: f0fe24f6db5b02d44bae920b02c25f94, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_\uBD88\uCF2C_r0c0"
+    sprite: {fileID: 21300000, guid: a99f2dd63cb4c5c4184e02ab4a563dde, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_\uBD88\uCF2C_r0c1"
+    sprite: {fileID: 21300000, guid: c5e3f1ba0579e514eb080b9546997a49, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_\uBD88\uCF2C_r0c2"
+    sprite: {fileID: 21300000, guid: 52e326db1ba532549a44303d58dd0ee2, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_\uBD88\uCF2C_r0c3"
+    sprite: {fileID: 21300000, guid: 9ebd02b8e2a03664b8b34ebfdd8a07a0, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_\uBD88\uCF2C_r1c0"
+    sprite: {fileID: 21300000, guid: 6e9a816023b23214a9580c08c426df82, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_\uBD88\uCF2C_r1c1"
+    sprite: {fileID: 21300000, guid: 6fede687013ac9246b0b5c35a639dd1f, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_\uBD88\uCF2C_r1c2"
+    sprite: {fileID: 21300000, guid: f5ff7f8e614c7324f9cccb2da429db4f, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_\uBD88\uCF2C_r1c3"
+    sprite: {fileID: 21300000, guid: 02988d34d96f77c4db91437400ddcc1b, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_\uBD88\uCF2C_r2c0"
+    sprite: {fileID: 21300000, guid: ff826a0c067659d4b8edd5fc40a220b1, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_\uBD88\uCF2C_r2c1"
+    sprite: {fileID: 21300000, guid: c46d41e2b6c7d22459b1e2931bd4e4d4, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_\uBD88\uCF2C_r2c2"
+    sprite: {fileID: 21300000, guid: 5f596c453ced95f4d96693dc7f0a9fa8, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_\uBD88\uCF2C_r2c3"
+    sprite: {fileID: 21300000, guid: 7f45e19908ee5f548b2ae6b7cedf2fb5, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_\uBD88\uCF2C_r3c0"
+    sprite: {fileID: 21300000, guid: ef86fd657fc0a3c429be6ad8280bd074, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_\uBD88\uCF2C_r3c1"
+    sprite: {fileID: 21300000, guid: 2f381e4ccd8ddaf48afa8b083005432b, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_\uBD88\uCF2C_r3c2"
+    sprite: {fileID: 21300000, guid: 8a19a378424de944b811936c80da2c84, type: 3}
+  - name: "TILE_01_\uC5B4\uB450\uC6B4\uBC29_\uBD88\uCF2C_r3c3"
+    sprite: {fileID: 21300000, guid: 33498d7ee9ccdfe47b5411c64e1af01a, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_r0c0"
+    sprite: {fileID: 21300000, guid: ce53730e5a14b7a418a704a4fde4841e, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_r0c1"
+    sprite: {fileID: 21300000, guid: 408aab8cb87156240bc3bb51bf6343eb, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_r0c2"
+    sprite: {fileID: 21300000, guid: 7ff3cf5225a365e4584d401df1025456, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_r0c3"
+    sprite: {fileID: 21300000, guid: c5ea9608c5face2458d8908b9f613064, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_r1c0"
+    sprite: {fileID: 21300000, guid: c8fa8bf60bcc2094e9ebd7cd5c981263, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_r1c1"
+    sprite: {fileID: 21300000, guid: 131f1e91a0ac33749b51bb3481c113fa, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_r1c2"
+    sprite: {fileID: 21300000, guid: f32415b769d30334d901ffbeaa382200, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_r1c3"
+    sprite: {fileID: 21300000, guid: fcd3f121ca6de31408d2e0f7a2e34cc8, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_r2c0"
+    sprite: {fileID: 21300000, guid: ac3b81b81119a9b42989202694c0fa45, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_r2c1"
+    sprite: {fileID: 21300000, guid: 9daf81a3a3efe79429895b0e0b3fb735, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_r2c2"
+    sprite: {fileID: 21300000, guid: 44c15192d2854234e9b3854457ec9b06, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_r2c3"
+    sprite: {fileID: 21300000, guid: ba8c54307d42b67448cacbdc5a70b1c9, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_r3c0"
+    sprite: {fileID: 21300000, guid: 9fe16bd2dd63621498bec48e9a94d9c9, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_r3c1"
+    sprite: {fileID: 21300000, guid: 77426ae4dd4cb204ab371d83b97c2611, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_r3c2"
+    sprite: {fileID: 21300000, guid: 3808a11599c6de24dbbc61293ac41eb5, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_r3c3"
+    sprite: {fileID: 21300000, guid: 99c4df0db12c6af4face864ead6cada5, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_\uC9C0\uD558\uAE30\uB85D\uC2E4_r0c0"
+    sprite: {fileID: 21300000, guid: 4b4574b65667f654a8eef0a7054a5d6e, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_\uC9C0\uD558\uAE30\uB85D\uC2E4_r0c1"
+    sprite: {fileID: 21300000, guid: fe274212b2aff0b4dbb1429b09a3eb7e, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_\uC9C0\uD558\uAE30\uB85D\uC2E4_r0c2"
+    sprite: {fileID: 21300000, guid: e52fa511e5f91ed4fa21297c2ce9851a, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_\uC9C0\uD558\uAE30\uB85D\uC2E4_r0c3"
+    sprite: {fileID: 21300000, guid: cdb8ff7e35477714cb8a8e7567cc2703, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_\uC9C0\uD558\uAE30\uB85D\uC2E4_r1c0"
+    sprite: {fileID: 21300000, guid: 0224ba75a6f94a24fa9260b2c3d8abf4, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_\uC9C0\uD558\uAE30\uB85D\uC2E4_r1c1"
+    sprite: {fileID: 21300000, guid: cc04bd55e38f5204db7abc6661e2a0b8, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_\uC9C0\uD558\uAE30\uB85D\uC2E4_r1c2"
+    sprite: {fileID: 21300000, guid: 2b412e34743d83b419e716cd59a7de35, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_\uC9C0\uD558\uAE30\uB85D\uC2E4_r1c3"
+    sprite: {fileID: 21300000, guid: 44809eac1e55bb84d9df38d64e5860e9, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_\uC9C0\uD558\uAE30\uB85D\uC2E4_r2c0"
+    sprite: {fileID: 21300000, guid: cfde1b35559243a4b811dcc8fca453dc, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_\uC9C0\uD558\uAE30\uB85D\uC2E4_r2c1"
+    sprite: {fileID: 21300000, guid: 15071c04d79eb8b4fad049160c9ec21c, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_\uC9C0\uD558\uAE30\uB85D\uC2E4_r2c2"
+    sprite: {fileID: 21300000, guid: fe17e372a7464a8488d5b4325f4a00de, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_\uC9C0\uD558\uAE30\uB85D\uC2E4_r2c3"
+    sprite: {fileID: 21300000, guid: 920a70f02646ced409acbeb21b002291, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_\uC9C0\uD558\uAE30\uB85D\uC2E4_r3c0"
+    sprite: {fileID: 21300000, guid: 2e7edf35c340602408749f60b148189a, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_\uC9C0\uD558\uAE30\uB85D\uC2E4_r3c1"
+    sprite: {fileID: 21300000, guid: 93ac870273906f44c97f8bf587ec94ab, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_\uC9C0\uD558\uAE30\uB85D\uC2E4_r3c2"
+    sprite: {fileID: 21300000, guid: ca8a9e0e8ec5b4f4cbd5743c7d0f5406, type: 3}
+  - name: "TILE_02_\uD3D0\uBCD1\uC6D0_\uC9C0\uD558\uAE30\uB85D\uC2E4_r3c3"
+    sprite: {fileID: 21300000, guid: 807226402aed4a44c812b5d6dffbb8ce, type: 3}
+  - name: "TILE_03_\uBC24\uC758\uD559\uAD50_r0c0"
+    sprite: {fileID: 21300000, guid: c30f6651962a0194793a0a94d2a5af6e, type: 3}
+  - name: "TILE_03_\uBC24\uC758\uD559\uAD50_r0c1"
+    sprite: {fileID: 21300000, guid: 4008c1d342d717c4a8bb266fa9b6484d, type: 3}
+  - name: "TILE_03_\uBC24\uC758\uD559\uAD50_r0c2"
+    sprite: {fileID: 21300000, guid: af807cc404edc064b90ce93568624e63, type: 3}
+  - name: "TILE_03_\uBC24\uC758\uD559\uAD50_r0c3"
+    sprite: {fileID: 21300000, guid: 35137801975cb8940870f2aa79c006d5, type: 3}
+  - name: "TILE_03_\uBC24\uC758\uD559\uAD50_r1c0"
+    sprite: {fileID: 21300000, guid: 418cadd64943eac4ca7ff152a0150bf6, type: 3}
+  - name: "TILE_03_\uBC24\uC758\uD559\uAD50_r1c1"
+    sprite: {fileID: 21300000, guid: ee7ac3bd31ad31046b45ca63ece63c8f, type: 3}
+  - name: "TILE_03_\uBC24\uC758\uD559\uAD50_r1c2"
+    sprite: {fileID: 21300000, guid: 8c31a4f8c2fd1bd41b2369715eda50f2, type: 3}
+  - name: "TILE_03_\uBC24\uC758\uD559\uAD50_r1c3"
+    sprite: {fileID: 21300000, guid: 871b0832de1ee7c4a8a30acbf48ca3eb, type: 3}
+  - name: "TILE_03_\uBC24\uC758\uD559\uAD50_r2c0"
+    sprite: {fileID: 21300000, guid: 0767d43891bd5ad4a82612f7fad1d7e3, type: 3}
+  - name: "TILE_03_\uBC24\uC758\uD559\uAD50_r2c1"
+    sprite: {fileID: 21300000, guid: 4196a15fa49832b4eac914aaf7ac26ea, type: 3}
+  - name: "TILE_03_\uBC24\uC758\uD559\uAD50_r2c2"
+    sprite: {fileID: 21300000, guid: bb80c5d39d506de4db403be1dc236a98, type: 3}
+  - name: "TILE_03_\uBC24\uC758\uD559\uAD50_r2c3"
+    sprite: {fileID: 21300000, guid: ca9c506ec39369143962fd99edab697d, type: 3}
+  - name: "TILE_03_\uBC24\uC758\uD559\uAD50_r3c0"
+    sprite: {fileID: 21300000, guid: da4c277d60465b3418820429ce371609, type: 3}
+  - name: "TILE_03_\uBC24\uC758\uD559\uAD50_r3c1"
+    sprite: {fileID: 21300000, guid: 5664932f00e8e794fb0f077e35926684, type: 3}
+  - name: "TILE_03_\uBC24\uC758\uD559\uAD50_r3c2"
+    sprite: {fileID: 21300000, guid: 06bc545ea0d3b8c4fae853784139feae, type: 3}
+  - name: "TILE_03_\uBC24\uC758\uD559\uAD50_r3c3"
+    sprite: {fileID: 21300000, guid: 27b989f923e0a3e47ae3c26ddb4b80bd, type: 3}
+  - name: "TILE_04_\uBCC4\uAD00_\uC9D1_r0c0"
+    sprite: {fileID: 21300000, guid: f159daa71f8a65e41a22b481dca27774, type: 3}
+  - name: "TILE_04_\uBCC4\uAD00_\uC9D1_r0c1"
+    sprite: {fileID: 21300000, guid: f5927e6f19fcde544b0d1321d75097d2, type: 3}
+  - name: "TILE_04_\uBCC4\uAD00_\uC9D1_r0c2"
+    sprite: {fileID: 21300000, guid: 8298e9713395ec447b77925260732d3b, type: 3}
+  - name: "TILE_04_\uBCC4\uAD00_\uC9D1_r0c3"
+    sprite: {fileID: 21300000, guid: 3ee4eaaa25965624092d77f3ada9b2a2, type: 3}
+  - name: "TILE_04_\uBCC4\uAD00_\uC9D1_r1c0"
+    sprite: {fileID: 21300000, guid: 737641d6127534948b795dcf9e2f9b2b, type: 3}
+  - name: "TILE_04_\uBCC4\uAD00_\uC9D1_r1c1"
+    sprite: {fileID: 21300000, guid: 71cf70df340c51541a6849b3dd401f68, type: 3}
+  - name: "TILE_04_\uBCC4\uAD00_\uC9D1_r1c2"
+    sprite: {fileID: 21300000, guid: e97954f190f6bbd4c944ef629673e1b1, type: 3}
+  - name: "TILE_04_\uBCC4\uAD00_\uC9D1_r1c3"
+    sprite: {fileID: 21300000, guid: 8378a7f374c71e14fb179fc2c4e35a05, type: 3}
+  - name: "TILE_04_\uBCC4\uAD00_\uC9D1_r2c0"
+    sprite: {fileID: 21300000, guid: dc189b2f1a6172f4ea0c8c25a178c59f, type: 3}
+  - name: "TILE_04_\uBCC4\uAD00_\uC9D1_r2c1"
+    sprite: {fileID: 21300000, guid: 8de447a2748f1d44489983af51e3f58d, type: 3}
+  - name: "TILE_04_\uBCC4\uAD00_\uC9D1_r2c2"
+    sprite: {fileID: 21300000, guid: 4079d44462c9d764f9aa8e6b0176735e, type: 3}
+  - name: "TILE_04_\uBCC4\uAD00_\uC9D1_r2c3"
+    sprite: {fileID: 21300000, guid: 8777add2c017d8b4a81562af5a259585, type: 3}
+  - name: "TILE_04_\uBCC4\uAD00_\uC9D1_r3c0"
+    sprite: {fileID: 21300000, guid: 0e13878252f3b4d4fa5608ec75086b67, type: 3}
+  - name: "TILE_04_\uBCC4\uAD00_\uC9D1_r3c1"
+    sprite: {fileID: 21300000, guid: 1133d5f2439def9459cdf774c2bff38a, type: 3}
+  - name: "TILE_04_\uBCC4\uAD00_\uC9D1_r3c2"
+    sprite: {fileID: 21300000, guid: ae9ef5a438d86d944bf5c3f314fe7e2c, type: 3}
+  - name: "TILE_04_\uBCC4\uAD00_\uC9D1_r3c3"
+    sprite: {fileID: 21300000, guid: 2555e13b8553cce4faaab96294d850d8, type: 3}
+  - name: "TILE_05_\uC5B8\uB355\uB098\uBB34_r0c0"
+    sprite: {fileID: 21300000, guid: cad28fae496529748b582c27a6c06ea2, type: 3}
+  - name: "TILE_05_\uC5B8\uB355\uB098\uBB34_r0c1"
+    sprite: {fileID: 21300000, guid: 00dd201922ff93140b1123b2e94fdddd, type: 3}
+  - name: "TILE_05_\uC5B8\uB355\uB098\uBB34_r0c2"
+    sprite: {fileID: 21300000, guid: 90bddcdd81b32724d906fa90eac6fec5, type: 3}
+  - name: "TILE_05_\uC5B8\uB355\uB098\uBB34_r0c3"
+    sprite: {fileID: 21300000, guid: 4195eccc3105cc34c88622e9de7cafc0, type: 3}
+  - name: "TILE_05_\uC5B8\uB355\uB098\uBB34_r1c0"
+    sprite: {fileID: 21300000, guid: 7816c6c3785f4f9418ea21ed7457ece1, type: 3}
+  - name: "TILE_05_\uC5B8\uB355\uB098\uBB34_r1c1"
+    sprite: {fileID: 21300000, guid: 9cf807a9c69ce23468afbc6665434e41, type: 3}
+  - name: "TILE_05_\uC5B8\uB355\uB098\uBB34_r1c2"
+    sprite: {fileID: 21300000, guid: eecd280eed04f044db413a124a87c82a, type: 3}
+  - name: "TILE_05_\uC5B8\uB355\uB098\uBB34_r1c3"
+    sprite: {fileID: 21300000, guid: 0e62cc00ce5e00c4a936b41407876b71, type: 3}
+  - name: "TILE_05_\uC5B8\uB355\uB098\uBB34_r2c0"
+    sprite: {fileID: 21300000, guid: 82f18d1bd125d6d46b9d2a7fe7d3ab39, type: 3}
+  - name: "TILE_05_\uC5B8\uB355\uB098\uBB34_r2c1"
+    sprite: {fileID: 21300000, guid: d5b0409319a1b1145801a32b527b5ee9, type: 3}
+  - name: "TILE_05_\uC5B8\uB355\uB098\uBB34_r2c2"
+    sprite: {fileID: 21300000, guid: 4b367295ff971c0469c294be57895658, type: 3}
+  - name: "TILE_05_\uC5B8\uB355\uB098\uBB34_r2c3"
+    sprite: {fileID: 21300000, guid: e69e8a49aac35b84ba22e0e1babe234e, type: 3}
+  - name: "TILE_05_\uC5B8\uB355\uB098\uBB34_r3c0"
+    sprite: {fileID: 21300000, guid: 626f362a09931e34698d7dec64611a26, type: 3}
+  - name: "TILE_05_\uC5B8\uB355\uB098\uBB34_r3c1"
+    sprite: {fileID: 21300000, guid: c9ba0c076e90eaf45a03dc432fba40a3, type: 3}
+  - name: "TILE_05_\uC5B8\uB355\uB098\uBB34_r3c2"
+    sprite: {fileID: 21300000, guid: 9c896b73682fb64438369fa20c2f6c28, type: 3}
+  - name: "TILE_05_\uC5B8\uB355\uB098\uBB34_r3c3"
+    sprite: {fileID: 21300000, guid: 07f1ce703de248447ad04e873646b3c9, type: 3}
+  - name: "TILE_05_\uC61B\uC9D1_\uBC24_r0c0"
+    sprite: {fileID: 21300000, guid: 8819c60246a57d14d9d5659591d94deb, type: 3}
+  - name: "TILE_05_\uC61B\uC9D1_\uBC24_r0c1"
+    sprite: {fileID: 21300000, guid: 9f283a3a2e3a0714f8b8f9518f90ca39, type: 3}
+  - name: "TILE_05_\uC61B\uC9D1_\uBC24_r0c2"
+    sprite: {fileID: 21300000, guid: cade62fb3b0dafa498a8fcd50a40779b, type: 3}
+  - name: "TILE_05_\uC61B\uC9D1_\uBC24_r0c3"
+    sprite: {fileID: 21300000, guid: 64bae8332367c424d90cadc4ebb6eee6, type: 3}
+  - name: "TILE_05_\uC61B\uC9D1_\uBC24_r1c0"
+    sprite: {fileID: 21300000, guid: fa7b8870ca84b6c408fd2e4691e24296, type: 3}
+  - name: "TILE_05_\uC61B\uC9D1_\uBC24_r1c1"
+    sprite: {fileID: 21300000, guid: e28b9b00cbc612d47b3594c8eee7f80b, type: 3}
+  - name: "TILE_05_\uC61B\uC9D1_\uBC24_r1c2"
+    sprite: {fileID: 21300000, guid: 60e671bf1a1ee8e49a23588a976c9e25, type: 3}
+  - name: "TILE_05_\uC61B\uC9D1_\uBC24_r1c3"
+    sprite: {fileID: 21300000, guid: 1dd7c0dc57154084a87b7986accad6d0, type: 3}
+  - name: "TILE_05_\uC61B\uC9D1_\uBC24_r2c0"
+    sprite: {fileID: 21300000, guid: 1bae14d9b780b044d8c65a203c72cd72, type: 3}
+  - name: "TILE_05_\uC61B\uC9D1_\uBC24_r2c1"
+    sprite: {fileID: 21300000, guid: 8a8519954e3dcf04fa2d32793824e6bf, type: 3}
+  - name: "TILE_05_\uC61B\uC9D1_\uBC24_r2c2"
+    sprite: {fileID: 21300000, guid: 92a63ebafdd237544b664803e571b4fa, type: 3}
+  - name: "TILE_05_\uC61B\uC9D1_\uBC24_r2c3"
+    sprite: {fileID: 21300000, guid: f054c79bc3bcba94686ce9c2400faa5d, type: 3}
+  - name: "TILE_05_\uC61B\uC9D1_\uBC24_r3c0"
+    sprite: {fileID: 21300000, guid: 82fa8ce1889ad464099526d490ed2d74, type: 3}
+  - name: "TILE_05_\uC61B\uC9D1_\uBC24_r3c1"
+    sprite: {fileID: 21300000, guid: 37c536f8538cdd549aad768d95b9fadf, type: 3}
+  - name: "TILE_05_\uC61B\uC9D1_\uBC24_r3c2"
+    sprite: {fileID: 21300000, guid: fb50a5782867a3a4997cc4ce8144ccef, type: 3}
+  - name: "TILE_05_\uC61B\uC9D1_\uBC24_r3c3"
+    sprite: {fileID: 21300000, guid: 6279b270b5366c241b938e9313d00408, type: 3}
+  - name: "TILE_06_\uD070\uAE38_\uBE44_r0c0"
+    sprite: {fileID: 21300000, guid: 0b701c39023d8d64cb632b166e9e2694, type: 3}
+  - name: "TILE_06_\uD070\uAE38_\uBE44_r0c1"
+    sprite: {fileID: 21300000, guid: ecff533bb8b31af4c94df78c9bd45193, type: 3}
+  - name: "TILE_06_\uD070\uAE38_\uBE44_r0c2"
+    sprite: {fileID: 21300000, guid: 628077c451e4bb64c8e9c3a431c182a6, type: 3}
+  - name: "TILE_06_\uD070\uAE38_\uBE44_r0c3"
+    sprite: {fileID: 21300000, guid: a4f1c824a173cd8469e3b3cdd7f85579, type: 3}
+  - name: "TILE_06_\uD070\uAE38_\uBE44_r1c0"
+    sprite: {fileID: 21300000, guid: d5470374d8aef7746a6fec1315dceaf4, type: 3}
+  - name: "TILE_06_\uD070\uAE38_\uBE44_r1c1"
+    sprite: {fileID: 21300000, guid: f00c0c4f51813914fbc1ede9c3248c06, type: 3}
+  - name: "TILE_06_\uD070\uAE38_\uBE44_r1c2"
+    sprite: {fileID: 21300000, guid: 1afab8daecea6cf4ca2ad2c3f3e13d3e, type: 3}
+  - name: "TILE_06_\uD070\uAE38_\uBE44_r1c3"
+    sprite: {fileID: 21300000, guid: 015c808e852b690458fc407871da18a6, type: 3}
+  - name: "TILE_06_\uD070\uAE38_\uBE44_r2c0"
+    sprite: {fileID: 21300000, guid: b1532d45165c8744fa3271d6d559f759, type: 3}
+  - name: "TILE_06_\uD070\uAE38_\uBE44_r2c1"
+    sprite: {fileID: 21300000, guid: 43f64b6db40a33a4286e740171c45a64, type: 3}
+  - name: "TILE_06_\uD070\uAE38_\uBE44_r2c2"
+    sprite: {fileID: 21300000, guid: 7dfdcfe2fce283e48a8bef7daee13e86, type: 3}
+  - name: "TILE_06_\uD070\uAE38_\uBE44_r2c3"
+    sprite: {fileID: 21300000, guid: 92f36f11af118144caf4cb8154d5e2c8, type: 3}
+  - name: "TILE_06_\uD070\uAE38_\uBE44_r3c0"
+    sprite: {fileID: 21300000, guid: a4202feb3e3a2694f8194cba6b9cec66, type: 3}
+  - name: "TILE_06_\uD070\uAE38_\uBE44_r3c1"
+    sprite: {fileID: 21300000, guid: 9cf0a842c5b42434891b6afea9f6028b, type: 3}
+  - name: "TILE_06_\uD070\uAE38_\uBE44_r3c2"
+    sprite: {fileID: 21300000, guid: 63f5b2a29fe4a134587708edeb415cef, type: 3}
+  - name: "TILE_06_\uD070\uAE38_\uBE44_r3c3"
+    sprite: {fileID: 21300000, guid: b3b2e915fc57ab94985a7fa840d95cd5, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC5B4\uB460_r0c0"
+    sprite: {fileID: 21300000, guid: 634bd9753ca091541a6374f7d60deeae, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC5B4\uB460_r0c1"
+    sprite: {fileID: 21300000, guid: 63236aa0b4bc7904ab5279690e2ca26f, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC5B4\uB460_r0c2"
+    sprite: {fileID: 21300000, guid: 27451a9117f38924bab7c26e6c706fbe, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC5B4\uB460_r0c3"
+    sprite: {fileID: 21300000, guid: e7f798aa2c32fac46baccfefad505ffb, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC5B4\uB460_r1c0"
+    sprite: {fileID: 21300000, guid: bcdc17f759c4ce345a444dfb11561cad, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC5B4\uB460_r1c1"
+    sprite: {fileID: 21300000, guid: 339682158e2af4747901aa46408bea99, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC5B4\uB460_r1c2"
+    sprite: {fileID: 21300000, guid: f5c111de2839d62468f63a7b7d9eb025, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC5B4\uB460_r1c3"
+    sprite: {fileID: 21300000, guid: 28cf55a6c7349b44aaab737418923d6d, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC5B4\uB460_r2c0"
+    sprite: {fileID: 21300000, guid: aee242b59081851419945db393910f89, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC5B4\uB460_r2c1"
+    sprite: {fileID: 21300000, guid: d9d0f28af80d8fd4da0147bb41ff567c, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC5B4\uB460_r2c2"
+    sprite: {fileID: 21300000, guid: 69135633a8b781241a5d892bf1ee11ed, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC5B4\uB460_r2c3"
+    sprite: {fileID: 21300000, guid: a85292d2934eb4a418ee6acc8a6df8f2, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC5B4\uB460_r3c0"
+    sprite: {fileID: 21300000, guid: 0b34043e6fbec6944ab2ace57e8d5478, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC5B4\uB460_r3c1"
+    sprite: {fileID: 21300000, guid: 02f7aecabef82614ca1c0fef743c049f, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC5B4\uB460_r3c2"
+    sprite: {fileID: 21300000, guid: 52d4ec7ff09f75b4a9bffeec95be05be, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC5B4\uB460_r3c3"
+    sprite: {fileID: 21300000, guid: 548415967e87cac4fbdfd174b2bc5268, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC601\uD654\uAD00_r0c0"
+    sprite: {fileID: 21300000, guid: d536705d623667f4bbec6e3de806364c, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC601\uD654\uAD00_r0c1"
+    sprite: {fileID: 21300000, guid: 53da51aa8101728469993514d28bad6f, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC601\uD654\uAD00_r0c2"
+    sprite: {fileID: 21300000, guid: 72abf642aaeef9442a5fc67a4294c7c8, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC601\uD654\uAD00_r0c3"
+    sprite: {fileID: 21300000, guid: aa7a413ad47620944b21a547bd0c4dd3, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC601\uD654\uAD00_r1c0"
+    sprite: {fileID: 21300000, guid: 7f196c83f45611b4ca919c81cf6b2535, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC601\uD654\uAD00_r1c1"
+    sprite: {fileID: 21300000, guid: b86c8b3e8adb8b449ab106bc10725216, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC601\uD654\uAD00_r1c2"
+    sprite: {fileID: 21300000, guid: 3e65a42e0707d9542b693d0bd205dc89, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC601\uD654\uAD00_r1c3"
+    sprite: {fileID: 21300000, guid: 1fe0804fee83d4d4e80c9adc10c86a24, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC601\uD654\uAD00_r2c0"
+    sprite: {fileID: 21300000, guid: 20e0f36b8227790438dac878c1f05c48, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC601\uD654\uAD00_r2c1"
+    sprite: {fileID: 21300000, guid: d3bdf795f6886b14b8bb33f67a264de4, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC601\uD654\uAD00_r2c2"
+    sprite: {fileID: 21300000, guid: 283bbf92cc2470345a6b2923a8d85bca, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC601\uD654\uAD00_r2c3"
+    sprite: {fileID: 21300000, guid: fd566f1da29566543a1296ffb6403174, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC601\uD654\uAD00_r3c0"
+    sprite: {fileID: 21300000, guid: d0565d4588027ec4fadd1d41a87c4a42, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC601\uD654\uAD00_r3c1"
+    sprite: {fileID: 21300000, guid: 3a7e3d646b1995b4bb004fb319186e82, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC601\uD654\uAD00_r3c2"
+    sprite: {fileID: 21300000, guid: 87626cefcad1c7f4e84bf80556de5039, type: 3}
+  - name: "TILE_07_\uC0C1\uAC00_\uC601\uD654\uAD00_r3c3"
+    sprite: {fileID: 21300000, guid: 4fd8710c381c50643bd447477f1fb139, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC0C1\uAC00_r0c0"
+    sprite: {fileID: 21300000, guid: 5c108e0eab012be45a8b12f2d6cd6dea, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC0C1\uAC00_r0c1"
+    sprite: {fileID: 21300000, guid: 93c8cb87cafde3e42a728589a4b29429, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC0C1\uAC00_r0c2"
+    sprite: {fileID: 21300000, guid: 4d13eff5723cca04f8a0fbd90b87e44d, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC0C1\uAC00_r0c3"
+    sprite: {fileID: 21300000, guid: fe2d37965b2c54a46889fda45382a554, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC0C1\uAC00_r1c0"
+    sprite: {fileID: 21300000, guid: 54d197d15d9615441b41bd0048cf2274, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC0C1\uAC00_r1c1"
+    sprite: {fileID: 21300000, guid: e9bb0fb505fc8504f8a173a93e4ac70d, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC0C1\uAC00_r1c2"
+    sprite: {fileID: 21300000, guid: 6641a7f01e0ed7d4c8bcb11efd7dc215, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC0C1\uAC00_r1c3"
+    sprite: {fileID: 21300000, guid: 5eb50ccccc6531f4abcdbf0dcc4cfb72, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC0C1\uAC00_r2c0"
+    sprite: {fileID: 21300000, guid: cded93249e93d964d9c865d98582865c, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC0C1\uAC00_r2c1"
+    sprite: {fileID: 21300000, guid: b3e077c515f823f4f97a27456a296b7a, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC0C1\uAC00_r2c2"
+    sprite: {fileID: 21300000, guid: 67bfbc142f0b35c4da46272f4d4b16a0, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC0C1\uAC00_r2c3"
+    sprite: {fileID: 21300000, guid: ed83c3eb1cb615046a537481893f0a22, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC0C1\uAC00_r3c0"
+    sprite: {fileID: 21300000, guid: 00197d9de40900a4987a0fd03e4d5d4a, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC0C1\uAC00_r3c1"
+    sprite: {fileID: 21300000, guid: dcfa55b8c5ab93b4cb554145b6ac2977, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC0C1\uAC00_r3c2"
+    sprite: {fileID: 21300000, guid: 9e19d4cd2271afe43b9157d17661387e, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC0C1\uAC00_r3c3"
+    sprite: {fileID: 21300000, guid: 35bfa42c929598b4dbf74be951efe4f5, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC9D1_r0c0"
+    sprite: {fileID: 21300000, guid: ab0d8205fc539764c9d18f1ccadc4e22, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC9D1_r0c1"
+    sprite: {fileID: 21300000, guid: aded60650a13cb149b10f1674d49062f, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC9D1_r0c2"
+    sprite: {fileID: 21300000, guid: 9497aa98ea9c14147b8bc26ff26764fe, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC9D1_r0c3"
+    sprite: {fileID: 21300000, guid: e551d992687e2a145afd7d7bf176be48, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC9D1_r1c0"
+    sprite: {fileID: 21300000, guid: deb3e63ad65e2de469ce087677e75f70, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC9D1_r1c1"
+    sprite: {fileID: 21300000, guid: df3b215ab72497140991840b7bc8ca7e, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC9D1_r1c2"
+    sprite: {fileID: 21300000, guid: f2f281d090c497545b17d7fa5a9db610, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC9D1_r1c3"
+    sprite: {fileID: 21300000, guid: c7ff12bc9da29044a8cdf2e6a3453541, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC9D1_r2c0"
+    sprite: {fileID: 21300000, guid: 9c991715da4a6ba40ae051431b756809, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC9D1_r2c1"
+    sprite: {fileID: 21300000, guid: 6991dcf0d56fbe74cb80c214662f443a, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC9D1_r2c2"
+    sprite: {fileID: 21300000, guid: 582966b097fe7c84aab188d639428feb, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC9D1_r2c3"
+    sprite: {fileID: 21300000, guid: fd8a99dbdb0195945bcfcc18d50bbbf4, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC9D1_r3c0"
+    sprite: {fileID: 21300000, guid: b4096280aabe74a4f8cb2dd0c67fe885, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC9D1_r3c1"
+    sprite: {fileID: 21300000, guid: 6c3797d3f5a809f49b49d6daf9bd71e3, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC9D1_r3c2"
+    sprite: {fileID: 21300000, guid: 2b60ecedb9c234d4cbbd6a22f10454fb, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uC9D1_r3c3"
+    sprite: {fileID: 21300000, guid: 968c2f8f98293ca42bb0574c29af230b, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uD6A1\uB2E8\uBCF4\uB3C4_r0c0"
+    sprite: {fileID: 21300000, guid: eb75feafc84beea428676462dc6f9a3e, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uD6A1\uB2E8\uBCF4\uB3C4_r0c1"
+    sprite: {fileID: 21300000, guid: 31bc6dc24c5c6d94cbdb35447bbcf878, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uD6A1\uB2E8\uBCF4\uB3C4_r0c2"
+    sprite: {fileID: 21300000, guid: d65263cc663b3f944bdbf8bb6c92e0c1, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uD6A1\uB2E8\uBCF4\uB3C4_r0c3"
+    sprite: {fileID: 21300000, guid: 3ba4bb000d30f3546ac5db45888b2374, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uD6A1\uB2E8\uBCF4\uB3C4_r1c0"
+    sprite: {fileID: 21300000, guid: 23154736c6bb9f549b62ac77cbf1a9f0, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uD6A1\uB2E8\uBCF4\uB3C4_r1c1"
+    sprite: {fileID: 21300000, guid: 81614df8f8458f045b03f25afc7e6fdd, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uD6A1\uB2E8\uBCF4\uB3C4_r1c2"
+    sprite: {fileID: 21300000, guid: 81d2fc7a7a6ed5d4a99db046403bbae6, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uD6A1\uB2E8\uBCF4\uB3C4_r1c3"
+    sprite: {fileID: 21300000, guid: 8cbb995f8ba79ac4e9896678229c3b07, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uD6A1\uB2E8\uBCF4\uB3C4_r2c0"
+    sprite: {fileID: 21300000, guid: 306ba037735ff1042963a9a6c379b481, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uD6A1\uB2E8\uBCF4\uB3C4_r2c1"
+    sprite: {fileID: 21300000, guid: 64f5829879e86ae4aa67e52bedfde167, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uD6A1\uB2E8\uBCF4\uB3C4_r2c2"
+    sprite: {fileID: 21300000, guid: 8f4ec5b55270fa947917509dc871000a, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uD6A1\uB2E8\uBCF4\uB3C4_r2c3"
+    sprite: {fileID: 21300000, guid: 4173af5e4c0bb4d498a8de5ede69a999, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uD6A1\uB2E8\uBCF4\uB3C4_r3c0"
+    sprite: {fileID: 21300000, guid: 1671b5dd0d68750468cf205e783c7ca3, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uD6A1\uB2E8\uBCF4\uB3C4_r3c1"
+    sprite: {fileID: 21300000, guid: 82556cce9db528041bfd08703bed3487, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uD6A1\uB2E8\uBCF4\uB3C4_r3c2"
+    sprite: {fileID: 21300000, guid: 13411ce4774d932408d70eca509ea1f4, type: 3}
+  - name: "TILE_08_\uADF8\uB0A0_\uD6A1\uB2E8\uBCF4\uB3C4_r3c3"
+    sprite: {fileID: 21300000, guid: 27336ebf361204146b7056bf34b64b7a, type: 3}
+  - name: "TILE_09_\uBCD1\uC2E4307_r0c0"
+    sprite: {fileID: 21300000, guid: 67ceb7edefeae8149a58fafd391dd8a6, type: 3}
+  - name: "TILE_09_\uBCD1\uC2E4307_r0c1"
+    sprite: {fileID: 21300000, guid: a0b5075137cba7742b710f2e0a4d31be, type: 3}
+  - name: "TILE_09_\uBCD1\uC2E4307_r0c2"
+    sprite: {fileID: 21300000, guid: 6c2475953dada8f45a1a39b2328e612a, type: 3}
+  - name: "TILE_09_\uBCD1\uC2E4307_r0c3"
+    sprite: {fileID: 21300000, guid: bc2bc8f1dd17dd3489f7ee048e3125a1, type: 3}
+  - name: "TILE_09_\uBCD1\uC2E4307_r1c0"
+    sprite: {fileID: 21300000, guid: 4ba4178bf5fa7524aa130f6571b1b6e3, type: 3}
+  - name: "TILE_09_\uBCD1\uC2E4307_r1c1"
+    sprite: {fileID: 21300000, guid: f3126dd7271ea5342a1f91195d9758fb, type: 3}
+  - name: "TILE_09_\uBCD1\uC2E4307_r1c2"
+    sprite: {fileID: 21300000, guid: 87f235e72c9b90d4ca48e736362fa753, type: 3}
+  - name: "TILE_09_\uBCD1\uC2E4307_r1c3"
+    sprite: {fileID: 21300000, guid: 4f32fad98936cee4fb92691e64f56703, type: 3}
+  - name: "TILE_09_\uBCD1\uC2E4307_r2c0"
+    sprite: {fileID: 21300000, guid: 0a22ea4f3af122b4fad0ac787462a4c0, type: 3}
+  - name: "TILE_09_\uBCD1\uC2E4307_r2c1"
+    sprite: {fileID: 21300000, guid: 9b33b56e0eb495348bf0f7f5b3f00847, type: 3}
+  - name: "TILE_09_\uBCD1\uC2E4307_r2c2"
+    sprite: {fileID: 21300000, guid: 0daf9c33342a05f41bd297f56754dcf6, type: 3}
+  - name: "TILE_09_\uBCD1\uC2E4307_r2c3"
+    sprite: {fileID: 21300000, guid: 4752bdc67267f9a4d807fbc3bc9410c7, type: 3}
+  - name: "TILE_09_\uBCD1\uC2E4307_r3c0"
+    sprite: {fileID: 21300000, guid: e80154558f700724c8853bc73d2d8c2a, type: 3}
+  - name: "TILE_09_\uBCD1\uC2E4307_r3c1"
+    sprite: {fileID: 21300000, guid: d9808acdefec83a40b1c8ca9ffe8a692, type: 3}
+  - name: "TILE_09_\uBCD1\uC2E4307_r3c2"
+    sprite: {fileID: 21300000, guid: 95e4d1d554bc63641bc24ad227883376, type: 3}
+  - name: "TILE_09_\uBCD1\uC2E4307_r3c3"
+    sprite: {fileID: 21300000, guid: 609380b80a508ac4fbdb28ed4677d718, type: 3}
+  - name: "TILE_09_\uD558\uC580\uACF5\uAC04_r0c0"
+    sprite: {fileID: 21300000, guid: a6179081aeb72324bad2cbbf6396da5a, type: 3}
+  - name: "TILE_09_\uD558\uC580\uACF5\uAC04_r0c1"
+    sprite: {fileID: 21300000, guid: dcde358a9c2c0d84a9e4eedf821d153b, type: 3}
+  - name: "TILE_09_\uD558\uC580\uACF5\uAC04_r0c2"
+    sprite: {fileID: 21300000, guid: 6c4b759d659e91c48b6c32d9b86d9fef, type: 3}
+  - name: "TILE_09_\uD558\uC580\uACF5\uAC04_r0c3"
+    sprite: {fileID: 21300000, guid: 4022dbd86bd9a3246818412623cd6985, type: 3}
+  - name: "TILE_09_\uD558\uC580\uACF5\uAC04_r1c0"
+    sprite: {fileID: 21300000, guid: 7aee38044c17da64b9e243d4913866d8, type: 3}
+  - name: "TILE_09_\uD558\uC580\uACF5\uAC04_r1c1"
+    sprite: {fileID: 21300000, guid: 932143bf472c9f04092be2046810974f, type: 3}
+  - name: "TILE_09_\uD558\uC580\uACF5\uAC04_r1c2"
+    sprite: {fileID: 21300000, guid: 7e9bb8ae9f4f1cb49af857c1751e902d, type: 3}
+  - name: "TILE_09_\uD558\uC580\uACF5\uAC04_r1c3"
+    sprite: {fileID: 21300000, guid: 7b6313b6ec9ddf9419cb64544e304716, type: 3}
+  - name: "TILE_09_\uD558\uC580\uACF5\uAC04_r2c0"
+    sprite: {fileID: 21300000, guid: e7c63ce9bb6d9754d858547d35ce28fa, type: 3}
+  - name: "TILE_09_\uD558\uC580\uACF5\uAC04_r2c1"
+    sprite: {fileID: 21300000, guid: 0fad05077b4b69e4ab47173d18c3c4d2, type: 3}
+  - name: "TILE_09_\uD558\uC580\uACF5\uAC04_r2c2"
+    sprite: {fileID: 21300000, guid: d6a33db899c2685458a635a9fead861d, type: 3}
+  - name: "TILE_09_\uD558\uC580\uACF5\uAC04_r2c3"
+    sprite: {fileID: 21300000, guid: 7b82280e546d48e4cb7b6f76c9485b3b, type: 3}
+  - name: "TILE_09_\uD558\uC580\uACF5\uAC04_r3c0"
+    sprite: {fileID: 21300000, guid: 799cf13881308c740870eff683fa6319, type: 3}
+  - name: "TILE_09_\uD558\uC580\uACF5\uAC04_r3c1"
+    sprite: {fileID: 21300000, guid: 21770cdaef7bb954688b83c453fa14e1, type: 3}
+  - name: "TILE_09_\uD558\uC580\uACF5\uAC04_r3c2"
+    sprite: {fileID: 21300000, guid: 51930a5d31d2761449b38591ace44e22, type: 3}
+  - name: "TILE_09_\uD558\uC580\uACF5\uAC04_r3c3"
+    sprite: {fileID: 21300000, guid: 2eadd4b1f0e7c3f43b2221213c3f7ead, type: 3}
+  - name: "FB_307\uD638\uC190\uC7A1\uAE30"
+    sprite: {fileID: 21300000, guid: 54d0cbd3e85a1f34d8a3d089a348aea5, type: 3}
+  - name: "FB_\uACF5\uAC1C\uC218\uC5C5"
+    sprite: {fileID: 21300000, guid: 28a1f759a0dc62041aec049773bb742c, type: 3}
+  - name: "FB_\uB2C8\uD2B8"
+    sprite: {fileID: 21300000, guid: 7f6fa5f4dbc789d419fb2f1b9a8c357e, type: 3}
+  - name: "FB_\uB77C\uBA74"
+    sprite: {fileID: 21300000, guid: f0333a71d9be7f84ea0f91412a33b60a, type: 3}
+  - name: "FB_\uC0B0\uD0C0\uB85C\uBD07"
+    sprite: {fileID: 21300000, guid: d647559111c28cd4ca67fb7e0ba583be, type: 3}
+  - name: "FB_\uC18C\uD30C\uC7A0\uB4E0\uB3D9\uC0DD"
+    sprite: {fileID: 21300000, guid: c68a7abfaa3fc1d43b817e1c3fcb81eb, type: 3}
+  - name: "FB_\uC2E0\uD638\uAC74\uB108\uAE30"
+    sprite: {fileID: 21300000, guid: 89c5e12385344504c9e17e45640cf3b8, type: 3}
+  - name: "FB_\uC790\uC804\uAC70"
+    sprite: {fileID: 21300000, guid: 8b90ebc2396d2ca4fa4ffadab0b6dcad, type: 3}
+  - name: "FB_\uC790\uD310\uAE30\uCEE4\uD53C"
+    sprite: {fileID: 21300000, guid: 19bc836fa0759ea478605831ccd2ceda, type: 3}
+  - name: "FB_\uC7A5\uB840\uC2DD_\uB458\uBFD0"
+    sprite: {fileID: 21300000, guid: b940b91fdc711d04cb07fbf5d2c54473, type: 3}
+  - name: "FB_\uC815\uC804\uBC24"
+    sprite: {fileID: 21300000, guid: 2cde65e8e26ec3d47a87c6b14efe0c9d, type: 3}
+  - name: "FB_\uC878\uC5C5\uC2DD"
+    sprite: {fileID: 21300000, guid: 2b4c79e7262e2c445a2a327fcbf712bb, type: 3}
+  - name: "FB_\uCCAB\uC548\uACBD"
+    sprite: {fileID: 21300000, guid: 3e771144bb74d8d4482ee487372d50a9, type: 3}
+  - name: "FB_\uD314\uCC0C\uB9CC\uB4E4\uAE30"
+    sprite: {fileID: 21300000, guid: eaacdf72daab26c40903c8570dd09e88, type: 3}
+  - name: "FB_\uD68C\uC0C11_\uB118\uC5B4\uC9D0"
+    sprite: {fileID: 21300000, guid: 9fa2ee2095fe68f43bb0f7afc15b855a, type: 3}
+  - name: "FB_\uD68C\uC0C12_\uCC9C\uB465\uBC24"
+    sprite: {fileID: 21300000, guid: efac1f728e396bf48bdf6213c545d0e8, type: 3}
+  - name: "FB_\uD68C\uC0C13_\uC65C\uACE1\uB41C\uAE30\uC5B5"
+    sprite: {fileID: 21300000, guid: 86db9f90fe14fc146a8cc9e2c668b31b, type: 3}
+  - name: "FB_\uD68C\uC0C14_\uD0C0\uC784\uCEA1\uC290"
+    sprite: {fileID: 21300000, guid: 10c3f27d24239cd4cbbc8dc5f77725f6, type: 3}
+  - name: "FB_\uD720\uCCB4\uC5B4\uB2EC\uB9AC\uAE30"
+    sprite: {fileID: 21300000, guid: a9bb259addac8644cb8c2dfc52f0348d, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_run_down_0"
+    sprite: {fileID: 21300000, guid: b981a8ed179b4f044bfa71a44d357b95, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_run_down_1"
+    sprite: {fileID: 21300000, guid: 5df72c02b4f991346be2e54cf9d73424, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_run_down_2"
+    sprite: {fileID: 21300000, guid: 10fb0cc619bc2eb4d8421897b31fc034, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_run_down_3"
+    sprite: {fileID: 21300000, guid: 74fccd4aa533d4f4f9339c367d4f35e4, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_run_left_0"
+    sprite: {fileID: 21300000, guid: a67dfa006f739f94eb32045b0dc21e1c, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_run_left_1"
+    sprite: {fileID: 21300000, guid: 4db737bdbe9f2b44a874ad3df896d27f, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_run_left_2"
+    sprite: {fileID: 21300000, guid: 22f3eb5535f47a047bcdda2ca7d2eb30, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_run_left_3"
+    sprite: {fileID: 21300000, guid: 8134167cf024c384687011f02b140a05, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_run_right_0"
+    sprite: {fileID: 21300000, guid: 4761087c18d4f0a439df95a91768bd48, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_run_right_1"
+    sprite: {fileID: 21300000, guid: 1a67ace9870212d468eebc402e5cb733, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_run_right_2"
+    sprite: {fileID: 21300000, guid: 524afcd28316d1743902b19acc25d087, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_run_right_3"
+    sprite: {fileID: 21300000, guid: 98f214030c2f98349931ca12ed9d8dc9, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_run_up_0"
+    sprite: {fileID: 21300000, guid: 4c00b3f160283004a94dc595e1aed594, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_run_up_1"
+    sprite: {fileID: 21300000, guid: 67d39040fb6852148a9a18345a757e84, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_run_up_2"
+    sprite: {fileID: 21300000, guid: eaa851aa2b873e549af53520336f4f8a, type: 3}
+  - name: "CHAR_\uC8FC\uC778\uACF5_run_up_3"
+    sprite: {fileID: 21300000, guid: 193f420cacd1c4c40b20e1be1bc48825, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBC14\uB2E5_r0c0"
+    sprite: {fileID: 21300000, guid: 1581181840c271b478d6b27b13b93623, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBC14\uB2E5_r0c1"
+    sprite: {fileID: 21300000, guid: 7f364c534627fe0459a8a91dc91fec5d, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBC14\uB2E5_r0c2"
+    sprite: {fileID: 21300000, guid: bd9afbbe1ff19af40a907c0016099852, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBC14\uB2E5_r0c3"
+    sprite: {fileID: 21300000, guid: b0ebb8adb0eb8c94cbad107ef0ab177c, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBC14\uB2E5_r1c0"
+    sprite: {fileID: 21300000, guid: 482f49213dbd88b429abc2e1e173c244, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBC14\uB2E5_r1c1"
+    sprite: {fileID: 21300000, guid: 27e47c306074fae4e8653a866090f3a4, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBC14\uB2E5_r1c2"
+    sprite: {fileID: 21300000, guid: cc49dd748a5f55644b359ba33a10287c, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBC14\uB2E5_r1c3"
+    sprite: {fileID: 21300000, guid: 76c338e5f3e95a54291ce53c1885ea9b, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBC14\uB2E5_r2c0"
+    sprite: {fileID: 21300000, guid: bb9eb81dba80e414abf35e86f7e4fb3d, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBC14\uB2E5_r2c1"
+    sprite: {fileID: 21300000, guid: d52e5dffbf445e84ea84a6b7df8945ec, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBC14\uB2E5_r2c2"
+    sprite: {fileID: 21300000, guid: 8b1f29a25881e734d84b4617035a415d, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBC14\uB2E5_r2c3"
+    sprite: {fileID: 21300000, guid: e199ae49671123c49adbcea979beabd1, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBC14\uB2E5_r3c0"
+    sprite: {fileID: 21300000, guid: 6fe91c9c2ad2a8047bbff0b7fb6ee5cd, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBC14\uB2E5_r3c1"
+    sprite: {fileID: 21300000, guid: 96c353f1a7615774c82e7095c7c6cc8d, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBC14\uB2E5_r3c2"
+    sprite: {fileID: 21300000, guid: c16cde7dd16fe944bb50f6698225f303, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBC14\uB2E5_r3c3"
+    sprite: {fileID: 21300000, guid: 217d33abfa6fb0244a33eba405cf9488, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBCBD_r0c0"
+    sprite: {fileID: 21300000, guid: 927ec526a6e8e1e4b89627c6f91dbebf, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBCBD_r0c1"
+    sprite: {fileID: 21300000, guid: e5c5e1ce2ea821440a66eaa660562aa9, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBCBD_r0c2"
+    sprite: {fileID: 21300000, guid: 32de1b2bf7469424985dd4921b737b99, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBCBD_r0c3"
+    sprite: {fileID: 21300000, guid: 1404965ea7c26874a9736f19b4257b59, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBCBD_r1c0"
+    sprite: {fileID: 21300000, guid: 1eed4dad2d4fd1a4ab7b75fb0fefe6d0, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBCBD_r1c1"
+    sprite: {fileID: 21300000, guid: 2deb90cf49ae4e5468f6bf4a5278486c, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBCBD_r1c2"
+    sprite: {fileID: 21300000, guid: 5ed043fe4e2e437409372792bd616d93, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBCBD_r1c3"
+    sprite: {fileID: 21300000, guid: 2b4891a66d1028243b8d331ee182f90b, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBCBD_r2c0"
+    sprite: {fileID: 21300000, guid: 2c07e21ad1fdae64da854db752f921c3, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBCBD_r2c1"
+    sprite: {fileID: 21300000, guid: 65b51444258296b4792ea69a245e93d2, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBCBD_r2c2"
+    sprite: {fileID: 21300000, guid: 6ae593922e56cdb4582e06f4de3fe323, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBCBD_r2c3"
+    sprite: {fileID: 21300000, guid: 431aa6227b9e55c4da5300fac80fdb91, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBCBD_r3c0"
+    sprite: {fileID: 21300000, guid: d3e51ce94853cca4988c85c508714f40, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBCBD_r3c1"
+    sprite: {fileID: 21300000, guid: 248a4a85f369b6044876ceb08a6753e5, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBCBD_r3c2"
+    sprite: {fileID: 21300000, guid: 0da7eb7d2147cc4428fb2af3b250a862, type: 3}
+  - name: "TILE2_1\uCE35_\uB85C\uBE44_\uBCBD_r3c3"
+    sprite: {fileID: 21300000, guid: 90780fdd70b2dde46bb30feb833952fa, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBC14\uB2E5_r0c0"
+    sprite: {fileID: 21300000, guid: 20aa2a54f76cb5a42a2787b38756a6cd, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBC14\uB2E5_r0c1"
+    sprite: {fileID: 21300000, guid: c1734f7c69e88df4281f85070652a696, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBC14\uB2E5_r0c2"
+    sprite: {fileID: 21300000, guid: 9eb2678d699e10e4ebe8932504169a54, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBC14\uB2E5_r0c3"
+    sprite: {fileID: 21300000, guid: 3cba892989fd7954a91fc6b437d0b56d, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBC14\uB2E5_r1c0"
+    sprite: {fileID: 21300000, guid: b15cc06e1e8590744a4d4f132569f538, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBC14\uB2E5_r1c1"
+    sprite: {fileID: 21300000, guid: b7e8d890de76d434980b35ef4a68a82e, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBC14\uB2E5_r1c2"
+    sprite: {fileID: 21300000, guid: 1bbde4224445d8d4bbe7844818ccd457, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBC14\uB2E5_r1c3"
+    sprite: {fileID: 21300000, guid: 2858cda26f7fcd44ba53ee91c31c715f, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBC14\uB2E5_r2c0"
+    sprite: {fileID: 21300000, guid: e9968b076640fbc4c83f6d7e78a89aed, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBC14\uB2E5_r2c1"
+    sprite: {fileID: 21300000, guid: cb867fab7aa451d44a328de879a30308, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBC14\uB2E5_r2c2"
+    sprite: {fileID: 21300000, guid: e4e87e3521578e647a50e58a6fbe35e0, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBC14\uB2E5_r2c3"
+    sprite: {fileID: 21300000, guid: bd695245e1b83b942ac38e7dcc30609d, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBC14\uB2E5_r3c0"
+    sprite: {fileID: 21300000, guid: f71e572e4f5e7854eab05c3c27e9a8a8, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBC14\uB2E5_r3c1"
+    sprite: {fileID: 21300000, guid: 731b958cd507658469c0382ac18e3a5e, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBC14\uB2E5_r3c2"
+    sprite: {fileID: 21300000, guid: 6c2ad22478b16d2409f1c28137818ffd, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBC14\uB2E5_r3c3"
+    sprite: {fileID: 21300000, guid: 5d5e6e3ce2b906844afb84d49f9e6a2f, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBCBD_r0c0"
+    sprite: {fileID: 21300000, guid: bf08e78d7ce14ff4ab72122dfee824cd, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBCBD_r0c1"
+    sprite: {fileID: 21300000, guid: f3f367a1a9ce4c043a19e53d31fc7fca, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBCBD_r0c2"
+    sprite: {fileID: 21300000, guid: c9937a5137f32794a8238d1565eccea9, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBCBD_r0c3"
+    sprite: {fileID: 21300000, guid: 0c601a1dddc5629449802b69a9e12bcd, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBCBD_r1c0"
+    sprite: {fileID: 21300000, guid: 43049b8f63d5e274baadecfcf3712a3e, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBCBD_r1c1"
+    sprite: {fileID: 21300000, guid: 27bfc24df832a1f4a85a142fb3883b20, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBCBD_r1c2"
+    sprite: {fileID: 21300000, guid: b1c70487f564795418e085baf56d3d0c, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBCBD_r1c3"
+    sprite: {fileID: 21300000, guid: 23819929d98eb97498a526a3f0c52256, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBCBD_r2c0"
+    sprite: {fileID: 21300000, guid: 5a5e40cf98380234ba12b3353b9a75aa, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBCBD_r2c1"
+    sprite: {fileID: 21300000, guid: af56c10e96701aa4d9a8a6c007595a22, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBCBD_r2c2"
+    sprite: {fileID: 21300000, guid: f072b2ca081506b4a8fede2e4cc2fd5b, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBCBD_r2c3"
+    sprite: {fileID: 21300000, guid: 7caf899d0b580a045824e9c111341553, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBCBD_r3c0"
+    sprite: {fileID: 21300000, guid: 6a60dfbdbeae6474d9d89a8ab244a870, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBCBD_r3c1"
+    sprite: {fileID: 21300000, guid: bcb59be3ef4992c478e2fca9bd84396d, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBCBD_r3c2"
+    sprite: {fileID: 21300000, guid: 3748804269cbb8940908bf0981e06439, type: 3}
+  - name: "TILE2_2\uCE35_\uAC80\uC0AC\uCE35_\uBCBD_r3c3"
+    sprite: {fileID: 21300000, guid: 6bed009ad596bea4cb765f752b0a29a0, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBC14\uB2E5_r0c0"
+    sprite: {fileID: 21300000, guid: 1b60c5be18987e14da82cc25b5862c4b, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBC14\uB2E5_r0c1"
+    sprite: {fileID: 21300000, guid: 1ca921af64f244a4599a3fca689f73bf, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBC14\uB2E5_r0c2"
+    sprite: {fileID: 21300000, guid: 3441a7cfed10bc54c92eeeb7411796c0, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBC14\uB2E5_r0c3"
+    sprite: {fileID: 21300000, guid: 561d80dde264b5d45905fe62318f0720, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBC14\uB2E5_r1c0"
+    sprite: {fileID: 21300000, guid: 1b4ac07f09b4bfa49850d2986c337365, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBC14\uB2E5_r1c1"
+    sprite: {fileID: 21300000, guid: 592d3e727269c604cbbb6b9cec0c3f37, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBC14\uB2E5_r1c2"
+    sprite: {fileID: 21300000, guid: 9f507879da5fd744fb7b9546745ef8dc, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBC14\uB2E5_r1c3"
+    sprite: {fileID: 21300000, guid: 27baa0b725b162a40a4ed54a02a0c5b2, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBC14\uB2E5_r2c0"
+    sprite: {fileID: 21300000, guid: 1d2847cb3cf0fd34abe56bbc8543fbc2, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBC14\uB2E5_r2c1"
+    sprite: {fileID: 21300000, guid: c02f6d90529a4b14094bf1e3a09a561b, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBC14\uB2E5_r2c2"
+    sprite: {fileID: 21300000, guid: 6d6aa798b3cf0514c824ff19bb6b9636, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBC14\uB2E5_r2c3"
+    sprite: {fileID: 21300000, guid: fbc29afd661a15d4888082e5bb243a3d, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBC14\uB2E5_r3c0"
+    sprite: {fileID: 21300000, guid: 2e92c55a77e723945970a9b357269839, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBC14\uB2E5_r3c1"
+    sprite: {fileID: 21300000, guid: c7eb832885b666a42b370fde6645003c, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBC14\uB2E5_r3c2"
+    sprite: {fileID: 21300000, guid: 06e27b55382126f449b38f78d143cd81, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBC14\uB2E5_r3c3"
+    sprite: {fileID: 21300000, guid: 4a6ca901aa7eca240b48242e9fcbce97, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBCBD_r0c0"
+    sprite: {fileID: 21300000, guid: 2ac0eb87b13a41547b9a8a8727d3680b, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBCBD_r0c1"
+    sprite: {fileID: 21300000, guid: d144e66a0c420884d863d00ccaf0588f, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBCBD_r0c2"
+    sprite: {fileID: 21300000, guid: c20aad5248cc4ba439ebe93759b6f787, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBCBD_r0c3"
+    sprite: {fileID: 21300000, guid: 6a78db7e7fe76864cb2e7ec72b9bf547, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBCBD_r1c0"
+    sprite: {fileID: 21300000, guid: 0fd7b5f09886e1c4dae01a76cf48e07a, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBCBD_r1c1"
+    sprite: {fileID: 21300000, guid: 6099c439fae4f4848a1dc60a47d54931, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBCBD_r1c2"
+    sprite: {fileID: 21300000, guid: ad5823869c88d224ca04de7c79346aec, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBCBD_r1c3"
+    sprite: {fileID: 21300000, guid: d31b85fd06c6d8748a67a842757c0e51, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBCBD_r2c0"
+    sprite: {fileID: 21300000, guid: 1457ee7f789aceb40a2014629727e02f, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBCBD_r2c1"
+    sprite: {fileID: 21300000, guid: 3898ff52b0b2a074b9198e24b3e47ce8, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBCBD_r2c2"
+    sprite: {fileID: 21300000, guid: f54d1d86a93f3e94da5ecd4e5f4df50a, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBCBD_r2c3"
+    sprite: {fileID: 21300000, guid: 8c4ed244a983e984e889bb037ba455b5, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBCBD_r3c0"
+    sprite: {fileID: 21300000, guid: de0a90ef49860f347a37b6f93645660d, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBCBD_r3c1"
+    sprite: {fileID: 21300000, guid: ded68d7248b3fcf439dd2eb0bd9b7934, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBCBD_r3c2"
+    sprite: {fileID: 21300000, guid: 4c6dde0bf1cfe724bab8a9fdd8e655ef, type: 3}
+  - name: "TILE2_3\uCE35_\uBCD1\uB3D9_\uBCBD_r3c3"
+    sprite: {fileID: 21300000, guid: 023ad70751e6e5740a91a3bb8858a4be, type: 3}
+  - name: "TILE2_\uACC4\uB2E8_\uBC14\uB2E5_r0c0"
+    sprite: {fileID: 21300000, guid: 8ccea76b0e7f51343ac686f0b25adf18, type: 3}
+  - name: "TILE2_\uACC4\uB2E8_\uBC14\uB2E5_r0c1"
+    sprite: {fileID: 21300000, guid: 3a5a4959ee0f52243a2a99e23887ad23, type: 3}
+  - name: "TILE2_\uACC4\uB2E8_\uBC14\uB2E5_r0c2"
+    sprite: {fileID: 21300000, guid: d6e1297e4b02e504c963e435e2bc7220, type: 3}
+  - name: "TILE2_\uACC4\uB2E8_\uBC14\uB2E5_r0c3"
+    sprite: {fileID: 21300000, guid: 74a6f3e56e6808a4a8f6c7c2a8e8c1c0, type: 3}
+  - name: "TILE2_\uACC4\uB2E8_\uBC14\uB2E5_r1c0"
+    sprite: {fileID: 21300000, guid: e02f12a3f50955d4a9d430352d71a6ce, type: 3}
+  - name: "TILE2_\uACC4\uB2E8_\uBC14\uB2E5_r1c1"
+    sprite: {fileID: 21300000, guid: 13b3a5483f0a7f04989e73b306281e74, type: 3}
+  - name: "TILE2_\uACC4\uB2E8_\uBC14\uB2E5_r1c2"
+    sprite: {fileID: 21300000, guid: f16f5c25dad442948ada22fb0f54ad93, type: 3}
+  - name: "TILE2_\uACC4\uB2E8_\uBC14\uB2E5_r1c3"
+    sprite: {fileID: 21300000, guid: 084cec55163149f4185b1584f0d3f280, type: 3}
+  - name: "TILE2_\uACC4\uB2E8_\uBC14\uB2E5_r2c0"
+    sprite: {fileID: 21300000, guid: 5da8e7c9cd6497e44af711f05e3cfbb9, type: 3}
+  - name: "TILE2_\uACC4\uB2E8_\uBC14\uB2E5_r2c1"
+    sprite: {fileID: 21300000, guid: d8ac2f6a367468545b4d55316a33b41b, type: 3}
+  - name: "TILE2_\uACC4\uB2E8_\uBC14\uB2E5_r2c2"
+    sprite: {fileID: 21300000, guid: c73ff80503d93ba4fbb4d79353a37f68, type: 3}
+  - name: "TILE2_\uACC4\uB2E8_\uBC14\uB2E5_r2c3"
+    sprite: {fileID: 21300000, guid: b3c65a720b8cd5940a643d0cb0134245, type: 3}
+  - name: "TILE2_\uACC4\uB2E8_\uBC14\uB2E5_r3c0"
+    sprite: {fileID: 21300000, guid: 80b0ed58c9e2d9f4ea0abec103b5953b, type: 3}
+  - name: "TILE2_\uACC4\uB2E8_\uBC14\uB2E5_r3c1"
+    sprite: {fileID: 21300000, guid: 0cbfed00c7462ac43ae44f8b6e2150a5, type: 3}
+  - name: "TILE2_\uACC4\uB2E8_\uBC14\uB2E5_r3c2"
+    sprite: {fileID: 21300000, guid: 5f53bebd426a5d141a97145aa05a9b8e, type: 3}
+  - name: "TILE2_\uACC4\uB2E8_\uBC14\uB2E5_r3c3"
+    sprite: {fileID: 21300000, guid: 6096fc94cd4454e47882904f747730e5, type: 3}
+  - name: "DECAL_\uBC14\uB2E5_0"
+    sprite: {fileID: 21300000, guid: 91fc8723ae146e945b0c07d1aad877db, type: 3}
+  - name: "DECAL_\uBC14\uB2E5_1"
+    sprite: {fileID: 21300000, guid: 9ecfbea6d2ed0f140b22f986788aff53, type: 3}
+  - name: "DECAL_\uBC14\uB2E5_2"
+    sprite: {fileID: 21300000, guid: fb0b940ff8fbd64459080438bb3da0f0, type: 3}
+  - name: "DECAL_\uBC14\uB2E5_3"
+    sprite: {fileID: 21300000, guid: 77bad209e1b4e5c45b7a57270cead42e, type: 3}
+  - name: "DECAL_\uBC14\uB2E5_4"
+    sprite: {fileID: 21300000, guid: d9c5b4b3e9a2e57429710234c04e4053, type: 3}
+  - name: "DECAL_\uBC14\uB2E5_5"
+    sprite: {fileID: 21300000, guid: 2ea298360a536cd459ac311e3150a498, type: 3}
+  - name: "DECAL_\uBC14\uB2E5_6"
+    sprite: {fileID: 21300000, guid: 8c1a8919f628bf74a8d69972b0365207, type: 3}
+  - name: "DECAL_\uBC14\uB2E5_7"
+    sprite: {fileID: 21300000, guid: 7d99e81d217370748bada9e568f07737, type: 3}
+  - name: "DECAL_\uBC14\uB2E5_8"
+    sprite: {fileID: 21300000, guid: c108690a9ca5f394cb14692caa3e4603, type: 3}
+  - name: "DECAL_\uBC14\uB2E5_9"
+    sprite: {fileID: 21300000, guid: d1079a6f8dde8d04daa07e9815366f96, type: 3}
+  - name: "DECAL_\uBC14\uB2E5_10"
+    sprite: {fileID: 21300000, guid: 070c8bc4be67378458a0723b3d7b34e0, type: 3}
+  - name: "DECAL_\uBC14\uB2E5_11"
+    sprite: {fileID: 21300000, guid: 2dba74f60708e2f4fa1a01d7b10bbff1, type: 3}
+  - name: "DECAL_\uBC14\uB2E5_12"
+    sprite: {fileID: 21300000, guid: 1f07322ff7b04084f9b2b273f00ec635, type: 3}
+  - name: "DECAL_\uBC14\uB2E5_13"
+    sprite: {fileID: 21300000, guid: b00c8632870dffd45902bef3f6621bb2, type: 3}
+  - name: "DECAL_\uBC14\uB2E5_14"
+    sprite: {fileID: 21300000, guid: db968fc6471e06648b799ca58ee8aa1e, type: 3}
+  - name: "DECAL_\uBC14\uB2E5_15"
+    sprite: {fileID: 21300000, guid: b07eea1c84f770e4f93b17d05414dc4a, type: 3}
+  - name: "DECAL_\uBCBD_0"
+    sprite: {fileID: 21300000, guid: 9e845bb8409f0f64b9f8df25b3f75826, type: 3}
+  - name: "DECAL_\uBCBD_1"
+    sprite: {fileID: 21300000, guid: b080eb1634b661e4bb3f8334cdadf401, type: 3}
+  - name: "DECAL_\uBCBD_2"
+    sprite: {fileID: 21300000, guid: b47cf94f71efd534e8e6d098b8aa74e0, type: 3}
+  - name: "DECAL_\uBCBD_3"
+    sprite: {fileID: 21300000, guid: 1674861d4794d084a8ffffcc7cc48f3a, type: 3}
+  - name: "DECAL_\uBCBD_4"
+    sprite: {fileID: 21300000, guid: 57b8e764bb0568842b14347d5d295877, type: 3}
+  - name: "DECAL_\uBCBD_5"
+    sprite: {fileID: 21300000, guid: 8ad6fac7d8b03624383c30ffba753d65, type: 3}
+  - name: "DECAL_\uBCBD_6"
+    sprite: {fileID: 21300000, guid: 4b743ff38bdadbc4db4d5abd4027e015, type: 3}
+  - name: "DECAL_\uBCBD_7"
+    sprite: {fileID: 21300000, guid: 7b965fed4a42d3c4e92fcbe5aeec67d5, type: 3}
+  - name: "DECAL_\uBCBD_8"
+    sprite: {fileID: 21300000, guid: aa25faa364437e548b5c79414fc1a29b, type: 3}
+  - name: "DECAL_\uBCBD_9"
+    sprite: {fileID: 21300000, guid: db16b1727010cba4e9d5f882c550452e, type: 3}
+  - name: "DECAL_\uBCBD_10"
+    sprite: {fileID: 21300000, guid: 31069100c922a434da62248dcaa746a0, type: 3}
+  - name: "DECAL_\uBCBD_11"
+    sprite: {fileID: 21300000, guid: ec492de51f5d1274e962740e85b3423d, type: 3}
+  - name: "DECAL_\uBCBD_12"
+    sprite: {fileID: 21300000, guid: aae24b3f6359b424fb76e4c4b728fdde, type: 3}
+  - name: "DECAL_\uBCBD_13"
+    sprite: {fileID: 21300000, guid: b4b3b81507f0dd643b7353745fd36521, type: 3}
+  - name: "DECAL_\uBCBD_14"
+    sprite: {fileID: 21300000, guid: 216aee12246c40046bce62e286aa5960, type: 3}
+  - name: "DECAL_\uBCBD_15"
+    sprite: {fileID: 21300000, guid: 42ce88ad02dd89140ae2d408a1416301, type: 3}
+  - name: "LIGHT_\uBE5B_0"
+    sprite: {fileID: 21300000, guid: dceb286f34dc25f4bbf08c183aae135b, type: 3}
+  - name: "LIGHT_\uBE5B_1"
+    sprite: {fileID: 21300000, guid: 6a89777e05b56b84b99b0729995d2e7d, type: 3}
+  - name: "LIGHT_\uBE5B_2"
+    sprite: {fileID: 21300000, guid: 14e1daa8b81092244a2d1c1baacc9137, type: 3}
+  - name: "LIGHT_\uBE5B_3"
+    sprite: {fileID: 21300000, guid: cd3ea6c05f3cf874eb569c462483ec86, type: 3}
+  - name: "LIGHT_\uBE5B_4"
+    sprite: {fileID: 21300000, guid: d7c58cde0a8723f4aa0552ec2351a5ca, type: 3}
+  - name: "PROP_\uAC04\uD638\uC0AC\uC2E4_0"
+    sprite: {fileID: 21300000, guid: 1fbc1b7d21b39404a8dc687d5dad4e19, type: 3}
+  - name: "PROP_\uAC04\uD638\uC0AC\uC2E4_1"
+    sprite: {fileID: 21300000, guid: a3a7d1cd844c4ef43932e4cba9914cfd, type: 3}
+  - name: "PROP_\uAC04\uD638\uC0AC\uC2E4_2"
+    sprite: {fileID: 21300000, guid: a333a07d5c45a8045982fec80520849c, type: 3}
+  - name: "PROP_\uAC04\uD638\uC0AC\uC2E4_3"
+    sprite: {fileID: 21300000, guid: e5986ebcad80c6f4ea16ff5534c8b4d7, type: 3}
+  - name: "PROP_\uAC04\uD638\uC0AC\uC2E4_4"
+    sprite: {fileID: 21300000, guid: 797bd15258d4b9a4e86b2b33e65d3026, type: 3}
+  - name: "PROP_\uAC04\uD638\uC0AC\uC2E4_5"
+    sprite: {fileID: 21300000, guid: 3e0aaccdca0783a4a813cd1da2975854, type: 3}
+  - name: "PROP_\uAC04\uD638\uC0AC\uC2E4_6"
+    sprite: {fileID: 21300000, guid: 0b7634055a5f22e4eae24210a9451ad7, type: 3}
+  - name: "PROP_\uAC04\uD638\uC0AC\uC2E4_7"
+    sprite: {fileID: 21300000, guid: 1dd5236270d54dd41b12afc1a71e3c2f, type: 3}
+  - name: "PROP_\uAC04\uD638\uC0AC\uC2E4_8"
+    sprite: {fileID: 21300000, guid: 1c8e26432aee3304ba8d3e433ac36d04, type: 3}
+  - name: "PROP_\uAC04\uD638\uC0AC\uC2E4_9"
+    sprite: {fileID: 21300000, guid: d208d0383361167439e40e5c47c2165e, type: 3}
+  - name: "PROP_\uAC04\uD638\uC0AC\uC2E4_10"
+    sprite: {fileID: 21300000, guid: 09eb4ee07fb316c479697c6d322cc7e0, type: 3}
+  - name: "PROP_\uAC04\uD638\uC0AC\uC2E4_11"
+    sprite: {fileID: 21300000, guid: ad00b892968717c4aab4202874fba71c, type: 3}
+  - name: "PROP_\uAC04\uD638\uC0AC\uC2E4_12"
+    sprite: {fileID: 21300000, guid: d6108dc2fbac85d49978cc12269d4b78, type: 3}
+  - name: "PROP_\uAC04\uD638\uC0AC\uC2E4_13"
+    sprite: {fileID: 21300000, guid: c93d13259316bf946b76d359792fce69, type: 3}
+  - name: "PROP_\uAC04\uD638\uC0AC\uC2E4_14"
+    sprite: {fileID: 21300000, guid: 396b2091dd7f3e2449aad146039f32d3, type: 3}
+  - name: "PROP_\uAC04\uD638\uC0AC\uC2E4_15"
+    sprite: {fileID: 21300000, guid: bc65356a023e450418acc5b7c2ea256c, type: 3}
+  - name: "PROP_\uAC80\uC0AC\uC2E4_0"
+    sprite: {fileID: 21300000, guid: 740c0778ebffc4e449f9095f8a3ce588, type: 3}
+  - name: "PROP_\uAC80\uC0AC\uC2E4_1"
+    sprite: {fileID: 21300000, guid: 86c32011932238b47a22e77735c987c2, type: 3}
+  - name: "PROP_\uAC80\uC0AC\uC2E4_2"
+    sprite: {fileID: 21300000, guid: 1366ae66fbd212d40951f12ddd819f8d, type: 3}
+  - name: "PROP_\uAC80\uC0AC\uC2E4_3"
+    sprite: {fileID: 21300000, guid: 9f4501a8c7cf38d46b2dbb4cf81788d1, type: 3}
+  - name: "PROP_\uAC80\uC0AC\uC2E4_4"
+    sprite: {fileID: 21300000, guid: ef863dcc7d411264680440b8310ca2eb, type: 3}
+  - name: "PROP_\uAC80\uC0AC\uC2E4_5"
+    sprite: {fileID: 21300000, guid: 9da91e83914539047bd3570bac072a26, type: 3}
+  - name: "PROP_\uAC80\uC0AC\uC2E4_6"
+    sprite: {fileID: 21300000, guid: cd1445ae583cd7149bbeca7545a8ce9d, type: 3}
+  - name: "PROP_\uAC80\uC0AC\uC2E4_7"
+    sprite: {fileID: 21300000, guid: de31eed04fa0b4749aaae87a37ea6723, type: 3}
+  - name: "PROP_\uAC80\uC0AC\uC2E4_8"
+    sprite: {fileID: 21300000, guid: 276c63d92a21ab846817197da4788548, type: 3}
+  - name: "PROP_\uAC80\uC0AC\uC2E4_9"
+    sprite: {fileID: 21300000, guid: e5c5c804bd2ccda439bad602dcad663d, type: 3}
+  - name: "PROP_\uAC80\uC0AC\uC2E4_10"
+    sprite: {fileID: 21300000, guid: b84b3f7f85ab7a64291a57d07830f700, type: 3}
+  - name: "PROP_\uAC80\uC0AC\uC2E4_11"
+    sprite: {fileID: 21300000, guid: 30c1a56bf62c9324c86fd18ac9d2e4f2, type: 3}
+  - name: "PROP_\uAC80\uC0AC\uC2E4_12"
+    sprite: {fileID: 21300000, guid: 59167460f8bb19a4c985b231be8c48d3, type: 3}
+  - name: "PROP_\uAC80\uC0AC\uC2E4_13"
+    sprite: {fileID: 21300000, guid: 3fb157f4fb4b2b74fbc77bb33fd6c5e9, type: 3}
+  - name: "PROP_\uAC80\uC0AC\uC2E4_14"
+    sprite: {fileID: 21300000, guid: a55bb75158a3df64ea141b58281831f1, type: 3}
+  - name: "PROP_\uAC80\uC0AC\uC2E4_15"
+    sprite: {fileID: 21300000, guid: 2bb5f568d389eba48ad9047de508b487, type: 3}
+  - name: "PROP_\uB85C\uBE44_0"
+    sprite: {fileID: 21300000, guid: 7b98572ebe5cc8b47bf812444dc7564a, type: 3}
+  - name: "PROP_\uB85C\uBE44_1"
+    sprite: {fileID: 21300000, guid: 8fa6fe75fd9dba641bc50a61bba4f153, type: 3}
+  - name: "PROP_\uB85C\uBE44_2"
+    sprite: {fileID: 21300000, guid: dd3f5d0989b302a4ba71de756c9699e8, type: 3}
+  - name: "PROP_\uB85C\uBE44_3"
+    sprite: {fileID: 21300000, guid: 59f623234ae94e84e89013dc3449bd80, type: 3}
+  - name: "PROP_\uB85C\uBE44_4"
+    sprite: {fileID: 21300000, guid: f5751c4ee11437d4f97be10376c4445c, type: 3}
+  - name: "PROP_\uB85C\uBE44_5"
+    sprite: {fileID: 21300000, guid: 6d4431482d5553142a9d948248b6c8d0, type: 3}
+  - name: "PROP_\uB85C\uBE44_6"
+    sprite: {fileID: 21300000, guid: 9c81c4fe35d5455439137c0abb5187fb, type: 3}
+  - name: "PROP_\uB85C\uBE44_7"
+    sprite: {fileID: 21300000, guid: 2b2fa9af1b0c9f64d81fc98f60ed4b3b, type: 3}
+  - name: "PROP_\uB85C\uBE44_8"
+    sprite: {fileID: 21300000, guid: eb05855a3f7e76043bfc679db0ee5aa1, type: 3}
+  - name: "PROP_\uB85C\uBE44_9"
+    sprite: {fileID: 21300000, guid: 8c422be91d1744042bc00775797f6760, type: 3}
+  - name: "PROP_\uB85C\uBE44_10"
+    sprite: {fileID: 21300000, guid: 6cb7817ea914dbf4d85606cf1f078286, type: 3}
+  - name: "PROP_\uB85C\uBE44_11"
+    sprite: {fileID: 21300000, guid: c007026604c57c94781d9f909884e8dd, type: 3}
+  - name: "PROP_\uB85C\uBE44_12"
+    sprite: {fileID: 21300000, guid: 7103ba246ec69474b9c2bba73443ab4c, type: 3}
+  - name: "PROP_\uB85C\uBE44_13"
+    sprite: {fileID: 21300000, guid: 63ee87346a34fcc4bb48943dd9548d32, type: 3}
+  - name: "PROP_\uB85C\uBE44_14"
+    sprite: {fileID: 21300000, guid: 51aac762744ebed4daba0e86d8393892, type: 3}
+  - name: "PROP_\uB85C\uBE44_15"
+    sprite: {fileID: 21300000, guid: cc427c9563a29f84f83b3525e4e6fecb, type: 3}
+  - name: "PROP_\uBCD1\uC2E4_0"
+    sprite: {fileID: 21300000, guid: 32903edcfbb2a1c4c9ae9bf574e404bd, type: 3}
+  - name: "PROP_\uBCD1\uC2E4_1"
+    sprite: {fileID: 21300000, guid: 23a2361ed685e924e9ed20f7a09447fe, type: 3}
+  - name: "PROP_\uBCD1\uC2E4_2"
+    sprite: {fileID: 21300000, guid: 123124ab95e58d344960e5a25794ae24, type: 3}
+  - name: "PROP_\uBCD1\uC2E4_3"
+    sprite: {fileID: 21300000, guid: 85fbe5f702d13b642b1e4c47760f6946, type: 3}
+  - name: "PROP_\uBCD1\uC2E4_4"
+    sprite: {fileID: 21300000, guid: 34530604462302f409b8feae9d2f0ec0, type: 3}
+  - name: "PROP_\uBCD1\uC2E4_5"
+    sprite: {fileID: 21300000, guid: 9ae254d89aaf26d4da6f6a760ee9023b, type: 3}
+  - name: "PROP_\uBCD1\uC2E4_6"
+    sprite: {fileID: 21300000, guid: e0a3fb5922318f041a65487544a27393, type: 3}
+  - name: "PROP_\uBCD1\uC2E4_7"
+    sprite: {fileID: 21300000, guid: 3eaa66d5fb7b76b4289469a2c1a893d8, type: 3}
+  - name: "PROP_\uBCD1\uC2E4_8"
+    sprite: {fileID: 21300000, guid: 8ac0f6951740e6f48b64db3d8f629f90, type: 3}
+  - name: "PROP_\uBCD1\uC2E4_9"
+    sprite: {fileID: 21300000, guid: 2c7cd5d45b27ded44bca2d5bfaa1399f, type: 3}
+  - name: "PROP_\uBCD1\uC2E4_10"
+    sprite: {fileID: 21300000, guid: 821b252ead6755148bbe15330c7baa3f, type: 3}
+  - name: "PROP_\uBCD1\uC2E4_11"
+    sprite: {fileID: 21300000, guid: b89f63ae393013945a9e823acd025b90, type: 3}
+  - name: "PROP_\uBCD1\uC2E4_12"
+    sprite: {fileID: 21300000, guid: d2a83ce983157284b802930f9134b20a, type: 3}
+  - name: "PROP_\uBCD1\uC2E4_13"
+    sprite: {fileID: 21300000, guid: c9c6eb99ccb786d45b4e4a4ae9980b48, type: 3}
+  - name: "PROP_\uBCD1\uC2E4_14"
+    sprite: {fileID: 21300000, guid: 0f302b371bc8e3e429593ec0d012b736, type: 3}
+  - name: "PROP_\uBCD1\uC2E4_15"
+    sprite: {fileID: 21300000, guid: e6d64c83ca4a15b409fe553fb682ff91, type: 3}
+  - name: "PROP_\uC18C\uC544\uBCD1\uB3D9_0"
+    sprite: {fileID: 21300000, guid: ac27c60f4288e2a41879da451d298cc3, type: 3}
+  - name: "PROP_\uC18C\uC544\uBCD1\uB3D9_1"
+    sprite: {fileID: 21300000, guid: 5e08dd8d19cca6049a21fa8b430245b1, type: 3}
+  - name: "PROP_\uC18C\uC544\uBCD1\uB3D9_2"
+    sprite: {fileID: 21300000, guid: 89fd1be87d0db54409671b2ce9e54cd3, type: 3}
+  - name: "PROP_\uC18C\uC544\uBCD1\uB3D9_3"
+    sprite: {fileID: 21300000, guid: c57c83e52178fff4192090872719a42b, type: 3}
+  - name: "PROP_\uC18C\uC544\uBCD1\uB3D9_4"
+    sprite: {fileID: 21300000, guid: 500b770ce478bc3448f96b3c63624a73, type: 3}
+  - name: "PROP_\uC18C\uC544\uBCD1\uB3D9_5"
+    sprite: {fileID: 21300000, guid: 3fee4b9d6ec605944a5470861fd23797, type: 3}
+  - name: "PROP_\uC18C\uC544\uBCD1\uB3D9_6"
+    sprite: {fileID: 21300000, guid: 618c164916890904aacc5eb2cf9dfb96, type: 3}
+  - name: "PROP_\uC18C\uC544\uBCD1\uB3D9_7"
+    sprite: {fileID: 21300000, guid: efb674c045a69804194619a7f13aaf00, type: 3}
+  - name: "PROP_\uC18C\uC544\uBCD1\uB3D9_8"
+    sprite: {fileID: 21300000, guid: a0800e6c9eb477943b949473bd26b51b, type: 3}
+  - name: "PROP_\uC18C\uC544\uBCD1\uB3D9_9"
+    sprite: {fileID: 21300000, guid: 3b0687e39dd964247bf710b4db190dac, type: 3}
+  - name: "PROP_\uC18C\uC544\uBCD1\uB3D9_10"
+    sprite: {fileID: 21300000, guid: 42e403b8c0bf4bf43a199163a101207a, type: 3}
+  - name: "PROP_\uC18C\uC544\uBCD1\uB3D9_11"
+    sprite: {fileID: 21300000, guid: 4d87d173586efb947afe8ddf62bbe87f, type: 3}
+  - name: "PROP_\uC18C\uC544\uBCD1\uB3D9_12"
+    sprite: {fileID: 21300000, guid: 5a1e3acd64d27b54a867af8ab6584f92, type: 3}
+  - name: "PROP_\uC18C\uC544\uBCD1\uB3D9_13"
+    sprite: {fileID: 21300000, guid: 9bbe1eb9b20848a4a843ccb13724dc76, type: 3}
+  - name: "PROP_\uC18C\uC544\uBCD1\uB3D9_14"
+    sprite: {fileID: 21300000, guid: aab84ac0f60683f4eb6d33c706a36aef, type: 3}
+  - name: "PROP_\uC18C\uC544\uBCD1\uB3D9_15"
+    sprite: {fileID: 21300000, guid: db8529099a454ed498d0a68d7c0f57c6, type: 3}
+  - name: "PROP_\uC218\uC220\uC2E4_0"
+    sprite: {fileID: 21300000, guid: 986d59a39eeacdb47b6b028292c36923, type: 3}
+  - name: "PROP_\uC218\uC220\uC2E4_1"
+    sprite: {fileID: 21300000, guid: c1aae03f6b552c04693106e0d01c5ec5, type: 3}
+  - name: "PROP_\uC218\uC220\uC2E4_2"
+    sprite: {fileID: 21300000, guid: 61f9bb015ec00dd468ac40c1da89375c, type: 3}
+  - name: "PROP_\uC218\uC220\uC2E4_3"
+    sprite: {fileID: 21300000, guid: 3bfd65c1b23d7f945952167609d79ca9, type: 3}
+  - name: "PROP_\uC218\uC220\uC2E4_4"
+    sprite: {fileID: 21300000, guid: 1340f700f085cd842ae98d8764a8151d, type: 3}
+  - name: "PROP_\uC218\uC220\uC2E4_5"
+    sprite: {fileID: 21300000, guid: ed514e850ee4a4a40af1933fae7a3b02, type: 3}
+  - name: "PROP_\uC218\uC220\uC2E4_6"
+    sprite: {fileID: 21300000, guid: 0f1d0099cb1d9aa4c90844c8489d48c5, type: 3}
+  - name: "PROP_\uC218\uC220\uC2E4_7"
+    sprite: {fileID: 21300000, guid: 1a481e4dfba07e14a81c96a5b2bd1288, type: 3}
+  - name: "PROP_\uC218\uC220\uC2E4_8"
+    sprite: {fileID: 21300000, guid: 0a4871642370904419aded2e769b795b, type: 3}
+  - name: "PROP_\uC218\uC220\uC2E4_9"
+    sprite: {fileID: 21300000, guid: ee34e596ceecf4c49accd1c699269411, type: 3}
+  - name: "PROP_\uC218\uC220\uC2E4_10"
+    sprite: {fileID: 21300000, guid: 5951dceaf108aff4c8d8c632a824080f, type: 3}
+  - name: "PROP_\uC218\uC220\uC2E4_11"
+    sprite: {fileID: 21300000, guid: 6bc6a3d608d0875409a79e075d1c913a, type: 3}
+  - name: "PROP_\uC218\uC220\uC2E4_12"
+    sprite: {fileID: 21300000, guid: af791134f367b414a9f4d4ff052f9279, type: 3}
+  - name: "PROP_\uC218\uC220\uC2E4_13"
+    sprite: {fileID: 21300000, guid: 5485732633349934ea53508f99a89811, type: 3}
+  - name: "PROP_\uC218\uC220\uC2E4_14"
+    sprite: {fileID: 21300000, guid: d911b7ac85490d84b921fc27957695c1, type: 3}
+  - name: "PROP_\uC218\uC220\uC2E4_15"
+    sprite: {fileID: 21300000, guid: ba00ca8e2dcb69548a3ef1fcf88d24f0, type: 3}
+  - name: "PROP_\uC6D0\uC7A5\uC2E4_0"
+    sprite: {fileID: 21300000, guid: 1662f932355111d448d63242def3f9af, type: 3}
+  - name: "PROP_\uC6D0\uC7A5\uC2E4_1"
+    sprite: {fileID: 21300000, guid: cb597009405ae0c4fbea24ba0c895d6b, type: 3}
+  - name: "PROP_\uC6D0\uC7A5\uC2E4_2"
+    sprite: {fileID: 21300000, guid: 63b7d48c21358f647b8148964f64d8ba, type: 3}
+  - name: "PROP_\uC6D0\uC7A5\uC2E4_3"
+    sprite: {fileID: 21300000, guid: 46392ca5429d7964598baedafa5067ec, type: 3}
+  - name: "PROP_\uC6D0\uC7A5\uC2E4_4"
+    sprite: {fileID: 21300000, guid: 5d01aa78edddbeb4db6bc8a2b485d8ac, type: 3}
+  - name: "PROP_\uC6D0\uC7A5\uC2E4_5"
+    sprite: {fileID: 21300000, guid: de81c94c136aefb4b8cadd5721b57306, type: 3}
+  - name: "PROP_\uC6D0\uC7A5\uC2E4_6"
+    sprite: {fileID: 21300000, guid: a22c536bf64ba214290cc6ed2a71ca18, type: 3}
+  - name: "PROP_\uC6D0\uC7A5\uC2E4_7"
+    sprite: {fileID: 21300000, guid: 84e49b7736d68f14a8918802cfbcfa49, type: 3}
+  - name: "PROP_\uC6D0\uC7A5\uC2E4_8"
+    sprite: {fileID: 21300000, guid: 01fac59fe78ffc743a84300fa26ec7a5, type: 3}
+  - name: "PROP_\uC6D0\uC7A5\uC2E4_9"
+    sprite: {fileID: 21300000, guid: cbfd813d5fa62c44a9b70414d83c40da, type: 3}
+  - name: "PROP_\uC6D0\uC7A5\uC2E4_10"
+    sprite: {fileID: 21300000, guid: 39fd65ab656b4ee4f872ecc6faebe134, type: 3}
+  - name: "PROP_\uC6D0\uC7A5\uC2E4_11"
+    sprite: {fileID: 21300000, guid: 64769e9f383076945bc3502defc1c7fa, type: 3}
+  - name: "PROP_\uC6D0\uC7A5\uC2E4_12"
+    sprite: {fileID: 21300000, guid: 7ae0fdc25c177ae499e9542566ce3e98, type: 3}
+  - name: "PROP_\uC6D0\uC7A5\uC2E4_13"
+    sprite: {fileID: 21300000, guid: 002187cb0ac776e4cab31eec3a071e10, type: 3}
+  - name: "PROP_\uC6D0\uC7A5\uC2E4_14"
+    sprite: {fileID: 21300000, guid: 209e2501602caf84daebcd66aad76735, type: 3}
+  - name: "PROP_\uC6D0\uC7A5\uC2E4_15"
+    sprite: {fileID: 21300000, guid: a90a618120156f64c8e1a9713deb03cc, type: 3}
+  - name: "PROP_\uC751\uAE09\uC2E4_0"
+    sprite: {fileID: 21300000, guid: 64980c95b36f76548b30f85f2b3e4c98, type: 3}
+  - name: "PROP_\uC751\uAE09\uC2E4_1"
+    sprite: {fileID: 21300000, guid: d2da2753221a56540b81ba2d587e8f86, type: 3}
+  - name: "PROP_\uC751\uAE09\uC2E4_2"
+    sprite: {fileID: 21300000, guid: b264519d1801bed4cbd537719a6641c1, type: 3}
+  - name: "PROP_\uC751\uAE09\uC2E4_3"
+    sprite: {fileID: 21300000, guid: 8e6ab12b8e2e31448a3ce504ff40b32f, type: 3}
+  - name: "PROP_\uC751\uAE09\uC2E4_4"
+    sprite: {fileID: 21300000, guid: 7b5e06dc7390b8b4a87b1e7bc14f5496, type: 3}
+  - name: "PROP_\uC751\uAE09\uC2E4_5"
+    sprite: {fileID: 21300000, guid: 7b928d494e5931246aefb6920477744f, type: 3}
+  - name: "PROP_\uC751\uAE09\uC2E4_6"
+    sprite: {fileID: 21300000, guid: 728ad3bdad0e69340bf4f1025ef56367, type: 3}
+  - name: "PROP_\uC751\uAE09\uC2E4_7"
+    sprite: {fileID: 21300000, guid: c3cdcebd8c318884c84af808959b1882, type: 3}
+  - name: "PROP_\uC751\uAE09\uC2E4_8"
+    sprite: {fileID: 21300000, guid: fa4b273e2603de14fb38e2e628a6802c, type: 3}
+  - name: "PROP_\uC751\uAE09\uC2E4_9"
+    sprite: {fileID: 21300000, guid: d0269f1a2e93aa64abfabe1d68b7afb4, type: 3}
+  - name: "PROP_\uC751\uAE09\uC2E4_10"
+    sprite: {fileID: 21300000, guid: c8926a551698cce4dbaa0f31693388c4, type: 3}
+  - name: "PROP_\uC751\uAE09\uC2E4_11"
+    sprite: {fileID: 21300000, guid: 0fa38eba1653344498b13d6a51438a9d, type: 3}
+  - name: "PROP_\uC751\uAE09\uC2E4_12"
+    sprite: {fileID: 21300000, guid: 83078dabc8022d94b839ef845409675c, type: 3}
+  - name: "PROP_\uC751\uAE09\uC2E4_13"
+    sprite: {fileID: 21300000, guid: 18911c057dc110a458936fd9d9b9daf9, type: 3}
+  - name: "PROP_\uC751\uAE09\uC2E4_14"
+    sprite: {fileID: 21300000, guid: ebbaeac594a346042bf97574bd32484f, type: 3}
+  - name: "PROP_\uC751\uAE09\uC2E4_15"
+    sprite: {fileID: 21300000, guid: 975fee410f368ab4c9fdc982980f7d78, type: 3}
+  - name: "PROP_\uCC98\uCE58\uC2E4_0"
+    sprite: {fileID: 21300000, guid: 8f80fa46812022b40b08e7a3220823d6, type: 3}
+  - name: "PROP_\uCC98\uCE58\uC2E4_1"
+    sprite: {fileID: 21300000, guid: 788b1f82ed973ba4781bbe55d7faa755, type: 3}
+  - name: "PROP_\uCC98\uCE58\uC2E4_2"
+    sprite: {fileID: 21300000, guid: 9af62e342b87eac499423572a8fa12cb, type: 3}
+  - name: "PROP_\uCC98\uCE58\uC2E4_3"
+    sprite: {fileID: 21300000, guid: 1e2e6dff32c62904ea859bc62cd0301b, type: 3}
+  - name: "PROP_\uCC98\uCE58\uC2E4_4"
+    sprite: {fileID: 21300000, guid: cf5d3346e5eca6442b9862e079ca7219, type: 3}
+  - name: "PROP_\uCC98\uCE58\uC2E4_5"
+    sprite: {fileID: 21300000, guid: 248d91b5aa337db43a4fc57f0dfe16a4, type: 3}
+  - name: "PROP_\uCC98\uCE58\uC2E4_6"
+    sprite: {fileID: 21300000, guid: 35e679548e6b45740b82e6ea9faabb49, type: 3}
+  - name: "PROP_\uCC98\uCE58\uC2E4_7"
+    sprite: {fileID: 21300000, guid: 136e0acededbf9b419e038b4da436d65, type: 3}
+  - name: "PROP_\uCC98\uCE58\uC2E4_8"
+    sprite: {fileID: 21300000, guid: cd1982bfb70f4a74a93c97ad253bf29c, type: 3}
+  - name: "PROP_\uCC98\uCE58\uC2E4_9"
+    sprite: {fileID: 21300000, guid: e725edbbf7995004bb1475e1baac6646, type: 3}
+  - name: "PROP_\uCC98\uCE58\uC2E4_10"
+    sprite: {fileID: 21300000, guid: dee803f3db528c54fa3cbfd72f2275e2, type: 3}
+  - name: "PROP_\uCC98\uCE58\uC2E4_11"
+    sprite: {fileID: 21300000, guid: 0115718bf38230540a2f79b7bede3834, type: 3}
+  - name: "PROP_\uCC98\uCE58\uC2E4_12"
+    sprite: {fileID: 21300000, guid: 3377e16a557205a46b1af0f361fa88d3, type: 3}
+  - name: "PROP_\uCC98\uCE58\uC2E4_13"
+    sprite: {fileID: 21300000, guid: e94ccb9d87b182d438eddb8884ee9e3b, type: 3}
+  - name: "PROP_\uCC98\uCE58\uC2E4_14"
+    sprite: {fileID: 21300000, guid: 6830a9862c571a940b19fd5a9bd2b191, type: 3}
+  - name: "PROP_\uCC98\uCE58\uC2E4_15"
+    sprite: {fileID: 21300000, guid: 27f20334ce18d714eafe1a84fc21baba, type: 3}

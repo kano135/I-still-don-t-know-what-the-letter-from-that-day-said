@@ -6,6 +6,33 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/00_Title.unity
+    guid: 0b124b8067c124b43b87395e11a7c60a
+  - enabled: 1
+    path: Assets/Scenes/01_Stage1_Hospital.unity
+    guid: 5b5ef48c9e4442840a8d0dfcb127e45d
+  - enabled: 1
+    path: Assets/Scenes/01b_Hospital_2F.unity
+    guid: 02b5d6b5129b91843bab4c8b3aca5fe1
+  - enabled: 1
+    path: Assets/Scenes/01c_Hospital_1F.unity
+    guid: 8d439cfb2a080d24c821bdf0116dc808
+  - enabled: 1
+    path: Assets/Scenes/02_Stage2_Annex.unity
+    guid: e00911324ecdfa84d84d833996e5ad5c
+  - enabled: 1
+    path: Assets/Scenes/03_Stage3_Mall.unity
+    guid: 46e71d0745032f0418f85b61f1c82ab6
+  - enabled: 1
+    path: Assets/Scenes/04_Stage4_ThatDay.unity
+    guid: cb7706028eb29dc44912ffaac1cb7152
+  - enabled: 1
+    path: Assets/Scenes/05_Stage5_Choice.unity
+    guid: 602c305ec81d6fb44bfd7c3f94a85667
+  - enabled: 1
+    path: Assets/Scenes/99_TestRoom.unity
+    guid: c7d7dd5e67242dc409e61ae05c10ee66
+  - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   m_configObjects:

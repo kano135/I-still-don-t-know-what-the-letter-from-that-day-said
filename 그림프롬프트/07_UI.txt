@@ -1,0 +1,67 @@
+=====================================================
+  UI (화면 그림)
+  쓰는 법: [BASE] + 아래 프롬프트 + "UI asset, flat, transparent background, no text."
+  글자는 게임이 넣는다. 그림에는 글자를 넣지 않는다.
+  늘어나는 상자(대화창·편지지)는 Unity 에서 9-slice 로 늘리므로, 모서리 장식은 모서리에만.
+=====================================================
+
+
+UI_대화창.png  192x64   (코드 이름: 대화창)
+A dialogue box frame: dark navy semi-opaque fill, thin cream pixel border, small decorative corner pieces shaped like bead bracelet beads (blue and yellow), empty center.
+
+UI_이름표.png  64x16
+A small name tag tab that sits on top of the dialogue box, cream with navy border.
+
+UI_편지지.png  160x224  (코드 이름: 편지지)
+A sheet of cream letter paper with faint blue horizontal lines, slightly crumpled edges, a tiny yellow star sticker in the top corner, empty — no writing.
+
+UI_쪽지지.png  128x96
+A small torn note paper, pale gray, rough torn edge on top, empty.
+
+UI_하트.png  16x16 x3
+Three heart icons in one row: full red, half, empty outline.
+
+UI_배터리.png  32x16 x5  (코드 이름: 배터리)
+Five flashlight battery icons in one row from full (yellow) to empty (gray outline).
+
+UI_느낌표.png  16x16 x2  (코드 이름: 느낌표)
+Two icons: a yellow exclamation mark bubble (조사 가능), a white question mark bubble.
+
+UI_E키.png  16x16
+A small keyboard key cap icon, empty (game writes "E").
+
+UI_선택지.png  160x24 x2
+Two choice button frames: normal (navy fill, cream border) and selected (cream fill, navy border, small star bead on the left).
+
+UI_비밀번호창.png  128x96
+A 4-digit number lock panel: metal frame, four rolling number wheels (blank), small up/down arrows.
+
+UI_인벤토리칸.png  24x24 x2
+An inventory slot: empty and highlighted.
+
+UI_인벤토리아이콘.png  16x16 sheet
+Small icons in one row: envelope, note, bracelet, star bead, bandage, flashlight, key, glasses, ramen pot, bottle.
+
+UI_장카드틀.png  480x270
+A chapter title card overlay: a thin cream frame around the edge with a small bead bracelet motif at the bottom center, transparent middle.
+
+UI_두통효과.png  480x270
+A screen overlay of faint red-violet cracks and vignette spreading from the edges, transparent center.
+
+UI_출혈효과.png  480x270
+A screen overlay of dark red vignette at the edges, transparent center.
+
+UI_회상전환.png  480x270
+A screen overlay of soft white light bleeding in from the edges like overexposed film, transparent center.
+
+UI_비효과.png  64x64 tileable, 4 frames
+Pixel rain streaks falling diagonally, tileable, transparent background.
+
+UI_손전등빛.png  128x128
+A soft cone of flashlight light, pale yellow with dithered edges, transparent background.
+
+UI_제목배경.png  480x270  [DARK]  (코드 이름: 제목 배경)
+Title screen background: a dark bedroom floor seen from above, a single cream envelope lying in a thin beam of light, a bead bracelet beside it, lots of empty space at the top for the game title.
+
+UI_제목로고.png  320x96
+An empty decorative frame for the game title: thin cream lines, a small envelope icon in the center top, a bead bracelet curve underneath. (제목 글자는 게임 폰트로 넣음)

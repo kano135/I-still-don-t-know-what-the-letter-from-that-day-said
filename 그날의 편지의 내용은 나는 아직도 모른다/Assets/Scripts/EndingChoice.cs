@@ -23,9 +23,9 @@ public class EndingChoice : MonoBehaviour, IInteractable
 
     [Header("엔딩 4개")]
     public Ending openGood = new Ending { id = "A1", pictureName = "회상7", music = "엔딩A" };
-    public Ending openGuilt = new Ending { id = "A2", pictureName = "회상7", music = "엔딩A" };
+    public Ending openGuilt = new Ending { id = "A2", pictureName = "END_A2_혼자", music = "엔딩A" };
     public Ending giveGood = new Ending { id = "B1", pictureName = "회상8", music = "엔딩B" };
-    public Ending giveForget = new Ending { id = "B2", pictureName = "회상8", music = "엔딩B" };
+    public Ending giveForget = new Ending { id = "B2", pictureName = "END_B2_흐릿함", music = "엔딩B" };
 
     [Header("점수 기준")]
     public int heartGood = 6, guiltHigh = 5, memoryLow = 8;

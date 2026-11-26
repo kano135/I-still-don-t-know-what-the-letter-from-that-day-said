@@ -1,0 +1,9 @@
+﻿[저장 이름: DECAL_벽.png]
+[아래를 통째로 복사해서 붙여 넣기]
+
+Top-down 3/4 view pixel art for a 2D horror-mystery game set inside a dream of an abandoned Korean hospital, closed for twenty years. Everything is old, dusty and decaying: cracked floors, peeling paint, water stains, rust, torn plastic, broken glass, scattered papers. Quiet and sad rather than gory — no gore, no graffiti, no readable letters. Cold palette: slate blue, gray-green, sickly pale green fluorescent light, rust brown, deep navy shadows.
+
+Wall decal sheet: 4 columns x 4 rows, each in its own 32x32 cell, transparent background, placed on wall faces:
+faded health poster with no readable text, torn room number plate, green emergency exit sign shape with a running-man pictogram and no text, red fire alarm bell, fire extinguisher in a wall box, crooked wall clock, long water stain, black mold patch, peeling paint curl, crack running down, faint handprint smear (not bloody), hanging loose wires, ventilation grate, crooked framed picture of a tree, broken mirror, hand sanitizer dispenser.
+
+Strict hand-pixeled art, as if a human pixel artist placed every pixel in Aseprite. Exact square pixel grid, no sub-pixels, no blur, no soft gradients, no glow, no noise, no random speckles, no texture overlays. Max 24 colors. Flat color clusters with 2-3 shade steps. Selective outline one shade darker than the fill, not pure black. Slightly chunky, imperfect shapes like a small indie RPG from 2016-2020.

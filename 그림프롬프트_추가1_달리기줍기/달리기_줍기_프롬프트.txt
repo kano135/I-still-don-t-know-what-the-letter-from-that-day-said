@@ -1,0 +1,55 @@
+=====================================================
+  추가 애니메이션 — 달리기 · 줍기 · 조사 · 숨기
+  쓰는 법: 그 인물의 설정 시트(_ref) 그림을 같이 올리고
+  [BASE] + [DARK 또는 BRIGHT] + 아래 프롬프트 + [SPRITE RULES] (+ 시트는 [SHEET RULES])
+  맨 앞에 붙이기: "Use the attached reference sheet. Keep the exact same face, hair, outfit and colors."
+  ※ 걷기 시트와 같은 칸 크기(32x48)로. 그래야 걷기 → 달리기로 바꿀 때 몸이 튀지 않는다.
+=====================================================
+
+
+[ 1순위 — 주인공 ]
+
+CHAR_주인공_run.png  [DARK]  128x192 (4방향 x 4프레임, 칸 32x48)
+Running sprite sheet of the protagonist from the reference: gray hoodie, jeans, bandaged left forearm, bead bracelet. Fast desperate run, body leaning forward, arms pumping, longer strides than walking, one foot fully off the ground in frames 2 and 4, small dust puffs at the heels. Rows: facing down, up, left, right. Each cell 32x48.
+
+CHAR_주인공_run_day.png  [BRIGHT]  128x192  (그날 15:30→15:42 달리기)
+Same running sheet but the "that day" version: no bandage, light gray hoodie, panicked face, running as fast as possible. Each cell 32x48.
+
+CHAR_주인공_pickup.png  [DARK]  128x192 (4방향 x 4프레임)
+Pick-up animation sheet of the protagonist: frame 1 standing, frame 2 bending knees and reaching down, frame 3 crouched with the hand touching the floor, frame 4 standing back up holding a small object close to the chest. Rows: facing down, up, left, right. Each cell 32x48.
+
+CHAR_주인공_inspect.png  [DARK]  128x192 (4방향 x 4프레임)
+Inspect / interact animation sheet: frame 1 standing, frame 2 leaning forward, frame 3 reaching out a hand to touch something at chest height (a door handle, a shelf), frame 4 pulling the hand back. Rows: facing down, up, left, right. Each cell 32x48.
+
+CHAR_주인공_hide.png  [DARK]  128x48 (4프레임)
+Hiding animation, one row: frame 1 standing facing up toward a locker, frame 2 stepping in sideways, frame 3 only the shoulder visible, frame 4 gone (only an empty transparent cell with a tiny hand on the edge). Each cell 32x48.
+
+CHAR_주인공_hurt.png  [DARK]  128x48 (4프레임)
+Getting caught / hit animation, one row: frame 1 flinching back, frame 2 knocked down to one knee, frame 3 holding the arm in pain, frame 4 getting up. Each cell 32x48.
+
+CHAR_주인공_read.png  [DARK]  64x48 (2프레임)
+Reading a letter, one row: frame 1 holding an open cream letter with both hands, head lowered, frame 2 same pose with shoulders trembling slightly. Each cell 32x48.
+
+
+[ 2순위 — 쫓아오는 것 / 도와주는 것 ]
+
+CHAR_경비원_run.png  [DARK]  128x192
+Running/chasing sheet of the guard from the reference: heavy fast stomping run, one arm reaching forward, keys flying. Rows down, up, left, right. Each cell 32x48.
+
+CHAR_당직선생님_run.png  [DARK]  128x192
+Chasing sheet of the shadow teacher: gliding very fast without moving the legs, coat tails flowing back, flashlight held forward. Each cell 32x48.
+
+CHAR_남자_run.png  [DARK]  128x192
+Running sheet of the guide: calm but quick light run, coat flapping, one hand holding the hat down. Each cell 32x48.
+
+CHAR_남자_pickup.png  [DARK]  128x48 (4프레임, 아래 방향만)
+The guide placing a letter on the floor: standing, bending down, laying an envelope on the floor, standing back up empty-handed. Each cell 32x48.  (막간 ①~④에서 편지를 놓을 때)
+
+
+[ 3순위 — 동생 (그날) ]
+
+CHAR_동생_run.png  [BRIGHT]  128x192
+Running sheet of the sibling from the reference: sky-blue knit, thick glasses bouncing, cheerful skipping run. Each cell 32x48.
+
+CHAR_동생_pickup.png  [BRIGHT]  128x48 (4프레임, 아래 방향만)
+The sibling picking up two coffee cups from a counter and turning around with a smile. Each cell 32x48.

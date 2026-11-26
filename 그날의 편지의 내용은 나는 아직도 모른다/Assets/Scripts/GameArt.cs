@@ -15,6 +15,8 @@ public class GameArt : ScriptableObject
         public string name;
         [Tooltip("걷기 프레임. 첫 장 = 서 있는 모습")]
         public Sprite[] down, up, left, right;
+        [Tooltip("뛰기 프레임 (비우면 걷기 그림을 빠르게 돌림)")]
+        public Sprite[] runDown, runUp, runLeft, runRight;
     }
 
     [Serializable]

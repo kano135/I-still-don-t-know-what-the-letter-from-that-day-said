@@ -1,0 +1,56 @@
+=====================================================
+  타일셋 (바닥 · 벽 · 문)  — 한 칸 32x32
+  쓰는 법: [BASE] + [BRIGHT 또는 DARK] + 아래 프롬프트
+  끝에 공통으로 붙이기:
+  "Tileset sheet on an exact 32x32 pixel grid, tiles seamless when repeated, includes floor variations, wall top, wall front face, inner and outer corners, door closed and open, no characters, no text."
+  ※ 무료 타일 에셋을 먼저 찾아보기 (00_먼저읽기 참고). 이 프롬프트는 에셋이 없을 때.
+=====================================================
+
+
+TILE_01_어두운방.png  [DARK]
+A small bedroom at night with the lights off: worn wooden floorboards, faded pale wallpaper with small flower pattern peeling at the edges, a wooden door with a broken handle and a 4-digit number lock, light switch on the wall.
+
+TILE_01_어두운방_불켬.png  [DARK but lamp on, dim warm bulb]
+Same bedroom tiles lit by a single dim warm ceiling bulb, so the floor near the center is warmer and the corners stay navy.
+
+TILE_02_폐병원.png  [DARK]
+An abandoned hospital: cracked pale green linoleum floor tiles, scuffed white walls with a teal stripe and handrail, stained ceiling-edge wall tops, metal double doors, ward doors with small windows and room number plates (blank plates), an emergency exit door with a green sign shape (no text).
+
+TILE_02_폐병원_지하기록실.png  [DARK]  (새로 늘린 층)
+Hospital basement records floor: bare gray concrete, exposed pipes on the wall top, rows of tall metal filing shelves as wall tiles, a heavy metal door, puddles reflecting dim light.
+
+TILE_03_밤의학교.png  [DARK]  (새)
+A school at night: polished wooden classroom floor, hallway floor with gray tiles, green chalkboard wall, cream walls with lower wood paneling, sliding classroom doors with small windows, a row of metal lockers as wall pieces, outdoor dirt playground tiles and a low brick wall.
+
+TILE_04_별관_집.png  [DARK]
+An old house that feels like a hospital annex: wooden floor, warm-patterned wallpaper gone gray in the dark, a small kitchen floor with checkered tiles, tatami-like storage room floor, interior doors with name tags (blank), outdoor hospital yard with gravel path and dead grass.
+
+TILE_05_옛집_밤.png  [DARK, rainy night, candlelight]  (새)
+An old small family house in the rain at night with the power out: yellowed linoleum floor, old patterned wallpaper, sliding paper-and-wood doors, a front step with shoes, wet concrete alley outside with puddles, low walls, a small stationery shop front with a closed shutter.
+
+TILE_05_언덕나무.png  [BRIGHT, sunset]  (나무 언덕 — 3장에서 옮겨 옴)
+A grassy hill at sunset: soft grass tiles, a dirt path winding up, wildflowers, a few stones. Warm golden-pink light.
+
+TILE_06_큰길_비.png  [DARK, heavy rain]  (새)
+A wide city street at night in the rain: wet dark asphalt with reflections, a white striped pedestrian crosswalk, sidewalk paving stones, curbs, a bus stop shelter, utility poles, traffic lights, a closed shopping mall shutter at the far end. No text on signs.
+
+TILE_07_상가_어둠.png  [DARK]
+An abandoned three-floor shopping mall: dusty polished floor tiles, shop fronts with broken glass and half-closed shutters, an escalator piece, a food court floor, a fitting room curtain, a coffee shop counter. No readable text on signs.
+
+TILE_07_상가_영화관.png  [DARK]  (새로 늘린 3층)
+Abandoned small cinema on the mall's top floor: red carpet worn thin, rows of seats as wall pieces, a ticket counter, a dim projector light beam.
+
+TILE_08_그날_집.png  [BRIGHT, morning]
+The same house as the annex but cheerful in the morning: sunlit wooden floor, clean wallpaper, a dining table area, a front door with two pairs of shoes.
+
+TILE_08_그날_상가.png  [BRIGHT]
+The same mall layout as the dark mall but bright and busy on a Saturday afternoon: clean shiny floor, open shops, potted plants, a bench, a coffee shop with an awning. No readable text.
+
+TILE_08_그날_횡단보도.png  [BRIGHT]
+The same wide street as the rainy one but on a sunny afternoon: dry asphalt, white crosswalk, traffic lights, a coffee shop across the road with an awning, trees along the sidewalk.
+
+TILE_09_하얀공간.png  [white void]
+An almost pure white space with very faint pale blue grid, a short frozen crosswalk floating in the middle, edges fading into white.
+
+TILE_09_병실307.png  [BRIGHT, soft hospital daylight]  (엔딩)
+A clean, bright hospital room for two patients: two beds side by side, a curtain rail, a window with soft daylight, a small table with flowers, white floor.

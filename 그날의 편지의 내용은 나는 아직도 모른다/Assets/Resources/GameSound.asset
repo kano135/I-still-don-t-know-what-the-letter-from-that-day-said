@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e182ee7c6f1846469526546c83f5ace, type: 3}
+  m_Name: GameSound
+  m_EditorClassIdentifier: Assembly-CSharp::GameSound
+  effects:
+  - name: "\uC870\uC0AC"
+    clip: {fileID: 0}
+    volume: 1
+  - name: "\uC544\uC774\uD15C"
+    clip: {fileID: 0}
+    volume: 1
+  - name: "\uBB38\uC5F4\uB9BC"
+    clip: {fileID: 0}
+    volume: 1
+  - name: "\uC2A4\uC704\uCE58"
+    clip: {fileID: 0}
+    volume: 1
+  - name: "\uD3B8\uC9C0"
+    clip: {fileID: 0}
+    volume: 1
+  - name: "\uD53C\uACA9"
+    clip: {fileID: 0}
+    volume: 1
+  - name: "\uBC1C\uAC01"
+    clip: {fileID: 0}
+    volume: 1
+  - name: "\uC228\uAE30"
+    clip: {fileID: 0}
+    volume: 1
+  - name: "\uD68C\uC0C1"
+    clip: {fileID: 0}
+    volume: 1
+  - name: "\uC190\uC804\uB4F1"
+    clip: {fileID: 0}
+    volume: 1
+  - name: "\uAD34\uBB3C"
+    clip: {fileID: 0}
+    volume: 1
+  - name: "\uB450\uD1B5"
+    clip: {fileID: 0}
+    volume: 1
+  music:
+  - name: "\uC81C\uBAA9"
+    clip: {fileID: 0}
+    volume: 0.6
+  - name: "\uBCD1\uC6D0"
+    clip: {fileID: 0}
+    volume: 0.6
+  - name: "\uBC14\uAE65"
+    clip: {fileID: 0}
+    volume: 0.6
+  - name: "\uC0C1\uAC00"
+    clip: {fileID: 0}
+    volume: 0.6
+  - name: "\uADF8\uB0A0"
+    clip: {fileID: 0}
+    volume: 0.6
+  - name: "\uC9C4\uC2E4"
+    clip: {fileID: 0}
+    volume: 0.6
+  - name: "\uC5D4\uB529A"
+    clip: {fileID: 0}
+    volume: 0.6
+  - name: "\uC5D4\uB529B"
+    clip: {fileID: 0}
+    volume: 0.6

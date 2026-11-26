@@ -1,0 +1,9 @@
+﻿[저장 이름: PROP_소아병동.png]
+[아래를 통째로 복사해서 붙여 넣기]
+
+Top-down 3/4 view pixel art for a 2D horror-mystery game set inside a dream of an abandoned Korean hospital, closed for twenty years. Everything is old, dusty and decaying: cracked floors, peeling paint, water stains, rust, torn plastic, broken glass, scattered papers. Quiet and sad rather than gory — no gore, no graffiti, no readable letters. Cold palette: slate blue, gray-green, sickly pale green fluorescent light, rust brown, deep navy shadows.
+
+Prop sheet for an abandoned children's ward (faded pastel toys allowed), 4 columns x 4 rows, each prop in its own 32x32 cell unless a size is given, transparent background:
+small child bed with a faded animal-print blanket (32x48), crib with peeling paint (32x48), wooden toy box with crayons and blocks spilling out, rocking horse with chipped paint, big worn teddy bear with one missing button eye, child-height sink, board of crayon drawings with no text, small table with tiny chairs (64x32), hanging mobile toy seen from above, deflated balloon on the floor, scattered toy blocks, a small red rain boot, toy xylophone, picture book left open, nightlight shaped like a moon, small hospital gown on a hook.
+
+Strict hand-pixeled art, as if a human pixel artist placed every pixel in Aseprite. Exact square pixel grid, no sub-pixels, no blur, no soft gradients, no glow, no noise, no random speckles, no texture overlays. Max 24 colors. Flat color clusters with 2-3 shade steps. Selective outline one shade darker than the fill, not pure black. Slightly chunky, imperfect shapes like a small indie RPG from 2016-2020.

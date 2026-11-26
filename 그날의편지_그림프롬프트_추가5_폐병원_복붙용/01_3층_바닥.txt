@@ -1,0 +1,10 @@
+﻿[저장 이름: TILE2_3층_병동_바닥.png]
+[아래를 통째로 복사해서 붙여 넣기]
+
+Top-down 3/4 view pixel art for a 2D horror-mystery game set inside a dream of an abandoned Korean hospital, closed for twenty years. Everything is old, dusty and decaying: cracked floors, peeling paint, water stains, rust, torn plastic, broken glass, scattered papers. Quiet and sad rather than gory — no gore, no graffiti, no readable letters. Cold palette: slate blue, gray-green, sickly pale green fluorescent light, rust brown, deep navy shadows.
+
+Abandoned ward floor: pale green-gray vinyl tiles with a faded checker pattern, black scuff marks, long cracks, some tiles missing showing gray concrete underneath, a dried brown puddle, dust drifted into corners, rubble chunks.
+Layout: exact 32x32 pixel grid, 4 columns x 4 rows, every tile seamless when repeated, no characters.
+Row 1: four clean-ish floor variations. Row 2: four cracked floor variations. Row 3: lifted tiles and water puddles. Row 4: collapsed edges and rubble.
+
+Strict hand-pixeled art, as if a human pixel artist placed every pixel in Aseprite. Exact square pixel grid, no sub-pixels, no blur, no soft gradients, no glow, no noise, no random speckles, no texture overlays. Max 24 colors. Flat color clusters with 2-3 shade steps. Selective outline one shade darker than the fill, not pure black. Slightly chunky, imperfect shapes like a small indie RPG from 2016-2020.

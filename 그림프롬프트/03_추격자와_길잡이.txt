@@ -1,0 +1,135 @@
+=====================================================
+  따라오는 것들(추격자) + 도와주는 남자(길잡이)
+  쓰는 법은 02_캐릭터.txt 와 같다. 설정 시트를 먼저 만든다.
+=====================================================
+
+
+[ 역할 정리 ]
+
+따라오는 것 = 주인공의 죄책감·두려움이 모양을 가진 것. 장마다 하나씩 주가 된다.
+도와주는 것 = 길 안내하는 남자 (정체: 동생). 길이 막힐 때 나타나 방향을 가리키고 사라진다.
+              말은 하지 않는다. 다가가면 사라지고, 그 자리에 편지나 쪽지가 남는다.
+
+장별로 누가 나오나 / 남자가 어디 서 있나
+
+| 장                 | 따라오는 것                 | 남자(길잡이)가 서는 곳                                    |
+|--------------------|-----------------------------|----------------------------------------------------------|
+| 1 어두운 방        | 없음 (시체만)               | 없음. 마지막에 문 밖 복도 끝에 그림자만 스친다            |
+| 막간①             | 없음                        | (남자로 직접 플레이)                                    |
+| 2 폐병원           | 경비원 1~2명               | 첫 갈림길에서 오른쪽 통로를 가리킴 · 경비원 구역2 앞에서 숨을 사물함을 가리킴 · 로비 비상문 앞 |
+| 3 밤의 학교 (새)   | 당직 선생님 그림자          | 운동장 끝에서 손짓 · 시간표 퍼즐에서 막히면 칠판을 가리킴 · 사물함 32번 앞 |
+| 막간②             | 없음                        | (남자로 직접 플레이)                                    |
+| 4 별관             | 경비원 2명 (마당·창고)     | 부엌 퍼즐 30초 막히면 냄비를 가리킴 · 창고 환기구 입구   |
+| 5 옛집·골목 (새)   | 검은 옷 어른들              | 골목 입구에 우산을 쓰고 서 있음 · 언덕 나무 밑에서 기다림 |
+| 막간③             | 없음                        | (남자로 직접 플레이)                                    |
+| 6 비 오는 큰길 (새) | 트럭 헤드라이트             | 횡단보도 건너편 · 버스정류장 지붕 아래 (숨을 곳 알려 줌) |
+| 7 상가             | 괴물 (계속 따라옴)          | 공구 가게 앞 (손전등 있는 곳) · 2층 에스컬레이터 위 ("너—") |
+| 막간④             | 없음                        | (남자로 직접 플레이)                                    |
+| 8 그날             | 없음 (시간 제한)            | 벤치 옆에서 쪽지를 건넴 — 처음으로 손이 보임             |
+| 9 선택             | 없음                        | 하얀 공간 한가운데, 모자를 벗음                         |
+
+괴물은 7장 상가에서 "계속 따라오는 것"이다. 숨으면 지나가고, 손전등을 비추면 멈칫한다.
+3·5·6장의 새 추격자는 지금 코드에 없다. 경비원(GuardAI) 코드를 바꿔 쓰면 된다.
+
+
+-----------------------------------------------------
+A. 길 안내하는 남자  (코드 이름: 길 안내하는 남자)
+-----------------------------------------------------
+① 설정 시트 — CHAR_남자_ref.png  [DARK]
+Character reference sheet of a mysterious guide: a slim figure the same height and build as the sibling, wearing a wide-brimmed dark felt hat pulled low and a long worn brown-gray coat down to the shins, hands mostly hidden in long sleeves. The face is always completely hidden in solid shadow under the hat — no eyes, no mouth visible. At the edge of the left sleeve, a tiny hint of a blue and yellow bead bracelet. Calm, gentle posture, not scary. Front, back, left side views. Plain transparent background.
+
+② 걷기 시트 — CHAR_남자_walk.png  [DARK]
+Walking sprite sheet of the guide from the reference: hat, long coat, face in shadow. Slow, calm, unhurried walk. Each cell 32x48 pixels.
+
+②-2 길잡이 동작 — CHAR_남자_guide.png  [DARK]
+Single row of 8 frames, each 32x48, of the guide: (1) standing still facing viewer, (2) slowly raising one arm, (3) pointing to the right, (4) pointing up, (5) pointing down at the floor, (6) slight head tilt as if waiting, (7) turning away, (8) half faded (pixels dissolving in a dither pattern).
+
+②-3 나타남/사라짐 — CHAR_남자_appear.png  [DARK]
+Single row of 6 frames, each 32x48: the guide dissolving into view from scattered dark pixels like dust, from almost invisible to fully solid. (Played backward for disappearing.)
+
+②-4 우산 — CHAR_남자_umbrella.png  [DARK, rain]  (5장 골목)
+The guide standing still under a black umbrella in the rain, 2-frame idle (rain drops on umbrella), each 32x56.
+
+②-5 그날 — CHAR_남자_note.png  [BRIGHT]  (8장)
+The guide in bright daylight, holding out a small folded paper note with one hand, the sleeve pulled back enough to show the bead bracelet clearly with an empty gap. 3 frames, each 32x48.
+
+②-6 모자를 벗음 — CHAR_남자_reveal.png  [white void, soft light]  (9장)
+6 frames, each 32x48: the guide slowly lifting the hat off. In the last frame the hat is in hand, revealing the sibling's fluffy light brown hair and thick round glasses with a crack across one lens, gentle sad smile. Coat still on.
+
+③ 대화 얼굴 — FACE_남자.png  64x64  [DARK]
+Portrait bust of the guide, hat and shadowed face, no features visible, dark background.
+
+
+-----------------------------------------------------
+B. 경비원  (코드 이름: 경비원)   2장 폐병원 · 4장 별관
+-----------------------------------------------------
+① 설정 시트 — CHAR_경비원_ref.png  [DARK]
+Character reference sheet of a ghostly night guard: a tall heavy-set figure in a navy blue security uniform with a peaked cap and a ring of keys on the belt. The face is a blurred smudge of shadow, as if rubbed out with an eraser — no features. Holds a dim flashlight pointing down. Stiff, mechanical posture. Front, back, left side views.
+
+② 걷기 시트 — CHAR_경비원_walk.png  [DARK]
+Walking sprite sheet of the guard: slow, heavy patrol walk, keys swinging. Each cell 32x48.
+
+②-2 동작 — CHAR_경비원_actions.png  [DARK]
+Single row of 6 frames, each 32x48: standing and turning head left, turning head right, noticing something (small "!" not drawn, game adds it), reaching forward to grab, unlocking a door with keys, standing still facing a door.
+
+
+-----------------------------------------------------
+C. 당직 선생님 그림자  (새)   3장 밤의 학교
+-----------------------------------------------------
+① 설정 시트 — CHAR_당직선생님_ref.png  [DARK]
+Character reference sheet of a shadow teacher on night duty: a thin tall figure in an old cardigan and slacks, carrying an attendance book under one arm and a long old-fashioned flashlight. The whole body is a flat dark silhouette with only the cardigan buttons and the flashlight lens catching light. No face. Front, back, left side views.
+
+② 걷기 시트 — CHAR_당직선생님_walk.png  [DARK]
+Walking sprite sheet: slow, silent, gliding steps. Each cell 32x48.
+
+②-2 동작 — CHAR_당직선생님_actions.png  [DARK]
+Row of 4 frames, each 32x48: opening the attendance book, turning a page, raising the flashlight, pointing at a classroom door.
+
+
+-----------------------------------------------------
+D. 검은 옷 어른들  (새)   5장 옛집 (장례식 날의 기억)
+-----------------------------------------------------
+① 설정 시트 — CHAR_검은옷어른_ref.png  [DARK, rainy night, candlelight]
+Character reference sheet of three mourning adults in black funeral clothes (two in black suits, one in a black hanbok-style mourning dress), heads slightly bowed, faces blank and featureless pale ovals. They stand still and sway slightly. Front views and side views. Not monstrous — sad and heavy.
+
+② 대기 동작 — CHAR_검은옷어른_idle.png  [DARK]
+Row of 4 frames per adult (3 rows), each 32x48: slow swaying, head turning toward the viewer in the last frame.
+
+②-2 다가옴 — CHAR_검은옷어른_reach.png  [DARK]
+Row of 4 frames, each 32x48: one adult slowly reaching out a hand as if to pat someone's head.
+
+
+-----------------------------------------------------
+E. 트럭 헤드라이트  (새)   6장 비 오는 큰길
+-----------------------------------------------------
+OBJ_트럭.png  [DARK, rain]  128x64
+A large delivery truck seen from the top-down 3/4 view, dark and indistinct, only the outline and the two headlights glowing pale yellow. Rain streaks across it. No logos, no text.
+
+FX_헤드라이트.png  [DARK]  256x96, transparent
+Two long cones of pale yellow headlight beams on the ground, soft dithered edges, transparent background, meant to sweep across the road.
+
+
+-----------------------------------------------------
+F. 괴물  (코드 이름: 괴물)   7장 상가 — 계속 따라오는 것
+-----------------------------------------------------
+① 설정 시트 — CHAR_괴물_ref.png  [DARK]
+Character reference sheet of an original creature representing guilt: very tall and thin, twice the height of the protagonist, body made of smeared ink-black shadow that drips slightly at the edges. Extremely long arms that drag on the floor, joints bent at wrong angles. The face is a smooth featureless pale white oval like cracked plaster, with one thin crack running down it. Faint pale stripes across its body like a faded pedestrian crosswalk. No clothes, no suit, no tie. Unsettling but not gory. Front, back, left side views.
+
+② 걷기 시트 — CHAR_괴물_walk.png  [DARK]
+Walking sprite sheet of the creature: jerky stop-and-go walk, arms dragging, head tilting. Each cell 32x64 pixels.
+
+②-2 쫓기 — CHAR_괴물_chase.png  [DARK]
+Same creature running on all fours with the long arms reaching forward, fast and jerky, 4 directions x 4 frames, each cell 32x64.
+
+②-3 빛에 멈칫 — CHAR_괴물_flinch.png  [DARK]
+Row of 6 frames, each 32x64: the creature covering its plaster face with long arms, recoiling, shrinking, then breaking apart into black pixels and vanishing.
+
+②-4 찾기 — CHAR_괴물_search.png  [DARK]
+Row of 4 frames, each 32x64: standing still, slowly turning the head side to side, listening, head tilted almost upside down.
+
+
+-----------------------------------------------------
+G. 시체  (1장)
+-----------------------------------------------------
+OBJ_시체.png  [DARK]  48x32
+A person lying face down on the floor wearing a gray hoodie similar to the protagonist's, face completely hidden toward the floor, one arm stretched out. No blood pool, no gore. Quiet and eerie. Transparent background.

@@ -7,7 +7,7 @@ public class Flashback : MonoBehaviour
     public string pictureName = "회상1";
     [TextArea(2, 5)] public string[] lines;
     public bool onlyOnce = true;
-    public UnityEvent onFinished;
+    public UnityEvent onFinished = new UnityEvent();
 
     bool played;
 

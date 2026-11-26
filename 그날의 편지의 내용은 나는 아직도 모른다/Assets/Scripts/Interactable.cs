@@ -10,7 +10,7 @@ public class Interactable : MonoBehaviour, IInteractable
     [Header("필요한 아이템 (비우면 조건 없음)")]
     public string requiredItem;
     [TextArea(2, 5)] public string[] linesWithoutItem;
-    public UnityEvent onWithoutItem;
+    public UnityEvent onWithoutItem = new UnityEvent();
 
     [Header("조사하면 얻는 아이템 (비우면 없음)")]
     public string giveItem;
@@ -21,7 +21,7 @@ public class Interactable : MonoBehaviour, IInteractable
 
     [Header("대사가 끝난 뒤 실행")]
     public string sound;                 // GameSound 효과음 이름
-    public UnityEvent onInteract;
+    public UnityEvent onInteract = new UnityEvent();
 
     bool used;
 

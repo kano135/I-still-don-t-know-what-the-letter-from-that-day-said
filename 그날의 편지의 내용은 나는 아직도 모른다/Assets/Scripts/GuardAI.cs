@@ -19,6 +19,12 @@ public class GuardAI : MonoBehaviour
     public MeshFilter visionCone;        // 시야 부채꼴 (비우면 안 그림)
     public Color coneColor = new Color(1f, 0.9f, 0.3f, 0.25f);
     public string alertSound = "발각";
+    [Header("한 대 때리면 사라졌다가 다른 곳에서 나타남 (괴물은 끔)")]
+    public bool respawnAfterHit = true;
+    public float respawnDelay = 4f;
+    public float respawnMinDistance = 8f;
+    [Header("유령처럼 흐릿하게 깜빡임 (괴물은 끔)")]
+    public bool ghostly = true;
 
     enum State { Patrol, Investigate, Chase, Return }
     State state;
@@ -29,10 +35,15 @@ public class GuardAI : MonoBehaviour
     int wp;
     BloodDrop investigatingDrop;
     Mesh mesh;
+    SpriteRenderer sr;
+    Collider2D body;
+    float hiddenUntil = -1;
 
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
+        sr = GetComponent<SpriteRenderer>();
+        body = GetComponent<Collider2D>();
         startPos = transform.position;
         if (visionCone)
         {
@@ -54,12 +65,21 @@ public class GuardAI : MonoBehaviour
         wp = 0;
         waitUntil = 0;
         investigatingDrop = null;
+        hiddenUntil = -1;
+        if (sr) sr.enabled = true;
+        if (body) body.enabled = true;
     }
 
     void Update()
     {
         var p = PlayerController.Instance;
         if (p == null) return;
+        if (hiddenUntil >= 0)
+        {
+            if (Time.time < hiddenUntil) return;
+            Respawn(p.transform.position);
+        }
+        if (ghostly && sr) { var c = sr.color; c.a = 0.62f + 0.18f * Mathf.Sin(Time.time * 2.3f); sr.color = c; }
         Vector2 pos = transform.position, pp = p.transform.position;
 
         if (!p.IsHidden && CanSee(pp))
@@ -104,6 +124,7 @@ public class GuardAI : MonoBehaviour
                 {
                     Health.Instance.Damage();
                     state = State.Return;
+                    if (respawnAfterHit) { Vanish(); return; }
                 }
                 else if (Time.time - lastSeenTime > giveUpTime) state = State.Return;
                 break;
@@ -113,6 +134,8 @@ public class GuardAI : MonoBehaviour
                 break;
         }
 
+        // 순찰 말고는 벽을 돌아서 간다
+        if (state != State.Patrol && MapGrid.Instance) dest = MapGrid.Instance.NextStep(pos, dest);
         moveDir = Arrived(dest) ? Vector2.zero : (dest - pos).normalized;
         moveSpeed = speed;
         if (moveDir != Vector2.zero) facing = moveDir;
@@ -122,6 +145,49 @@ public class GuardAI : MonoBehaviour
 
     // shortcut: 길찾기 없이 목표로 직진한다. 벽 모서리에 걸릴 수 있음 — 맵이 복잡해지면 A* 길찾기로 바꾸기.
     void FixedUpdate() => rb.linearVelocity = moveDir * moveSpeed;
+
+    void Vanish()
+    {
+        hiddenUntil = Time.time + respawnDelay;
+        moveDir = Vector2.zero;
+        rb.linearVelocity = Vector2.zero;
+        if (sr) sr.enabled = false;
+        if (body) body.enabled = false;
+        if (alertIcon) alertIcon.SetActive(false);
+        if (mesh) mesh.Clear();
+    }
+
+    // 주인공에게서 먼 빈 칸에 다시 나타나, 그 자리에서 가로(안 되면 세로)로 순찰한다.
+    void Respawn(Vector2 playerPos)
+    {
+        hiddenUntil = -1;
+        Vector2 at = startPos;
+        var grid = MapGrid.Instance;
+        if (grid && grid.RandomFarCell(playerPos, respawnMinDistance) is Vector2 far) at = far;
+        transform.position = at;
+        rb.position = at;
+        if (grid && waypoints.Length >= 2)
+        {
+            var c = grid.Cell(at);
+            Vector2Int a = c, b = c;
+            while (grid.Walkable(a + Vector2Int.left)) a += Vector2Int.left;
+            while (grid.Walkable(b + Vector2Int.right)) b += Vector2Int.right;
+            if (b.x - a.x < 3)
+            {
+                a = b = c;
+                while (grid.Walkable(a + Vector2Int.down)) a += Vector2Int.down;
+                while (grid.Walkable(b + Vector2Int.up)) b += Vector2Int.up;
+            }
+            waypoints[0].position = grid.Center(a);
+            waypoints[1].position = grid.Center(b);
+        }
+        state = State.Patrol;
+        wp = 0;
+        waitUntil = 0;
+        investigatingDrop = null;
+        if (sr) sr.enabled = true;
+        if (body) body.enabled = true;
+    }
 
     void Investigate(Vector2 at, BloodDrop drop)
     {

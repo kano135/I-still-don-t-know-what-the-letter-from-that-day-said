@@ -1,0 +1,63 @@
+=====================================================
+  회상 · 엔딩 · 장 시작 그림  — 한 장 480x270 (16:9)
+  쓰는 법: [BASE] + [BRIGHT 또는 DARK] + 아래 프롬프트
+  끝에 붙이기: "Full scene illustration, 480x270 pixel art, 16:9, cinematic framing, no text, no UI."
+  인물이 나오면 그 인물 설정 시트를 같이 올린다.
+  회상(기억 조각)은 게임에서 화면이 하얘졌다가 나오므로, 가장자리가 하얗게 바랜 느낌을 넣어도 좋다:
+  "edges softly fading to white like an old memory"
+=====================================================
+
+
+[ 큰 회상 4개 ]
+FB_회상1_넘어짐.png  [DARK, dim bedroom]
+The adult protagonist standing on a wooden chair reaching for something on top of a tall bookshelf, the chair tipping over, books starting to fall, a door with a metal handle right behind. Moment frozen just before the fall.
+
+FB_회상2_천둥밤.png  [DARK, thunderstorm, lightning flash]  (편지2)
+Night, a lightning flash through the window, the child sibling with big glasses hiding under a blanket, the child protagonist sitting beside holding a flashlight and pretending not to be scared.
+
+FB_회상3_왜곡된기억.png  [DARK, desaturated, slightly glitched]
+A distorted memory: the protagonist alone in an empty police office, a missing-person poster with a blurred child photo, a black backpack on the chair. Parts of the image are glitched with horizontal pixel shifts, as if the memory is false.
+
+FB_회상4_타임캡슐.png  [BRIGHT, sunset]
+Two children under a big tree on a hill at sunset, burying a small tin box, the younger one with big glasses putting a white star bead inside, both hooking pinky fingers in a promise.
+
+
+[ 기억 조각 (짧은 회상) ]
+FB_장례식_둘뿐.png      [DARK, muted] The two children in black clothes sitting alone at the end of a funeral hall bench, the older one holding the younger one's hand tightly.
+FB_팔찌만들기.png        [BRIGHT] The two children at a stationery shop counter threading blue and yellow beads onto strings, one white star bead in the older one's palm.
+FB_소파잠든동생.png      [DARK, warm lamp] The adult sibling asleep on a small sofa late at night under a lamp, glasses still on, a blanket half fallen.
+FB_자전거.png            [BRIGHT] The child sibling fallen next to a small bicycle with a scraped knee, the child protagonist wrapping a bandage seriously.
+FB_휠체어달리기.png      [BRIGHT, hospital daylight] The protagonist pushing the sibling (arm in a cast, laughing) fast down a hospital hallway in a wheelchair.
+FB_자판기커피.png        [DARK] Two cups from a vending machine on a bench: a black americano and a sweet coffee.
+FB_라면.png              [DARK, warm kitchen light] The child protagonist cooking ramen in a dented yellow pot on a small stove, the child sibling waiting at the table with chopsticks.
+FB_첫안경.png            [BRIGHT] (새, 학교) The child sibling at an optician trying on huge thick round glasses for the first time, amazed, the child protagonist beside.
+FB_공개수업.png          [BRIGHT] (새, 학교) A classroom open-class day, rows of parents at the back, and the young protagonist standing among the adults, the child sibling turning around proudly.
+FB_졸업식.png            [BRIGHT] Graduation day, the sibling in a gown hugging the protagonist with flowers.
+FB_신호건너기.png        [BRIGHT] (새, 큰길) The child protagonist holding the small sibling's hand at a crosswalk, looking left and right, green light.
+FB_정전밤.png            [DARK] Power outage at night, the sibling crying without glasses, the protagonist holding a flashlight under their own chin, both laughing.
+FB_니트.png              [BRIGHT] The sibling holding up a sky-blue knit sweater in a shop, asking for it.
+FB_산타로봇.png          [BRIGHT, warm Christmas lights] The child sibling unwrapping a tin toy robot under a tiny Christmas tree.
+FB_307호손잡기.png       [BRIGHT, soft hospital light] (9장 안경 조각) A hospital room, a hand with a bead bracelet holding the protagonist's limp hand on the bed.
+
+
+[ 장 시작 그림 (장 카드 배경) ]
+CH_01.png  [DARK] A dark bedroom, one envelope on the floor under a thin line of light from the door.
+CH_02.png  [DARK] A long abandoned hospital hallway, flickering fluorescent light, a wheelchair at the far end.
+CH_03.png  [DARK] (새) An empty school playground at night, one classroom window lit.
+CH_04.png  [DARK] A small annex house in a hospital yard at night.
+CH_05.png  [DARK, rain] (새) An old alley in the rain, a stationery shop with a closed shutter, a candle in a window.
+CH_06.png  [DARK, rain] (새) A wide empty street in the rain, a crosswalk, traffic lights blinking.
+CH_07.png  [DARK] The entrance of an abandoned mall, the shutter half down.
+CH_08.png  [BRIGHT, morning] Sunlight through a kitchen window, two cups on the table.
+CH_09.png  [white] A white void with a single crosswalk floating.
+INT_막간.png [black and white] The guide's silhouette walking away on an empty path (막간 공통 카드).
+
+
+[ 엔딩 그림 ]
+END_A1_깨어난쪽.png      [BRIGHT, soft] The protagonist sitting alone under the big tree on the hill, placing a shoebox of letters into the time capsule hole, wearing the bracelet.
+END_A2_혼자.png          [BRIGHT but cold, pale] A hospital room, the protagonist in bed looking at the empty neatly made bed beside them.
+END_B1_남겨진쪽.png      [BRIGHT, sunset] The sibling alone at the big tree burying a bracelet and an envelope, the grass beside pressed down as if someone invisible is sitting there.
+END_B2_흐릿함.png        [BRIGHT, washed out] The sibling standing on a sunny crosswalk, turning back as if someone called, nobody there, image slightly faded.
+END_C_늦은쪽.png         [DARK] (새, 제안) The white void turned gray, no guide, only a single envelope on the frozen crosswalk and a long dark shadow of the creature behind.
+END_D_옆집두채.png       [BRIGHT, morning] (새, 제안, 숨은 엔딩) Two hospital beds side by side in morning light, both patients' hands with bead bracelets, fingers just starting to move toward each other.
+END_타이틀_팔찌두개.png  [BRIGHT] Two bead bracelets lying together on grass, one with the white star bead returned (두 엔딩 다 본 뒤 제목 배경).

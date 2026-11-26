@@ -1,0 +1,131 @@
+=====================================================
+  추가3 — 여동생 얼굴 숨기기 · AI 느낌 없애기 · 폐병원 장치 그림
+  (이 파일 하나로 다 된다. 추가2의 "여동생" 부분 대신 이걸 쓴다. 다른 파일은 그대로.)
+=====================================================
+
+
+[ 규칙 1 — 여동생 얼굴은 마지막까지 안 보인다 ]
+
+여동생 얼굴이 처음으로 보이는 곳은 딱 두 군데:
+  ① 9장 하얀 공간에서 남자가 모자를 벗는 장면 (CHAR_남자_reveal 마지막 칸)
+  ② 엔딩 그림
+그 전에 나오는 여동생 그림(걷기, 동작, 회상, 대화 얼굴)은 전부 얼굴을 가린다. 가리는 방법:
+  - 뒷모습이나 옆모습에서 머리카락이 얼굴을 덮는다
+  - 두꺼운 안경알이 빛을 반사해 하얗게 빛난다 (눈이 안 보임)
+  - 화면 위쪽에서 잘려 입·턱 아래만 보인다
+  - 역광이라 얼굴이 그림자로 까맣다
+  - 손, 팔찌, 니트 소매 같은 몸의 일부만 보인다
+프롬프트마다 맨 뒤에 붙이기:
+
+FACE HIDDEN RULE:
+The sister's face must never be visible: no eyes, no nose, no facial features. Hide it with hair falling over the face, glasses lenses glowing pure white from reflected light, cropping above the mouth, strong backlight that turns the face into a dark silhouette, or showing only her hands, bracelet and sleeves.
+
+
+[ 규칙 2 — AI 느낌 없애기 ]
+
+모든 프롬프트 맨 뒤에 붙이기 (얼굴 규칙과 같이):
+
+HANDMADE RULES:
+Strict hand-pixeled sprite, as if a human pixel artist placed every pixel in Aseprite. Exact square pixel grid, every pixel the same size, no sub-pixels, no blur, no soft gradients, no glow, no noise, no random speckles, no airbrush shading, no texture overlays. Maximum 16 colors for a character, 24 for a tile or prop, 32 for a full scene. Flat color clusters with only 2-3 shade steps (base, shadow, highlight). Selective outline one shade darker than the fill, not pure black. Simple, slightly chunky, imperfect shapes like a small indie RPG from 2016-2020. No realistic skin texture, no stubble, no tiny detail lines, no photo lighting, no lens effects, no cinematic depth of field.
+
+그래도 AI 티가 나면 그대로 보내 주면 된다. 클로드가 색 수를 줄이고 흩어진 점을 지우고 칸 크기를 맞춘다.
+그리기 크기는 신경 쓰지 말고 4x4 칸처럼 칸만 반듯하게 나오면 된다.
+
+
+[ 쓰는 법 ]
+[BASE] + [DARK 또는 BRIGHT] (원래 01_STYLE_BLOCK) + 아래 프롬프트 + FACE HIDDEN RULE (여동생일 때) + HANDMADE RULES
+인물은 설정 시트(_ref) 그림을 같이 올리고 맨 앞에 "Use the attached reference sheet. Keep the exact same hair, outfit and colors." 를 붙인다.
+
+
+-----------------------------------------------------
+A. 여동생 (얼굴 숨김 버전) — 우선순위 1
+-----------------------------------------------------
+CHAR_동생_ref.png  [BRIGHT]
+Character reference sheet of the younger sister: a young woman in her early twenties, a little shorter than the protagonist, shoulder-length fluffy light brown hair with long bangs that fall over her eyes, a small yellow hair clip, very thick round glasses whose lenses always shine pure white. Fluffy sky-blue knit sweater with long sleeves covering half her hands, beige cotton skirt over dark leggings, white canvas shoes. On her left wrist a bead bracelet of alternating blue and yellow beads with one empty gap where a white star bead should be. Front view (bangs and white glare hide the eyes, only a small mouth line), back view, left side view (hair covers the face), plus close-ups of the white-glare glasses and the bracelet gap. Plain transparent background.
+
+CHAR_동생_walk.png  [BRIGHT]  4방향 x 4프레임
+Walking sprite sheet of the sister from the reference: bangs over the eyes, glasses glowing white, no visible eyes in any frame. Lively walk, hair bouncing. Rows: down, up, left, right.
+
+CHAR_동생_run.png  [BRIGHT]  4방향 x 4프레임
+Running sprite sheet of the sister: skipping run, hair and skirt swinging, glasses glowing white, face never visible. Rows: down, up, left, right.
+
+CHAR_동생_walk_home.png  [BRIGHT]  4방향 x 4프레임
+The sister in home clothes: oversized pale yellow t-shirt, gray sweatpants, slippers, apron, hair in a low ponytail but bangs still covering the eyes, glasses glowing white.
+
+CHAR_동생_actions.png  [BRIGHT]  한 줄 6칸
+waving hello (seen from behind), holding two coffee cups (face cropped by the cups), pushing glasses up (hand covers the face), pulling someone's hand (seen from behind), tying her hair (seen from behind), looking back over the shoulder (hair covers the face).
+
+FACE_동생_[감정].png  64x64 각각 7장  [BRIGHT]
+Portrait bust of the sister, cropped so the top of the frame cuts just above her mouth: we see her chin, mouth, hair ends, sky-blue knit collar and sometimes a hand. Warm cream background. Emotions shown only by the mouth and hands:
+  normal (small closed smile), big grin (wide open smile), pouting (puffed lips), worried (hands clasped, lips pressed), teary smile (smile with one tear on the chin), crying (trembling mouth, tears dripping), calm and sad (slight smile, a hand holding cracked glasses).
+
+CHAR_어린동생_ref.png  [BRIGHT]
+The sister as a 6-year-old girl: fluffy light brown hair in two short pigtails, thick bangs covering the eyes, huge round glasses glowing white, yellow dress with small white flowers, small backpack. Front, back, side views.
+
+CHAR_어린동생_walk.png  [BRIGHT]  4방향 x 4프레임, 칸 32x40
+
+CHAR_남자_reveal.png  [white void]  한 줄 6칸 — 여기서 처음 얼굴이 보인다
+The hatted guide in a long coat slowly lifting the hat off. Frames 1-5: the face stays in deep shadow under the hat. Frame 6 (the only frame with a face): the hat is in hand, revealing the sister — shoulder-length fluffy light brown hair with a yellow clip, thick round glasses with a crack across one lens, behind them gentle wet eyes for the first time, a sad small smile.
+(이 그림에만 FACE HIDDEN RULE 을 붙이지 않는다.)
+
+
+-----------------------------------------------------
+B. 회상 그림 다시 (여동생 얼굴 숨김) — 우선순위 2, 480x270
+-----------------------------------------------------
+FB_소파잠든동생.png  [DARK, warm lamp]  The sister asleep on a small sofa curled away from the viewer, face buried in a cushion, glasses on the table, a blanket half fallen.
+FB_자전거.png  [BRIGHT]  The little sister sitting by a small bicycle, seen from behind, the older child kneeling and wrapping a bandage around her knee.
+FB_휠체어달리기.png  [BRIGHT]  Seen from behind: the protagonist pushing the sister (arm in a cast, raised in a cheer) fast down a hospital hallway in a wheelchair.
+FB_첫안경.png  [BRIGHT]  At an optician, the little sister seen from behind facing a mirror, the mirror reflection only a bright white glare.
+FB_졸업식.png  [BRIGHT]  Graduation day, the sister in a gown hugging the protagonist, her face pressed into the protagonist's shoulder, only her hair and the flowers visible.
+FB_니트.png  [BRIGHT]  Only the sister's hands and sleeves holding up a sky-blue knit sweater in a shop, her face hidden behind the sweater.
+FB_산타로봇.png  [BRIGHT, warm Christmas lights]  The little sister seen from behind under a tiny Christmas tree, holding up a tin toy robot.
+FB_정전밤.png  [DARK]  Power outage, the protagonist holding a flashlight under their own chin, the sister a dark silhouette next to them laughing (shoulders shaking).
+FB_회상4_타임캡슐.png  [BRIGHT, sunset]  Two children under a big tree seen from behind against the sunset, burying a tin box, hooking pinky fingers.
+FB_팔찌만들기.png  [BRIGHT]  Close-up of two small hands threading blue and yellow beads at a stationery counter, one white star bead in a palm. No faces.
+FB_장례식_둘뿐.png  [DARK, muted]  Two children in black on a funeral hall bench seen from behind, the small one gripping the older one's sleeve.
+FB_307호손잡기.png  [BRIGHT, soft hospital light]  Close-up of a hand with a bead bracelet holding the protagonist's limp hand on a hospital bed. No faces.
+
+엔딩 그림(END_)은 얼굴이 보여도 된다. 다시 만들 땐 "the younger sister (girl), shoulder-length fluffy hair, yellow clip, thick round glasses" 로만 바꾼다.
+
+
+-----------------------------------------------------
+C. 떠다니는 유령 경비원 — 우선순위 1 (추가2와 같은 내용)
+-----------------------------------------------------
+CHAR_경비원_ref.png  [DARK]
+Character reference sheet of a floating ghost night guard: the upper body of a security guard in a faded navy uniform and peaked cap, a ring of old keys on the belt. Below the waist the body fades into ragged smoky wisps instead of legs, hovering a little above the floor with a small shadow under it. The face is a blank pale smudge under the cap with two faint hollow dots. Pale blue-gray see-through edges. Holds a dim old flashlight. Sad and eerie, not gory. Front, back, left side views.
+
+CHAR_경비원_walk.png  [DARK]  4방향 x 4프레임
+Floating sheet: no legs, the body drifts and bobs up and down by 1-2 pixels between frames, smoky tail swaying, keys swinging. Rows: down, up, left, right.
+
+CHAR_경비원_run.png  [DARK]  4방향 x 4프레임
+Chasing sheet: lunging forward fast, body stretched and tilted, smoky tail streaming behind, one arm reaching out.
+
+CHAR_경비원_vanish.png  [DARK]  한 줄 6칸
+Dissolving after hitting someone: flickering, breaking into floating pale specks, gone in the last cell.
+
+
+-----------------------------------------------------
+D. 꿈속 폐병원 장치 — 우선순위 1 (지금 게임에서 네모로 보이는 것들)
+-----------------------------------------------------
+쓰는 법: [BASE] + [DARK] + 아래 한 줄 + HANDMADE RULES + "single object, transparent background"
+
+OBJ_엘리베이터.png  32x48   old hospital elevator doors, scratched metal, a small dead floor indicator above, a card reader on the side
+OBJ_엘리베이터_열림.png  32x48   the same elevator with doors open and a dim yellow light inside
+OBJ_금고.png  32x32   small steel wall safe with a 4-digit dial pad, set into a cracked wall
+OBJ_금고_열림.png  32x32   the same safe with the door open, empty inside
+OBJ_차단기.png  32x48   gray electrical breaker box on the wall, door open, one fuse slot empty, a big lever
+OBJ_퓨즈.png  16x16   one old glass fuse with metal caps
+OBJ_화이트보드.png  64x32   hospital whiteboard with a patient grid, smudged marker lines, one small messy scribble in one cell (no readable text)
+OBJ_열쇠.png  16x16   old brass key with a paper tag
+OBJ_엘리베이터카드.png  16x16   white plastic staff card with a blue stripe
+OBJ_곰인형.png  32x32   big worn teddy bear with one missing button eye, sitting
+OBJ_장난감상자.png  32x32   wooden toy box with crayons and blocks spilling out
+OBJ_구멍.png  32x32   collapsed floor hole, broken tiles around a black pit, a few hanging cables (flat top-down, walkable edge)
+OBJ_정문번호판.png  16x16   small keypad with a red light
+OBJ_셔터_정문.png  64x32   hospital main entrance rolling shutter, closed, a keypad on the right side
+OBJ_TV_켜짐.png  48x32   old wall TV showing pale static light
+OBJ_비상계단문.png  32x48   heavy green-gray emergency stair door with a thick padlock and chain
+
+
+[ 만든 뒤 ]
+zip 이나 채팅으로 그대로 보내 주면 된다. 클로드가 자르고, 배경 지우고, 색 정리해서 게임에 넣는다.

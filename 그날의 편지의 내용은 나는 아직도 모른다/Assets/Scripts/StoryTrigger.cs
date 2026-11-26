@@ -7,7 +7,7 @@ public class StoryTrigger : MonoBehaviour
     public bool playOnStart;
     public bool onlyOnce = true;
     [TextArea(2, 5)] public string[] lines;
-    public UnityEvent onFinished;
+    public UnityEvent onFinished = new UnityEvent();
 
     bool played;
 

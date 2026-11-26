@@ -25,3 +25,10 @@
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# 맑은 고딕으로 만든 TextMeshPro 글꼴도 재배포 금지 (README 대로 각자 만든다)
+*/Assets/Fonts/malgun SDF.asset
+*/Assets/Fonts/malgun SDF.asset.meta
+
+# 프롬프트 zip 은 같은 이름 폴더와 중복
+*.zip

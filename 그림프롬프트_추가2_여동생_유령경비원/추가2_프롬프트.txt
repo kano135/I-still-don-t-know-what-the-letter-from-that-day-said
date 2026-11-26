@@ -1,0 +1,94 @@
+=====================================================
+  추가2 — 여동생 · 떠다니는 유령 경비원 · AI 느낌 줄이기 · 장식 가구
+  (원래 그림프롬프트 묶음은 그대로. 이 파일만 새로 추가)
+=====================================================
+
+
+[ 바뀐 것 ]
+- 동생 = 여동생. 성별 없는 모습 → 여동생 모습으로 다시 만든다.
+  (길 안내하는 "남자"는 그대로 모자+긴 코트로 정체를 숨긴다. 모자를 벗는 그림만 여동생으로 다시.)
+- 경비원 = 사람이 아니라 떠다니는 경비원 귀신. 다리 대신 흐릿하게 풀리는 아랫단, 바닥에서 살짝 떠 있음.
+  게임에서는 반투명하게 깜빡이게 해 두었다. 한 대 때리면 사라졌다가 다른 곳에서 다시 나타난다.
+- 지도에 방이 많아져서 방을 채울 장식 가구가 더 필요하다 (아래 [4]).
+
+
+[ 1. AI 느낌 줄이기 — 모든 프롬프트 맨 뒤에 붙이기 ]
+
+HANDMADE RULES:
+Strict hand-pixeled sprite, made as if in Aseprite by a human pixel artist. Exact pixel grid with every pixel square and the same size, no sub-pixels, no half-tone noise, no random speckles, no airbrush shading, no soft glow, no texture noise. Maximum 16 colors for a character, 24 colors for a tile. Use clean flat color clusters with 2-3 shade steps (base, shadow, highlight), selective outline one shade darker than the fill. Simple readable shapes, slightly chunky and naive, like a 2015-2020 indie RPG. Symmetry is not perfect. No painterly detail, no photo texture, no realistic stubble or skin pores.
+
+그림이 나온 뒤에도 AI 티가 나면 (자잘한 점, 번진 색):
+→ 클로드에게 그대로 보내면 색 수를 줄이고 흩어진 점을 지워서 넣는다 (팔레트 정리).
+→ 걷기·달리기 칸은 지금처럼 4x4 로 그리면 된다. 크기·배경은 클로드가 맞춘다.
+
+
+[ 2. 여동생 — 새로 만들 것 ]
+
+CHAR_동생_ref.png  [BRIGHT]  ← 이것부터. 마음에 들 때까지.
+Character reference sheet of the younger sister: a young woman in her early twenties, a little shorter than the protagonist, soft round face, shoulder-length fluffy light brown hair with a small hair clip, very thick round glasses that make her eyes look small, cheerful smile. Fluffy sky-blue knit sweater, beige cotton skirt over leggings, white canvas shoes. On her left wrist a bead bracelet of alternating blue and yellow beads with one empty gap where a white star bead should be. Front, back, left side views, plus close-ups of the glasses and the bracelet gap. Plain transparent background.
+
+CHAR_동생_walk.png  [BRIGHT]  4방향 x 4프레임, 칸 32x48
+(설정 시트를 같이 올리고) Walking sprite sheet of the sister from the reference: sky-blue knit, skirt, thick round glasses, hair bouncing. Lively walk. Rows: down, up, left, right.
+
+CHAR_동생_run.png  [BRIGHT]  4방향 x 4프레임, 칸 32x48
+Running sprite sheet of the sister: cheerful skipping run, hair and skirt swinging, glasses bouncing. Rows: down, up, left, right.
+
+CHAR_동생_walk_home.png  [BRIGHT]  4방향 x 4프레임
+The sister in home clothes: oversized pale yellow t-shirt, gray sweatpants, slippers, apron, hair tied in a low ponytail, glasses.
+
+CHAR_동생_actions.png  [BRIGHT]  한 줄 6칸, 칸 32x48
+waving hello, holding two coffee cups, pushing glasses up, pulling someone's hand, tying her hair, looking back over the shoulder.
+
+FACE_동생_[감정].png  64x64 각각 7장  [BRIGHT]
+Portrait bust of the sister from the reference, glasses visible, warm cream background: normal, big grin, pouting, worried, teary smile, crying, calm and sad with one cracked lens.
+
+CHAR_어린동생_ref.png  [BRIGHT]
+The sister as a 6-year-old girl: same fluffy light brown hair in two short pigtails, huge thick round glasses, yellow dress with small white flowers, small backpack.
+
+CHAR_어린동생_walk.png  [BRIGHT]  4방향 x 4프레임, 칸 32x40
+
+CHAR_남자_reveal.png  [white void]  한 줄 6칸, 칸 32x48
+The hatted guide in a long coat slowly lifting the hat off. In the last frame the hat is in hand, revealing the sister's shoulder-length fluffy light brown hair with a small clip and thick round glasses with a crack across one lens, gentle sad smile.
+
+※ 회상·엔딩 그림 중 동생이 나오는 것도 여동생으로 다시 만들면 좋다 (급하지 않음):
+   FB_소파잠든동생 · FB_자전거 · FB_휠체어달리기 · FB_첫안경 · FB_졸업식 · FB_니트 · FB_산타로봇 · FB_정정밤 · FB_회상4_타임캡슐
+   END_B1_남겨진쪽 · END_B2_흐릿함 — 프롬프트는 원래 06번 파일 그대로, "the sibling" 을 "the younger sister (girl)" 로만 바꾸기.
+
+
+[ 3. 떠다니는 유령 경비원 — 새로 만들 것 ]
+
+CHAR_경비원_ref.png  [DARK]
+Character reference sheet of a floating ghost night guard: the upper body of a security guard in a faded navy uniform and peaked cap, a ring of old keys hanging from the belt. Below the waist the body fades into wispy ragged smoke instead of legs, hovering slightly above the floor with a small dark shadow under it. The face is a blank pale smudge under the cap with two faint hollow dots for eyes. Semi-transparent pale blue-gray edges. Holds a dim old flashlight. Sad and eerie, not gory. Front, back, left side views.
+
+CHAR_경비원_walk.png  [DARK]  4방향 x 4프레임, 칸 32x48
+Floating movement sheet of the ghost guard: no walking legs — the body drifts and bobs up and down by 1-2 pixels between frames, the smoky tail sways, keys swing. Rows: down, up, left, right.
+
+CHAR_경비원_run.png  [DARK]  4방향 x 4프레임, 칸 32x48
+Chasing sheet: the ghost guard lunging forward fast, body stretched and tilted, smoky tail streaming behind, one arm reaching out.
+
+CHAR_경비원_vanish.png  [DARK]  한 줄 6칸, 칸 32x48
+The ghost guard dissolving after hitting someone: flickering, breaking into floating pale specks, then gone (last cell nearly empty). (반대로 돌리면 나타나는 모습)
+
+
+[ 4. 장식 가구 — 방을 채울 것 ]  각각 32x32 (크기 적힌 것은 그 크기)
+쓰는 법: [BASE] + [DARK] + "Item sheet, each item in its own 32x32 cell, evenly spaced:" + 아래 영어를 쉼표로 이어서 + HANDMADE RULES
+
+폐병원 (DECO_병원.png)
+hospital curtain screen on wheels (32x48), a row of three plastic waiting chairs (64x32), nurse station counter (64x32), medicine cabinet with glass doors (32x48), oxygen tank, stack of old files on the floor, broken ceiling light lying on the floor, potted dead plant, wall-mounted hand sanitizer, overturned stool, trash bin full of paper, stretcher with a stained sheet (64x32)
+
+어두운 방 (DECO_방.png)
+small wardrobe (32x48), floor lamp, laundry basket, stack of books, small rug (64x32, flat, walkable), school bag on the floor, guitar leaning on the wall, framed poster on the wall
+
+밤의 학교 (DECO_학교.png)
+teacher's desk (64x32), two student desks with chairs, bookshelf of textbooks (32x48), globe on a stand, mop bucket, fire extinguisher, shoe rack (64x32), broken window pane on the floor
+
+별관(집) (DECO_별관.png)
+dining table with two chairs (64x32), old TV on a cabinet, kitchen sink (32x48), rice cooker, coat rack, umbrella stand, stacked boxes, old fan
+
+상가 (DECO_상가.png)
+clothing rack with hangers (32x48), mannequin (32x48), glass display case (64x32), cash register counter, fallen shopping cart, stacked plastic chairs, escalator handrail end piece, broken neon sign leaning on the wall (no text)
+
+
+[ 5. 만든 뒤 ]
+- 만든 그림은 지난번처럼 zip 으로 주거나 채팅에 그대로 올리면 된다.
+- 클로드가 칸 자르기 · 크기 맞추기 · 배경 지우기 · 색 정리를 하고 게임에 넣는다.

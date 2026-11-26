@@ -18,6 +18,7 @@ public class PasswordLock : MonoBehaviour, IInteractable
     public string sound = "문열림";
     public Flashback firstFlashback;   // 처음 조사할 때 먼저 나오는 회상 (끝나면 Ask 로 연결)
     public UnityEvent onUnlocked = new UnityEvent();
+    public UnityEvent onWrong = new UnityEvent();
 
     bool flashed, told;
     int wrong;
@@ -50,6 +51,7 @@ public class PasswordLock : MonoBehaviour, IInteractable
             return;
         }
         wrong++;
+        onWrong.Invoke();
         var lines = new List<string>(linesWrong ?? new string[0]);
         if (wrong >= hintAfter && hintLines != null) lines.AddRange(hintLines);
         DialogueManager.Show(lines.ToArray());

@@ -1,0 +1,9 @@
+﻿[저장 이름: PROP_검사실.png]
+[아래를 통째로 복사해서 붙여 넣기]
+
+Top-down 3/4 view pixel art for a 2D horror-mystery game set inside a dream of an abandoned Korean hospital, closed for twenty years. Everything is old, dusty and decaying: cracked floors, peeling paint, water stains, rust, torn plastic, broken glass, scattered papers. Quiet and sad rather than gory — no gore, no graffiti, no readable letters. Cold palette: slate blue, gray-green, sickly pale green fluorescent light, rust brown, deep navy shadows.
+
+Prop sheet for an abandoned examination and records area, 4 columns x 4 rows, each prop in its own 32x32 cell unless a size is given, transparent background:
+X-ray machine arm (32x64), lead apron hanging on a rack, X-ray film viewer light box on the wall with a blank film, tall metal shelving full of file boxes (32x48), toppled shelf with boxes spilled (64x32), filing cabinet with half-open drawers (32x48), rolling library ladder, microscope on a lab bench (64x32), empty blood sample rack, centrifuge, specimen fridge with the door open (32x48), stack of file boxes, loose X-ray films on the floor, electrical breaker box with one empty fuse slot and a lever (32x48), one old glass fuse (16x16), staff elevator door with a card reader (32x48).
+
+Strict hand-pixeled art, as if a human pixel artist placed every pixel in Aseprite. Exact square pixel grid, no sub-pixels, no blur, no soft gradients, no glow, no noise, no random speckles, no texture overlays. Max 24 colors. Flat color clusters with 2-3 shade steps. Selective outline one shade darker than the fill, not pure black. Slightly chunky, imperfect shapes like a small indie RPG from 2016-2020.

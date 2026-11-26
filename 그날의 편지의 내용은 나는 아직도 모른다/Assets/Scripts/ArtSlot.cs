@@ -10,6 +10,7 @@ public class ArtSlot : MonoBehaviour
 
     SpriteRenderer sr;
     Rigidbody2D rb;
+    PlayerController player;
     GameArt.Character character;
     Vector2 facing = Vector2.down;
     float frameTime;
@@ -18,6 +19,7 @@ public class ArtSlot : MonoBehaviour
     {
         sr = GetComponent<SpriteRenderer>();
         rb = GetComponentInParent<Rigidbody2D>();
+        player = GetComponentInParent<PlayerController>();
         var art = GameArt.Current;
         if (art == null) return;
 
@@ -46,18 +48,27 @@ public class ArtSlot : MonoBehaviour
         bool moving = v.sqrMagnitude > 0.01f;
         if (moving) facing = Mathf.Abs(v.x) > Mathf.Abs(v.y) ? new Vector2(Mathf.Sign(v.x), 0) : new Vector2(0, Mathf.Sign(v.y));
 
-        Sprite[] frames;
-        bool flip = false;
-        if (facing.y > 0) frames = character.up;
-        else if (facing.y < 0) frames = character.down;
-        else if (facing.x > 0) frames = character.right;
-        else if (Has(character.left)) frames = character.left;
-        else { frames = character.right; flip = true; }
+        bool running = moving && player && player.IsRunning;
+        Sprite[] frames = Pick(running, out bool flip);
+        if (running && !Has(frames)) frames = Pick(false, out flip);
         if (!Has(frames)) { frames = Has(character.down) ? character.down : character.right; flip = false; }
 
-        frameTime = moving ? frameTime + Time.deltaTime * framesPerSecond : 0;
+        frameTime = moving ? frameTime + Time.deltaTime * framesPerSecond * (running ? 1.6f : 1f) : 0;
         sr.sprite = frames[(int)frameTime % frames.Length];
         sr.flipX = flip;
+    }
+
+    Sprite[] Pick(bool run, out bool flip)
+    {
+        flip = false;
+        var c = character;
+        if (facing.y > 0) return run ? c.runUp : c.up;
+        if (facing.y < 0) return run ? c.runDown : c.down;
+        if (facing.x > 0) return run ? c.runRight : c.right;
+        var left = run ? c.runLeft : c.left;
+        if (Has(left)) return left;
+        flip = true;
+        return run ? c.runRight : c.right;
     }
 
     static bool Has(Sprite[] f) => f != null && f.Length > 0 && f[0] != null;

@@ -15,7 +15,7 @@ public class Letter : MonoBehaviour, IInteractable
     [TextArea(2, 5)] public string[] linesBeforeReading;
     [TextArea(2, 5)] public string[] linesAfterReading;
     public Flashback flashback;                           // 읽은 뒤 회상 (비우면 없음)
-    public UnityEvent onRead;
+    public UnityEvent onRead = new UnityEvent();
 
     // 이벤트(On Finished 등)에 연결해서 쓰는 용도
     public void Play() => Interact(PlayerController.Instance);

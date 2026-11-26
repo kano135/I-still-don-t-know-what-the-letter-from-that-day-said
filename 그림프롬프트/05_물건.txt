@@ -1,0 +1,127 @@
+=====================================================
+  물건 · 아이템  — 기본 32x32 (큰 가구는 표시한 크기)
+  쓰는 법: [BASE] + [BRIGHT 또는 DARK] + 아래 한 줄 + [SPRITE RULES]
+  한 번에 여러 개 만들 땐: "Item sheet, each item in its own 32x32 cell, evenly spaced:" 뒤에 영어 부분을 쉼표로 이어 붙인다.
+  ★ = 반복 단서 물건 (어두운 장면에서도 따뜻한 색 한 점)
+=====================================================
+
+
+[ 공통 — 여러 장에서 씀 ]
+OBJ_편지봉투.png        a small cream paper envelope, slightly crumpled, sealed with a tiny yellow star sticker ★
+OBJ_쪽지.png            a small torn note paper folded in half, handwriting lines not readable
+OBJ_팔찌.png            ★ a bead bracelet with alternating blue and yellow beads and one white star bead
+OBJ_별구슬.png          ★ a single small white star-shaped bead, softly shining
+OBJ_사물함.png  32x48   a tall metal locker with a slightly open door (코드 이름: 사물함, 숨는 곳)
+OBJ_문.png      32x48   a plain wooden door, closed (코드 이름: 문)
+OBJ_핏방울.png  8x8     a small red blood drop on the floor, 3 sizes in one row
+OBJ_두통약.png          an empty blister pack of headache pills
+
+
+[ 1장 · 어두운 방 ]
+OBJ_스위치.png          a light switch on the wall
+OBJ_멈춘시계.png        ★ a round wall clock stopped at 3:42
+OBJ_책장.png   64x64    a tall wooden bookshelf with a few books missing from the top shelf
+OBJ_떨어진책.png        a pile of fallen books on the floor with an envelope sticking out
+OBJ_의자.png            a wooden chair knocked over on its side
+OBJ_책상.png   64x32    a desk with a framed photo, papers, a pencil cup
+OBJ_사진액자.png        a small photo frame (parents holding a baby, tiny)
+OBJ_달력.png            a wall calendar with one date circled in red (no readable text)
+OBJ_그림.png            a child's crayon drawing of a big tree and two small people, pinned to the wall ★
+OBJ_소파.png   64x32    a small worn two-seat sofa with a folded blanket
+OBJ_안경.png            ★ a pair of very thick round glasses
+OBJ_강아지인형.png      a small worn plush puppy toy
+OBJ_노란원피스.png      a small yellow child's dress on a hanger
+OBJ_번호자물쇠.png      a 4-digit number padlock on a door handle
+
+
+[ 2장 · 폐병원 (+ 지하 기록실) ]
+OBJ_붕대.png            a roll of white bandage and a small first aid box
+OBJ_휠체어.png 32x32    an old empty wheelchair
+OBJ_자판기.png 32x48    ★ a coffee vending machine with one faintly lit button
+OBJ_놀이방그림.png      a child's drawing labeled with two figures and dots on their wrists ★
+OBJ_방문객명부.png      an open visitor logbook on a counter with the same handwriting on every line
+OBJ_307호문.png 32x48   a hospital ward door with a small window and a number plate, firmly shut
+OBJ_TV.png    48x32     an old wall-mounted TV showing static
+OBJ_진료기록.png        a clipboard with a medical chart
+OBJ_꽃병카드.png        a small vase of wilted flowers with a card
+OBJ_병원침대.png 32x64  an empty hospital bed with a thin blanket
+OBJ_서류선반.png 32x48  a tall metal filing shelf with boxes (지하 기록실)
+OBJ_비상문.png  32x48   an emergency exit door with a push bar
+
+
+[ 3장 · 밤의 학교 (새) ]
+OBJ_칠판시간표.png 64x32  a green chalkboard with a weekly timetable grid drawn in chalk (no readable text)
+OBJ_교실책상.png        a small school desk with doodles carved on top (a bracelet doodle) ★
+OBJ_성적표.png          a test paper with a big red score circle (number not readable)
+OBJ_체육복.png          a gym uniform in a drawstring bag
+OBJ_교실시계.png        ★ a school wall clock stopped at 3:42
+OBJ_졸업사진.png        a framed graduation photo of two people, tiny figures
+OBJ_출석부.png          an old attendance book
+OBJ_방송스피커.png      a school PA speaker box on the wall
+
+
+[ 4장 · 별관 ]
+OBJ_스위치판.png        four light switches in a row with little icons: sun, cloud, rain, rainbow
+OBJ_양은냄비.png        ★ a dented yellow aluminum ramen pot
+OBJ_계량컵.png          a measuring cup
+OBJ_냉장고.png 32x48    a small fridge with a memo stuck on it
+OBJ_이층침대.png 32x64  a wooden bunk bed
+OBJ_눈금자.png  16x48   height marks drawn on a door frame
+OBJ_그네.png   32x48    a small yard swing
+OBJ_검은배낭.png        a black backpack with a flashlight, a folded map and a key ring poking out
+OBJ_상자_동생물건.png   a cardboard box taped shut with a label (no readable text)
+OBJ_빈병.png            an empty glass bottle (던져서 유인)
+OBJ_환기구.png          a wall vent grate
+
+
+[ 5장 · 옛집과 문방구 골목 (새) → 나무 ]
+OBJ_촛불.png  16x32     a lit candle in a small holder, 3-frame flicker
+OBJ_영정사진.png        a framed black-ribbon memorial photo on a small table (faces not shown, just shapes)
+OBJ_구슬통.png          ★ a clear plastic jar full of colorful beads, blue and yellow on top
+OBJ_문방구진열대.png 64x32 a small stationery shop shelf with toys, notebooks and bead jars
+OBJ_거실시계.png        ★ an old pendulum wall clock stopped at 3:42
+OBJ_신발.png            two pairs of small children's shoes at a doorstep
+OBJ_큰나무.png  96x128  ★ a large old tree with a wide trunk and a full round canopy, two small circles carved in the bark
+OBJ_타임캡슐.png        a small rusty tin box half dug out of the soil
+OBJ_삽.png              a small garden trowel
+
+
+[ 6장 · 비 오는 큰길 (새) ]
+OBJ_신호등.png  16x48   ★ a pedestrian traffic light, 3 frames: red, green, blinking
+OBJ_버스정류장.png 64x48 a bus stop shelter with a bench (숨는 곳)
+OBJ_전봇대.png  16x64   a utility pole (숨는 곳)
+OBJ_분필화살표.png      a chalk arrow drawn on wet asphalt
+OBJ_커피간판.png 48x32  ★ a coffee shop awning with a glowing coffee cup icon, no text
+
+
+[ 7장 · 상가 (+ 영화관) ]
+OBJ_셔터.png   64x32    a metal rolling shutter, 3 frames from open to closed
+OBJ_탈의실.png 32x48    a fitting room with a curtain (숨는 곳)
+OBJ_손전등.png          ★ a small yellow flashlight (얻는 아이템)
+OBJ_하늘색니트.png      a fluffy sky-blue knit sweater on a hanger
+OBJ_장난감로봇.png      a small tin toy robot
+OBJ_사진관액자.png      a framed graduation photo in a shop window
+OBJ_떡볶이.png          a paper cup of spicy rice cakes, half eaten
+OBJ_벤치.png   64x32    a mall bench
+OBJ_거울.png   32x48    a tall mirror with a dark reflection
+OBJ_안내도.png 48x48    a mall floor map board with one shop circled in red, no readable text
+OBJ_커피두잔.png        ★ two coffee cups on a table, steam rising (one americano, one latte)
+OBJ_영수증.png          a small receipt
+OBJ_영화표.png          an old movie ticket stub (영화관)
+
+
+[ 8장 · 그날 ]
+OBJ_계란말이_미역국.png 48x32 a breakfast table with a burnt rolled omelette and a bowl of seaweed soup
+OBJ_야광별.png          glow-in-the-dark star stickers
+OBJ_쓰다만편지.png      a half-written letter on a desk with a pen
+OBJ_벽시계_움직임.png   ★ a wall clock, 12 frames from 3:30 to 3:42
+OBJ_쏟아진커피.png      ★ spilled coffee on the crosswalk
+OBJ_깨진안경.png        ★ thick round glasses with one lens cracked
+OBJ_끊어진팔찌.png      ★ a snapped bead bracelet with beads scattered
+
+
+[ 9장 · 선택 / 엔딩 ]
+OBJ_떠있는물건.png 128x64  ★ floating in white space: a coffee cup, glasses shards, a truck shadow, scattered beads
+OBJ_마지막편지.png      a slightly glowing envelope held out
+OBJ_편지상자.png        a shoebox full of letters
+OBJ_빈봉투.png          an envelope torn open and empty

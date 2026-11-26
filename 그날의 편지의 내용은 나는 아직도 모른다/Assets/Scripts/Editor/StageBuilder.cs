@@ -19,7 +19,7 @@ using UnityEngine.UI;
 // - 모든 장면 만들기: 제목 화면, 스테이지 1~5, 테스트 방을 만든다. 이미 있는 장면은 건드리지 않는다.
 // - 다시 만들기: 장면 하나를 처음 상태로 다시 만든다 (그 장면에서 고친 내용은 사라짐).
 // 그림 세트(GameArt), 소리 세트(GameSound), 타일은 이미 있으면 덮어쓰지 않는다.
-public static class StageBuilder
+public static partial class StageBuilder
 {
     const string ArtPath = "Assets/Resources/GameArt.asset";
     const string SoundPath = "Assets/Resources/GameSound.asset";
@@ -30,7 +30,7 @@ public static class StageBuilder
     const string TitleScene = "00_Title";
 
     static readonly string[] SceneOrder =
-        { TitleScene, "01_Stage1_Hospital", "02_Stage2_Annex", "03_Stage3_Mall", "04_Stage4_ThatDay", "05_Stage5_Choice", "99_TestRoom" };
+        { TitleScene, "01_Stage1_Hospital", "01b_Hospital_2F", "01c_Hospital_1F", "02_Stage2_Annex", "03_Stage3_Mall", "04_Stage4_ThatDay", "05_Stage5_Choice", "99_TestRoom" };
 
     static readonly string[] CharacterNames = { "주인공", "경비원", "괴물", "동생", "길 안내하는 남자" };
     static readonly string[] ItemNames =
@@ -59,7 +59,9 @@ public static class StageBuilder
     }
 
     [MenuItem("남겨진편지/다시 만들기/00 제목 화면")] static void R0() => Rebuild(TitleScene);
-    [MenuItem("남겨진편지/다시 만들기/01 스테이지1 폐병원")] static void R1() => Rebuild("01_Stage1_Hospital");
+    [MenuItem("남겨진편지/다시 만들기/01 스테이지1 폐병원 3층")] static void R1() => Rebuild("01_Stage1_Hospital");
+    [MenuItem("남겨진편지/다시 만들기/01b 폐병원 2층")] static void R1b() => Rebuild("01b_Hospital_2F");
+    [MenuItem("남겨진편지/다시 만들기/01c 폐병원 1층")] static void R1c() => Rebuild("01c_Hospital_1F");
     [MenuItem("남겨진편지/다시 만들기/02 스테이지2 별관과 나무")] static void R2() => Rebuild("02_Stage2_Annex");
     [MenuItem("남겨진편지/다시 만들기/03 스테이지3 상가")] static void R3() => Rebuild("03_Stage3_Mall");
     [MenuItem("남겨진편지/다시 만들기/04 스테이지4 그날")] static void R4() => Rebuild("04_Stage4_ThatDay");
@@ -110,13 +112,16 @@ public static class StageBuilder
         public float Dark = 0.6f, LightOn = 0.6f, PlayerLight = 2.5f;
         public bool Bleeding, Headache;
         public Func<char, Vector2, bool> Custom;   // true = 직접 처리함
+        public Func<int, int, string> TileAt;      // 칸마다 다른 타일 시트 (null = 장면 기본)
         public Func<StoryChoice> IntroChoice;      // 시작 대사 바로 뒤 선택지
         public Action After;
     }
 
     static IEnumerable<Spec> Specs()
     {
-        yield return Stage1();
+        yield return Hospital3F();
+        yield return Hospital2F();
+        yield return Hospital1F();
         yield return Stage2();
         yield return Stage3();
         yield return Stage4();
@@ -128,17 +133,35 @@ public static class StageBuilder
     {
         Name = "01_Stage1_Hospital", Music = "병원", Next = "02_Stage2_Annex",
         Dark = 0.02f, LightOn = 0.45f, Bleeding = true,
+        TileAt = (r, c) => r <= 10 && c <= 14 ? "TILE_01_어두운방" : null,
         Map = new[]
         {
-            "########################################",
-            "#p.w.f...#..B......i...#..............h#",
-            "#...d....#..L.....a....#..L....b....1..#",
-            "#.t...g..#.......................m.....#",
-            "#........D.....C...V...#...........C...E",
-            "#.s...y..#.............#......G........#",
-            "#..x...c.#....L........#..L......2.....#",
-            "#.P..k...#..v..........#......o........#",
-            "########################################",
+            "############################################################",
+            "#|.p..w..y..[.#$$..!..&$#=.=.=.=.L#?.i......?.#$.$$$.$$$.$$#",
+            "#............]#.........#.........#...........#$.....$...b$#",
+            "#(.....t......#^.......L#.........#+++...+++..#$.$$$.$.$$$$#",
+            "#).f........g.#.........#!.......a#...........#$.$...$...L$#",
+            "#....d........#...B.....#.........#+++...+++.C#$.$.$$$$$.$$#",
+            "#.s......x....#.........#=.=...=.=#...........#$...$.....$$#",
+            "#.........c...#^...!...^#.........#...L.......#$$$.$.$$$..$#",
+            "#..P..k......]#.........#~......%.#...........#~.....$h...$#",
+            "#.............#~........#.........#...........#............#",
+            "#######D###########.#########0##########.###########0#######",
+            "#....................+.....m...+.....!.............&.......#",
+            "#..................L.........1............G.......~........#",
+            "#...L....................+.................L...............#",
+            "######.###########0#######.#####o###########################",
+            "#=.=.=.=.=.L#=.=.=.=.=.L#...#@...+++.+++...+++.+++......@..#",
+            "#...........#...........#..L#..............................#",
+            "#...........#...........#...#..L.............G.............#",
+            "#~..........#....%......#...#..............................#",
+            "#...........#...........#.V.#....+++.+++...+++.+++....v....E",
+            "#=.=.=...%..#...........#...#..............................#",
+            "#...........#=.=...=.=..#...#.C.........L.........?...L....#",
+            "#...........#...........#..................................#",
+            "#L....!....=#...~....2..#...#@....~.............$$.........#",
+            "#...........#...........#...#..............................#",
+            "############################################################",
         },
         Intro = new[]
         {
@@ -890,8 +913,121 @@ public static class StageBuilder
     static Sprite square;
     static TMP_FontAsset font;
     static int wallLayer;
-    static Tile floorTile, wallTile;
+    static Tile floorTile, wallTile, defaultFloor, defaultWall;
     static Light2D globalLight;
+
+    // 장면마다 쓰는 타일 시트 (Assets/Art/Game/타일). 바닥 = 1행 1칸, 벽 = 2행 1칸.
+    // shortcut: 장면 하나에 타일 한 종류 — 스테이지1의 어두운 방도 폐병원 타일. 방마다 바꾸려면 지도 글자를 늘린다.
+    static readonly Dictionary<string, string> SceneTiles = new Dictionary<string, string>
+    {
+        { "01_Stage1_Hospital", "H3" }, { "01b_Hospital_2F", "H2" }, { "01c_Hospital_1F", "H1" }, { "02_Stage2_Annex", "TILE_04_별관_집" },
+        { "03_Stage3_Mall", "TILE_07_상가_어둠" }, { "04_Stage4_ThatDay", "TILE_08_그날_집" },
+        { "05_Stage5_Choice", "TILE_09_하얀공간" }, { "99_TestRoom", "TILE_02_폐병원" },
+    };
+
+    static void UseSceneTiles(string scene)
+    {
+        floorTile = defaultFloor; wallTile = defaultWall;
+        if (!SceneTiles.TryGetValue(scene, out var sheet)) return;
+        var f = ArtLinker.TilePiece(sheet, 0, 0);
+        var w = ArtLinker.TilePiece(sheet, 1, 0);
+        if (f) floorTile = ArtTile("Assets/Art/Tiles/" + sheet + "_바닥.asset", f, Tile.ColliderType.None);
+        if (w) wallTile = ArtTile("Assets/Art/Tiles/" + sheet + "_벽.asset", w, Tile.ColliderType.Grid);
+    }
+
+    // ───── 칸마다 타일: 바닥은 무늬 4종을 섞고, 벽은 아래가 바닥이면 앞면(1~4종), 아니면 어두운 윗면 ─────
+    static readonly Dictionary<string, Tile[]> floorSets = new Dictionary<string, Tile[]>(), faceSets = new Dictionary<string, Tile[]>();
+    static Tile wallTop;
+
+    static string SheetAt(int row, int x) =>
+        cur.TileAt?.Invoke(row, x) ?? (SceneTiles.TryGetValue(cur.Name, out var s) ? s : null);
+
+    static Tile[] Set(Dictionary<string, Tile[]> cache, string sheet, int tileRow, string label, Tile.ColliderType col)
+    {
+        if (sheet == null) return null;
+        if (cache.TryGetValue(sheet, out var set)) return set;
+        var list = new List<Tile>();
+        for (int i = 0; i < 4; i++)
+        {
+            var sp = ArtLinker.TilePiece(sheet, tileRow, i);
+            if (sp) list.Add(ArtTile($"Assets/Art/Tiles/{sheet}_{label}{i}.asset", sp, col));
+        }
+        return cache[sheet] = list.Count > 0 ? list.ToArray() : null;
+    }
+
+    // 같은 칸은 늘 같은 무늬 (다시 만들어도 안 바뀜). 첫 무늬가 절반 넘게 나온다.
+    static int Pick(int row, int x, int n)
+    {
+        if (n <= 1) return 0;
+        int h = Mathf.Abs(((row * 73856093) ^ (x * 19349663)) % 100);
+        return h < 55 ? 0 : 1 + h % (n - 1);
+    }
+
+    static Tile FloorAt(int row, int x)
+    {
+        if (Hosp.TryGetValue(SheetAt(row, x) ?? "", out var hs)) return HospFloor(hs, row, x);
+        var set = Set(floorSets, SheetAt(row, x), 0, "바닥", Tile.ColliderType.None);
+        return set == null ? floorTile : set[Pick(row, x, set.Length)];
+    }
+
+    static Tile WallAt(int row, int x)
+    {
+        bool floorBelow = row + 1 < cur.Map.Length && x < cur.Map[row + 1].Length && "# ".IndexOf(cur.Map[row + 1][x]) < 0;
+        if (Hosp.TryGetValue(SheetAt(floorBelow ? row + 1 : row, x) ?? "", out var hw)) return HospWall(hw, row, x, floorBelow);
+        if (!floorBelow)
+        {
+            if (!wallTop) wallTop = ArtTileColored("Assets/Art/Tiles/벽윗면.asset", new Color(0.07f, 0.08f, 0.11f));
+            return wallTop;
+        }
+        // 벽 앞면은 아래 칸(방 안) 쪽 시트를 따른다
+        var set = Set(faceSets, SheetAt(row + 1, x), 1, "벽", Tile.ColliderType.Grid);
+        return set == null ? wallTile : set[Pick(row, x, set.Length)];
+    }
+
+    static Tile ArtTileColored(string path, Color color)
+    {
+        var tile = AssetDatabase.LoadAssetAtPath<Tile>(path);
+        if (!tile) { tile = ScriptableObject.CreateInstance<Tile>(); AssetDatabase.CreateAsset(tile, path); }
+        tile.sprite = square;
+        tile.color = color;
+        tile.colliderType = Tile.ColliderType.Grid;
+        EditorUtility.SetDirty(tile);
+        return tile;
+    }
+
+    // ───── 장식 가구: 지도 글자 → 그림 이름(GameArt), 막힘 여부 ─────
+    struct DecorArt { public string art; public bool solid; public DecorArt(string a, bool s) { art = a; solid = s; } }
+    static readonly Dictionary<char, DecorArt> Decor = new Dictionary<char, DecorArt>
+    {
+        // 어두운 방
+        { '|', new DecorArt("OBJ_책장", true) }, { '(', new DecorArt("TILE_01_어두운방_r3c0", true) },
+        { ')', new DecorArt("TILE_01_어두운방_r3c1", true) }, { '[', new DecorArt("TILE_01_어두운방_r3c2", true) },
+        { ']', new DecorArt("TILE_01_어두운방_r3c3", true) },
+        // 폐병원
+        { '=', new DecorArt("PROP_병실_0", true) }, { '^', new DecorArt("PROP_처치실_6", true) },
+        { '!', new DecorArt("PROP_병실_4", true) }, { '+', new DecorArt("PROP_로비_0", true) },
+        { '&', new DecorArt("PROP_간호사실_3", true) }, { '%', new DecorArt("PROP_병실_6", true) },
+        { '$', new DecorArt("PROP_검사실_3", true) }, { '?', new DecorArt("PROP_로비_6", true) },
+        // 별관 · 상가 · 집 (다음 장 지도에서 씀)
+        { '{', new DecorArt("TILE_04_별관_집_r3c0", true) }, { '}', new DecorArt("TILE_04_별관_집_r3c2", true) },
+        { ';', new DecorArt("TILE_07_상가_어둠_r3c1", true) }, { ':', new DecorArt("TILE_07_상가_어둠_r3c2", true) },
+        { '/', new DecorArt("TILE_07_상가_어둠_r3c3", true) }, { '*', new DecorArt("TILE_07_상가_어둠_r3c0", false) },
+        { '@', new DecorArt("PROP_로비_8", true) }, { '`', new DecorArt("TILE_08_그날_집_r3c1", true) },
+        // 바닥 얼룩 (안 막힘)
+        { '~', new DecorArt("DECAL_바닥_6", false) },
+    };
+    static readonly string DecorSolid = new string(Decor.Where(kv => kv.Value.solid).Select(kv => kv.Key).ToArray());
+
+    static Tile ArtTile(string path, Sprite sprite, Tile.ColliderType collider)
+    {
+        var tile = AssetDatabase.LoadAssetAtPath<Tile>(path);
+        if (!tile) { tile = ScriptableObject.CreateInstance<Tile>(); AssetDatabase.CreateAsset(tile, path); }
+        tile.sprite = sprite;
+        tile.color = Color.white;
+        tile.colliderType = collider;
+        EditorUtility.SetDirty(tile);
+        return tile;
+    }
     static GameObject player;
     static Transform objects;
     static GameTimer timer;
@@ -908,14 +1044,16 @@ public static class StageBuilder
         square = MakePlaceholderSprite();
         font = MakeGameArt().font;
         MakeGameSound();
-        floorTile = MakeTile(FloorTilePath, new Color(0.25f, 0.27f, 0.25f), Tile.ColliderType.None);
-        wallTile = MakeTile(WallTilePath, new Color(0.55f, 0.55f, 0.6f), Tile.ColliderType.Grid);
+        floorTile = defaultFloor = MakeTile(FloorTilePath, new Color(0.25f, 0.27f, 0.25f), Tile.ColliderType.None);
+        wallTile = defaultWall = MakeTile(WallTilePath, new Color(0.55f, 0.55f, 0.6f), Tile.ColliderType.Grid);
         wallLayer = EnsureLayer("Walls");
     }
 
     static void BuildScene(Spec spec)
     {
         cur = spec;
+        pendingLights.Clear();
+        UseSceneTiles(spec.Name);
         named = new Dictionary<string, GameObject>();
         bandages = new List<Interactable>();
         manSpots = new SortedDictionary<char, Vector2>();
@@ -953,14 +1091,19 @@ public static class StageBuilder
                 char c = line[x];
                 if (c == ' ') continue;
                 var cell = new Vector3Int(x, spec.Map.Length - 1 - row, 0);
-                if (c == '#') { walls.SetTile(cell, wallTile); continue; }
-                floor.SetTile(cell, floorTile);
+                if (c == '#') { walls.SetTile(cell, WallAt(row, x)); continue; }
+                floor.SetTile(cell, FloorAt(row, x));
                 var pos = CellPos(row, x);
+                if (c == '.') Clutter(row, x, pos);
                 if (spec.Custom != null && spec.Custom(c, pos)) continue;
                 PlaceCommon(c, pos, row, x, walls, cell);
             }
         }
 
+        PlaceLights();
+        var mapGrid = grid.gameObject.AddComponent<MapGrid>();
+        mapGrid.rows = spec.Map;
+        mapGrid.blocked = GuardBlocked + DecorSolid;
         if (manSpots.Count > 0) MakeGuideMan();
         foreach (var it in bandages)
         {
@@ -1041,8 +1184,25 @@ public static class StageBuilder
             case 'V': MakeGuard(pos, row, x, true, false); break;
             case 'X': MakeGuard(pos, row, x, false, true); break;
             case 'Y': MakeGuard(pos, row, x, true, true); break;
+            case '0':
+            {
+                var door = Obj("문", pos, Furniture, "OBJ_문", 0, objects);
+                door.layer = wallLayer;
+                door.AddComponent<BoxCollider2D>();
+                Trigger(door, 1.8f);
+                var it = door.AddComponent<Interactable>();
+                it.lines = new[] { "(문을 열었다.)" };
+                it.sound = "문열림";
+                Hide(it.onInteract, door);
+                break;
+            }
             default:
                 if (c >= '1' && c <= '9') manSpots[c] = pos;
+                else if (Decor.TryGetValue(c, out var d))
+                {
+                    var go = Obj(d.art, pos, Furniture, d.art, d.solid ? 1 : -1, objects);
+                    if (d.solid) { go.AddComponent<BoxCollider2D>().size = new Vector2(0.9f, 0.9f); go.layer = wallLayer; }
+                }
                 break;
         }
     }
@@ -1208,7 +1368,7 @@ public static class StageBuilder
         return go;
     }
 
-    static void MakeGuard(Vector2 pos, int row, int x, bool vertical, bool monster)
+    static GameObject MakeGuard(Vector2 pos, int row, int x, bool vertical, bool monster)
     {
         string label = monster ? "괴물" : "경비원";
         var go = Obj(label, pos, monster ? new Color(0.6f, 0.2f, 0.8f) : new Color(0.9f, 0.25f, 0.25f), label, 5, null);
@@ -1225,6 +1385,8 @@ public static class StageBuilder
             guard.viewDistance = 4.5f;
             guard.hearRunDistance = 4f;
             guard.coneColor = new Color(0.8f, 0.3f, 1f, 0.2f);
+            guard.respawnAfterHit = false;
+            guard.ghostly = false;
             go.AddComponent<Monster>();
         }
 
@@ -1245,6 +1407,7 @@ public static class StageBuilder
         cone.transform.SetParent(go.transform, false);
         cone.GetComponent<MeshRenderer>().sharedMaterial = ConeMaterial();
         guard.visionCone = cone.GetComponent<MeshFilter>();
+        return go;
     }
 
     static Transform Point(Transform parent, int i, int row, int x, bool vertical)
@@ -1256,7 +1419,10 @@ public static class StageBuilder
     }
 
     static bool Blocked(int row, int x) =>
-        row < 0 || row >= cur.Map.Length || x < 0 || x >= cur.Map[row].Length || "#DERL ".IndexOf(cur.Map[row][x]) >= 0;
+        row < 0 || row >= cur.Map.Length || x < 0 || x >= cur.Map[row].Length || (GuardBlocked + DecorSolid).IndexOf(cur.Map[row][x]) >= 0;
+
+    // 경비원이 못 지나가는 글자: 벽·문·출구·사물함·빈칸·구멍·층 장치(가구처럼 막히는 것)
+    const string GuardBlocked = "#DERL 0OTUJWKFlHMIQRNqnuzeij";
 
     static void MakeGuideMan()
     {

@@ -13,7 +13,7 @@ public class GameTimer : MonoBehaviour
     public int startHour = 15, startMinute = 30;
     public int targetHour = 15, targetMinute = 42;
     public float realSecondsPerMinute = 5f;   // 실제 몇 초 = 게임 1분
-    public UnityEvent onTimeUp;
+    public UnityEvent onTimeUp = new UnityEvent();
 
     float minutes;
     bool running, started;
