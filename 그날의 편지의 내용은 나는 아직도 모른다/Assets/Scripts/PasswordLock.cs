@@ -7,6 +7,8 @@ using UnityEngine.Events;
 public class PasswordLock : MonoBehaviour, IInteractable
 {
     public string password = "0523";
+    [Tooltip("켜면 비밀번호 = 새 게임마다 무작위로 정한 주인공 생일 (MMDD)")]
+    public bool useBirthday;
     public string prompt = "비밀번호 네 자리";
     [TextArea(2, 5)] public string[] linesBefore;      // 처음 한 번
     [TextArea(2, 5)] public string[] linesAgain;       // 두 번째부터
@@ -20,11 +22,13 @@ public class PasswordLock : MonoBehaviour, IInteractable
     public UnityEvent onUnlocked = new UnityEvent();
     public UnityEvent onWrong = new UnityEvent();
 
-    bool flashed, told;
+    [TextArea(2, 5)] public string[] linesSolved = { "(이미 열려 있다.)" };
+    bool flashed, told, solved;
     int wrong;
 
     public void Interact(PlayerController player)
     {
+        if (solved) { DialogueManager.Show(linesSolved); return; }
         if (firstFlashback && !flashed)
         {
             flashed = true;
@@ -36,6 +40,7 @@ public class PasswordLock : MonoBehaviour, IInteractable
 
     public void Ask()
     {
+        if (useBirthday) password = GameState.Birthday;
         var lines = told ? linesAgain : linesBefore;
         told = true;
         DialogueManager.Show(lines, () => PasswordUI.Ask(prompt, password.Length, Check));
@@ -46,6 +51,7 @@ public class PasswordLock : MonoBehaviour, IInteractable
         if (typed == null) return;   // 취소
         if (typed == password)
         {
+            solved = true;
             Sound.Play(sound);
             DialogueManager.Show(linesRight, onUnlocked.Invoke);
             return;

@@ -8,7 +8,7 @@ public class TitleScreen : MonoBehaviour
     public TMP_InputField nicknameInput;
     public Button startButton, continueButton;
     public TMP_Text endingsText;
-    public string firstScene = "01_Stage1_Hospital";
+    public string firstScene = "10_Prologue";
     public string music = "제목";
 
     void Start()

@@ -9,7 +9,7 @@ public static class ArtSnapshot
 {
     public static void Run()
     {
-        foreach (var scene in new[] { "01_Stage1_Hospital", "01b_Hospital_2F", "01c_Hospital_1F" })
+        foreach (var scene in new[] { "11_Chapter1", "12_WaitingRoom" })
         {
             EditorSceneManager.OpenScene("Assets/Scenes/" + scene + ".unity");
             var awake = typeof(ArtSlot).GetMethod("Awake", BindingFlags.Instance | BindingFlags.NonPublic);

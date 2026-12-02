@@ -13,8 +13,43 @@ public static class GameState
 
     public static bool HasItem(string id) => !string.IsNullOrEmpty(id) && Items.Contains(id);
 
-    // 대사/편지 속 "(닉네임)" 을 플레이어 이름으로 바꾼다.
-    public static string Fill(string text) => text == null ? "" : text.Replace("(닉네임)", Nickname);
+    // 대사/편지 속 "(닉네임)" 과 사람마다 다른 숫자({생일월} {생일일} {생일MMDD} {대기번호}…)를 바꾼다.
+    public static string Fill(string text)
+    {
+        if (text == null) return "";
+        if (text.IndexOf('{') >= 0)
+        {
+            string b = Birthday;
+            int wait = int.Parse(Random("대기번호", 1200, 1990));
+            text = text.Replace("{생일MMDD}", b).Replace("{생일월}", int.Parse(b.Substring(0, 2)).ToString())
+                       .Replace("{생일일}", int.Parse(b.Substring(2)).ToString())
+                       .Replace("{대기번호 - 2}", (wait - 2).ToString()).Replace("{대기번호 - 1}", (wait - 1).ToString())
+                       .Replace("{대기번호}", wait.ToString());
+        }
+        return text.Replace("(닉네임)", Nickname);
+    }
+
+    // 새 게임마다 무작위로 정해 플래그로 저장 (저장 파일에 같이 남는다) → 공략 번호를 따라 해도 안 열림
+    public static string Birthday
+    {
+        get
+        {
+            foreach (var f in Flags) if (f.StartsWith("생일:")) return f.Substring(3);
+            var rng = new System.Random();
+            int m = rng.Next(1, 13), d = rng.Next(1, 29);
+            string v = m.ToString("00") + d.ToString("00");
+            Flags.Add("생일:" + v);
+            return v;
+        }
+    }
+
+    public static string Random(string key, int min, int max)
+    {
+        foreach (var f in Flags) if (f.StartsWith(key + ":")) return f.Substring(key.Length + 1);
+        string v = new System.Random().Next(min, max).ToString();
+        Flags.Add(key + ":" + v);
+        return v;
+    }
 
     public static void Reset(string nickname)
     {

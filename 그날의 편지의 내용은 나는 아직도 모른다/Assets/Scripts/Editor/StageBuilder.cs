@@ -30,7 +30,7 @@ public static partial class StageBuilder
     const string TitleScene = "00_Title";
 
     static readonly string[] SceneOrder =
-        { TitleScene, "01_Stage1_Hospital", "01b_Hospital_2F", "01c_Hospital_1F", "02_Stage2_Annex", "03_Stage3_Mall", "04_Stage4_ThatDay", "05_Stage5_Choice", "99_TestRoom" };
+        { TitleScene, "10_Prologue", "11_Chapter1", "12_WaitingRoom", "01_Stage1_Hospital", "01b_Hospital_2F", "01c_Hospital_1F", "02_Stage2_Annex", "03_Stage3_Mall", "04_Stage4_ThatDay", "05_Stage5_Choice", "99_TestRoom" };
 
     static readonly string[] CharacterNames = { "주인공", "경비원", "괴물", "동생", "길 안내하는 남자" };
     static readonly string[] ItemNames =
@@ -59,6 +59,9 @@ public static partial class StageBuilder
     }
 
     [MenuItem("남겨진편지/다시 만들기/00 제목 화면")] static void R0() => Rebuild(TitleScene);
+    [MenuItem("남겨진편지/다시 만들기/10 새 스토리 프롤로그")] static void R10() => Rebuild("10_Prologue");
+    [MenuItem("남겨진편지/다시 만들기/11 새 스토리 1장")] static void R11() => Rebuild("11_Chapter1");
+    [MenuItem("남겨진편지/다시 만들기/12 새 스토리 대기실")] static void R12() => Rebuild("12_WaitingRoom");
     [MenuItem("남겨진편지/다시 만들기/01 스테이지1 폐병원 3층")] static void R1() => Rebuild("01_Stage1_Hospital");
     [MenuItem("남겨진편지/다시 만들기/01b 폐병원 2층")] static void R1b() => Rebuild("01b_Hospital_2F");
     [MenuItem("남겨진편지/다시 만들기/01c 폐병원 1층")] static void R1c() => Rebuild("01c_Hospital_1F");
@@ -119,6 +122,9 @@ public static partial class StageBuilder
 
     static IEnumerable<Spec> Specs()
     {
+        yield return Prologue();
+        yield return Chapter1();
+        yield return WaitingRoom();
         yield return Hospital3F();
         yield return Hospital2F();
         yield return Hospital1F();
@@ -920,7 +926,7 @@ public static partial class StageBuilder
     // shortcut: 장면 하나에 타일 한 종류 — 스테이지1의 어두운 방도 폐병원 타일. 방마다 바꾸려면 지도 글자를 늘린다.
     static readonly Dictionary<string, string> SceneTiles = new Dictionary<string, string>
     {
-        { "01_Stage1_Hospital", "H3" }, { "01b_Hospital_2F", "H2" }, { "01c_Hospital_1F", "H1" }, { "02_Stage2_Annex", "TILE_04_별관_집" },
+        { "10_Prologue", "H3" }, { "11_Chapter1", "H3" }, { "12_WaitingRoom", "H1" }, { "01_Stage1_Hospital", "H3" }, { "01b_Hospital_2F", "H2" }, { "01c_Hospital_1F", "H1" }, { "02_Stage2_Annex", "TILE_04_별관_집" },
         { "03_Stage3_Mall", "TILE_07_상가_어둠" }, { "04_Stage4_ThatDay", "TILE_08_그날_집" },
         { "05_Stage5_Choice", "TILE_09_하얀공간" }, { "99_TestRoom", "TILE_02_폐병원" },
     };
@@ -1592,6 +1598,7 @@ public static partial class StageBuilder
 
         var ts = canvasGo.AddComponent<TitleScreen>();
         ts.nicknameInput = input;
+        ts.firstScene = PrologueScene;   // 새 스토리(v2)는 프롤로그부터
         ts.startButton = TitleButton(root, "새로 시작", new Vector2(0.4f, 0.33f), new Vector2(0.6f, 0.42f));
         ts.continueButton = TitleButton(root, "이어하기", new Vector2(0.4f, 0.21f), new Vector2(0.6f, 0.30f));
         ts.endingsText = Text(UI("엔딩", root, new Vector2(0.1f, 0.05f), new Vector2(0.9f, 0.12f), Vector2.zero, Vector2.zero), "", 24, TextAlignmentOptions.Center);

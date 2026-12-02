@@ -18,6 +18,7 @@ public class PlayerController : MonoBehaviour
     public bool IsRunning { get; private set; }
     public bool IsHidden { get; private set; }
     public Vector2 Facing { get; private set; } = Vector2.down;
+    public static Vector2 AutoMove;   // 시연 자동 플레이가 정하는 이동 방향 (평소엔 0)
     public Vector3 StartPosition { get; private set; }
 
     Rigidbody2D rb;
@@ -64,6 +65,7 @@ public class PlayerController : MonoBehaviour
 
         float x = (kb.dKey.isPressed || kb.rightArrowKey.isPressed ? 1 : 0) - (kb.aKey.isPressed || kb.leftArrowKey.isPressed ? 1 : 0);
         float y = (kb.wKey.isPressed || kb.upArrowKey.isPressed ? 1 : 0) - (kb.sKey.isPressed || kb.downArrowKey.isPressed ? 1 : 0);
+        if (AutoMove != Vector2.zero) { x = AutoMove.x; y = AutoMove.y; }   // 시연 자동 플레이
         move = new Vector2(x, y).normalized;
         IsMoving = move != Vector2.zero;
         IsRunning = IsMoving && kb.leftShiftKey.isPressed;
@@ -77,6 +79,14 @@ public class PlayerController : MonoBehaviour
         if (!rb.simulated) return;
         float mult = speedMultiplier * (Time.time < timedUntil ? timedMultiplier : 1f);
         rb.linearVelocity = move * (IsRunning ? runSpeed : walkSpeed) * mult;
+    }
+
+    // E 와 같음 (시연 자동 플레이용)
+    public void InteractNow()
+    {
+        if (UIOpen) return;
+        if (IsHidden) { currentHide.Interact(this); return; }
+        Nearest()?.Interact(this);
     }
 
     IInteractable Nearest()

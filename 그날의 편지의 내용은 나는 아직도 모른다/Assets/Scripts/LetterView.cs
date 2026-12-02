@@ -36,10 +36,16 @@ public class LetterView : MonoBehaviour
         if (!panel.activeSelf || Time.frameCount == openedFrame) return;
         var kb = Keyboard.current;
         if (kb == null || !(kb.eKey.wasPressedThisFrame || kb.spaceKey.wasPressedThisFrame || kb.escapeKey.wasPressedThisFrame)) return;
-        panel.SetActive(false);
+        CloseNow();
+    }
+
+    public static void CloseNow()
+    {
+        if (!IsOpen || Time.frameCount == inst.openedFrame) return;
+        inst.panel.SetActive(false);
         PlayerController.InputBlockedFrame = Time.frameCount;
-        var cb = onClose;
-        onClose = null;
+        var cb = inst.onClose;
+        inst.onClose = null;
         cb?.Invoke();
     }
 }

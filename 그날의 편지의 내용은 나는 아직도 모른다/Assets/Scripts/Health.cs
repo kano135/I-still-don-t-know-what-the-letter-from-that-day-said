@@ -23,6 +23,7 @@ public class Health : MonoBehaviour
 
     public void Damage()
     {
+        if (Autopilot.Active) return;   // 시연 영상: 잡혀도 하트가 안 줄어 순서가 끊기지 않게
         if (Time.time < safeUntil) return;
         safeUntil = Time.time + invincibleTime;
         Current--;

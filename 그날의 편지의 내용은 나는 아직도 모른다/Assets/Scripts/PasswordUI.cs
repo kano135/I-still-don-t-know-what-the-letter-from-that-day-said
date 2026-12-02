@@ -61,6 +61,8 @@ public class PasswordUI : MonoBehaviour
         else if (kb.escapeKey.wasPressedThisFrame) Close(null);
     }
 
+    public static void Submit(string digits) { if (IsOpen) inst.Close(digits); }
+
     void Refresh()
     {
         var s = "";

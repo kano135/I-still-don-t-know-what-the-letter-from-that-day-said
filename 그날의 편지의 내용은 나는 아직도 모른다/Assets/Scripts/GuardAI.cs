@@ -82,7 +82,7 @@ public class GuardAI : MonoBehaviour
         if (ghostly && sr) { var c = sr.color; c.a = 0.62f + 0.18f * Mathf.Sin(Time.time * 2.3f); sr.color = c; }
         Vector2 pos = transform.position, pp = p.transform.position;
 
-        if (!p.IsHidden && CanSee(pp))
+        if (!p.IsHidden && !HandHold.Veiled && CanSee(pp))
         {
             if (state != State.Chase) Sound.Play(alertSound);
             state = State.Chase;
@@ -90,7 +90,7 @@ public class GuardAI : MonoBehaviour
             lastSeenTime = Time.time;
             waitUntil = 0;
         }
-        else if (state != State.Chase && !p.IsHidden && p.IsRunning && Vector2.Distance(pos, pp) < hearRunDistance)
+        else if (state != State.Chase && !p.IsHidden && !HandHold.Veiled && p.IsRunning && Vector2.Distance(pos, pp) < hearRunDistance)
         {
             Investigate(pp, null);
         }
@@ -120,7 +120,7 @@ public class GuardAI : MonoBehaviour
             case State.Chase:
                 dest = target;
                 speed = chaseSpeed;
-                if (!p.IsHidden && Vector2.Distance(pos, pp) < catchDistance)
+                if (!p.IsHidden && !HandHold.Veiled && Vector2.Distance(pos, pp) < catchDistance)
                 {
                     Health.Instance.Damage();
                     state = State.Return;
@@ -187,6 +187,13 @@ public class GuardAI : MonoBehaviour
         investigatingDrop = null;
         if (sr) sr.enabled = true;
         if (body) body.enabled = true;
+    }
+
+    // 불이 켜진 곳 등으로 조사하러 오게 한다 (쫓는 중이거나 사라져 있으면 무시)
+    public void Alert(Vector2 at)
+    {
+        if (hiddenUntil >= 0 || state == State.Chase || !isActiveAndEnabled) return;
+        Investigate(at, null);
     }
 
     void Investigate(Vector2 at, BloodDrop drop)

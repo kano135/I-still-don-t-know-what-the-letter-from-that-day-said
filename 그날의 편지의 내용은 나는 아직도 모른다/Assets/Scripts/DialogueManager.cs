@@ -52,7 +52,15 @@ public class DialogueManager : MonoBehaviour
         if (Time.frameCount == openedFrame) return;
         var kb = Keyboard.current;
         if (kb == null || !(kb.eKey.wasPressedThisFrame || kb.spaceKey.wasPressedThisFrame || kb.enterKey.wasPressedThisFrame)) return;
+        Press();
+    }
 
+    // 넘기기 (키 입력과 같음). 시연 자동 플레이도 이걸 부른다.
+    public static void Next() { if (IsOpen && Time.frameCount != inst.openedFrame) inst.Press(); }
+
+    void Press()
+    {
+        int total = text.text.Length;
         if (shown < total) { shown = total; return; }   // 먼저 누르면 한 번에 다 보여주기
         if (++index < lines.Length) { StartLine(); return; }
 
